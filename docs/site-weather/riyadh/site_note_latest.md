@@ -1,6 +1,6 @@
 # Site note · Riyadh
 
-Issued Sunday 29 November 2026, 05:31 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 29 November 2026, 06:47 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 29 November
 
@@ -28,7 +28,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 21.1 °C · gusts 9 m/s 
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 20.7 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.7 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 07-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 07-12 h, 16-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.

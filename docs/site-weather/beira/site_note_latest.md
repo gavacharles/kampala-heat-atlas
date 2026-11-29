@@ -1,12 +1,12 @@
 # Site note · Beira
 
-Issued Sunday 29 November 2026, 04:31 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 29 November 2026, 05:48 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 29 November
 
 **Heat stress: stop moderate work in the sun 09-13 h.**
 
-Rain 4 mm (chance up to 76 %) · storms low · WBGT peak 32.5 °C · gusts 17 m/s at hook height
+Rain 4 mm (chance up to 98 %) · storms low · WBGT peak 32.5 °C · gusts 17 m/s at hook height
 
 - **Outdoor labour — STOP moderate work in sun.** Work/rest cycles 08-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -18,7 +18,7 @@ Rain 4 mm (chance up to 76 %) · storms low · WBGT peak 32.5 °C · gusts 17 m/
 
 **Storms possible from 09:00: do exposed work in the morning.**
 
-Rain 11 mm (chance up to 82 %) · storms possible · WBGT peak 27.7 °C · gusts 15 m/s at hook height
+Rain 11 mm (chance up to 76 %) · storms possible · WBGT peak 27.7 °C · gusts 15 m/s at hook height
 
 - **Asphalt & surfacing — go 12-13 h, 14-17 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
 - **Crane lifts — go 10-13 h, 14-17 h only.** Limited by wind, storms. Check the anemometer before each lift.
@@ -33,7 +33,7 @@ Rain 11 mm (chance up to 82 %) · storms possible · WBGT peak 27.7 °C · gusts
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 27.9 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 27.9 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 08-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -42,7 +42,7 @@ Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 27.9 °C · gusts 12 m/s
 ## Outlook
 
 - **Wednesday 02 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 4 h go.
-- **Thursday 03 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 4 h go.
+- **Thursday 03 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 4 h go.
 - **Friday 04 December**: Heat stress: stop moderate work in the sun 12-13 h. Rain 0 mm (1 %); concrete 3 h go.
 - **Saturday 05 December**: Heat stress: stop moderate work in the sun 08-10 h. Rain 9 mm (61 %); concrete 1 h go.
 

@@ -1,12 +1,12 @@
 # Site note · Dakar
 
-Issued Sunday 29 November 2026, 02:31 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 29 November 2026, 03:42 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 29 November
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 23.4 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 37 %) · storms low · WBGT peak 23.4 °C · gusts 10 m/s at hook height
 
 - **Painting & coatings — go 09-13 h, 14-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -15,7 +15,7 @@ Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 23.4 °C · gusts 10 m/
 
 **Pour concrete 08-13 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 26.1 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 14 %) · storms low · WBGT peak 26.1 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 08-13 h, 15-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Painting & coatings — go 10-13 h, 14-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -25,7 +25,7 @@ Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 26.1 °C · gusts 12 m/
 
 **Pour concrete 08-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 26.3 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 26.3 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 09-13 h, 14-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.

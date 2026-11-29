@@ -1,12 +1,12 @@
 # Site note · Manama
 
-Issued Sunday 29 November 2026, 05:31 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 29 November 2026, 06:47 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 29 November
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.1 °C · gusts 6 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.4 °C · gusts 5 m/s at hook height
 
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -15,7 +15,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.1 °C · gusts 6 m/s 
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.4 °C · gusts 6 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.1 °C · gusts 7 m/s at hook height
 
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -23,11 +23,11 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.4 °C · gusts 6 m/s 
 
 ## Tuesday 01 December
 
-**Pour concrete 07-11 h; fast drying limits the rest of the day.**
+**Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
 Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.3 °C · gusts 8 m/s at hook height
 
-- **Concrete pour — go 07-11 h, 15-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Concrete pour — go 07-12 h, 13-14 h, 15-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
 

@@ -1,12 +1,12 @@
 # Site note · Accra
 
-Issued Sunday 29 November 2026, 02:31 (Africa/Accra). Site 5.6037, -0.1870. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 29 November 2026, 03:42 (Africa/Accra). Site 5.6037, -0.1870. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 29 November
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 0 mm (chance up to 93 %) · storms possible · WBGT peak 30.5 °C · gusts 15 m/s at hook height
+Rain 0 mm (chance up to 90 %) · storms possible · WBGT peak 30.5 °C · gusts 15 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-11 h only.** Limited by rain, fast drying, storms. Curing cover and windbreaks ready.
@@ -21,7 +21,7 @@ Rain 0 mm (chance up to 93 %) · storms possible · WBGT peak 30.5 °C · gusts 
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 5 mm (chance up to 88 %) · storms possible · WBGT peak 30.6 °C · gusts 13 m/s at hook height
+Rain 5 mm (chance up to 85 %) · storms possible · WBGT peak 30.6 °C · gusts 13 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-16 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms, fast drying. Curing cover and windbreaks ready.
@@ -35,7 +35,7 @@ Rain 5 mm (chance up to 88 %) · storms possible · WBGT peak 30.6 °C · gusts 
 
 **Storms possible from 15:00: do exposed work in the morning.**
 
-Rain 2 mm (chance up to 62 %) · storms possible · WBGT peak 30.7 °C · gusts 12 m/s at hook height
+Rain 2 mm (chance up to 74 %) · storms possible · WBGT peak 30.7 °C · gusts 12 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-13 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -47,9 +47,9 @@ Rain 2 mm (chance up to 62 %) · storms possible · WBGT peak 30.7 °C · gusts 
 
 ## Outlook
 
-- **Wednesday 02 December**: Storms possible from 14:00: do exposed work in the morning. Rain 2 mm (73 %); concrete 4 h go.
-- **Thursday 03 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 3 mm (88 %); concrete 4 h go.
-- **Friday 04 December**: Storms possible from 15:00: do exposed work in the morning. Rain 2 mm (84 %); concrete 5 h go.
+- **Wednesday 02 December**: Storms possible from 15:00: do exposed work in the morning. Rain 2 mm (63 %); concrete 5 h go.
+- **Thursday 03 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 3 mm (92 %); concrete 4 h go.
+- **Friday 04 December**: Storms likely from 15:00: finish lifts, roof and asphalt work before then. Rain 2 mm (71 %); concrete 4 h go.
 - **Saturday 05 December**: Pour concrete 08-13 h; rain limits the rest of the day. Rain 0 mm (59 %); concrete 6 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

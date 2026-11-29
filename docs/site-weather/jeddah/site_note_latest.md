@@ -1,12 +1,12 @@
 # Site note · Jeddah
 
-Issued Sunday 29 November 2026, 05:31 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 29 November 2026, 06:47 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 29 November
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 29.1 °C · gusts 15 m/s at hook height
+Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 29.1 °C · gusts 15 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-12 h, 13-17 h: at the peak, 30 min work / 30 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 07-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -20,7 +20,7 @@ Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 29.1 °C · gusts 15 m/s
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 14 %) · storms low · WBGT peak 29.2 °C · gusts 22 m/s at hook height
+Rain 0 mm (chance up to 9 %) · storms low · WBGT peak 29.2 °C · gusts 22 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-12 h, 13-16 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go 07-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -35,7 +35,7 @@ Rain 0 mm (chance up to 14 %) · storms low · WBGT peak 29.2 °C · gusts 22 m/
 
 **Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
 
-Rain 4 mm (chance up to 92 %) · storms likely · WBGT peak 29.3 °C · gusts 12 m/s at hook height
+Rain 4 mm (chance up to 94 %) · storms likely · WBGT peak 29.3 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -49,7 +49,7 @@ Rain 4 mm (chance up to 92 %) · storms likely · WBGT peak 29.3 °C · gusts 12
 
 ## Outlook
 
-- **Wednesday 02 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (57 %); concrete 5 h go.
+- **Wednesday 02 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (46 %); concrete 5 h go.
 - **Thursday 03 December**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
 - **Friday 04 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 3 h go.
 - **Saturday 05 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.

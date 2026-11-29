@@ -1,6 +1,6 @@
 # Site note · Abuja
 
-Issued Sunday 29 November 2026, 03:31 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 29 November 2026, 04:42 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 29 November
 
@@ -18,7 +18,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 29.2 °C · gusts 10 m/s
 
 **Pour concrete 08-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 28.2 °C · gusts 7 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 28.2 °C · gusts 7 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 12-13 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.

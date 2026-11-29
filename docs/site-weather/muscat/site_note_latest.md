@@ -1,12 +1,12 @@
 # Site note · Muscat
 
-Issued Sunday 29 November 2026, 06:31 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 29 November 2026, 07:47 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 29 November
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.2 °C · gusts 15 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 26.2 °C · gusts 15 m/s at hook height
 
 - **Concrete pour — go 07-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 07-12 h, 13-14 h only.** Limited by wind. Clear roofs and scaffolds before storms.
