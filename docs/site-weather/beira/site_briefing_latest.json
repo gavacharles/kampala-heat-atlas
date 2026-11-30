@@ -2,7 +2,7 @@
  "site": "Beira",
  "lat": -19.8436,
  "lon": 34.8389,
- "issued": "2026-11-30 04:32",
+ "issued": "2026-11-30 05:45",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -201,9 +201,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 12-13 h, 14-17 h only",
-     "go_hours": 4,
-     "windows": "12-13 h, 14-17 h",
+     "label": "go 14-17 h only",
+     "go_hours": 3,
+     "windows": "14-17 h",
      "causes": [
       "rain",
       "humidity or dew"
@@ -228,7 +228,7 @@
       ],
       [
        12,
-       0
+       1
       ],
       [
        14,
@@ -338,7 +338,7 @@
    ],
    "facts": {
     "rain_mm": 12.8,
-    "rain_chance": 94,
+    "rain_chance": 97,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.9,
@@ -348,7 +348,7 @@
      "concrete": 1,
      "asphalt": 3,
      "height": 1,
-     "coatings": 4,
+     "coatings": 3,
      "labour": 8,
      "crane": 8
     }
@@ -677,7 +677,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 6,
+    "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.0,
@@ -1717,7 +1717,7 @@
   {
    "date": "2026-12-05",
    "day": "Saturday 05 December",
-   "headline": "Pour concrete 08-09 h; fast drying limits the rest of the day.",
+   "headline": "Storms possible from 14:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "concrete",
@@ -1727,7 +1727,9 @@
      "go_hours": 1,
      "windows": "08-09 h",
      "causes": [
-      "fast drying"
+      "fast drying",
+      "rain",
+      "storms"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -1769,10 +1771,12 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-16 h only",
-     "go_hours": 7,
-     "windows": "08-13 h, 14-16 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
+      "rain or wet surface",
+      "storms",
       "wind"
      ],
      "action": "Never lay or spray on a wet surface.",
@@ -1791,19 +1795,19 @@
       ],
       [
        11,
-       0
+       1
       ],
       [
        12,
-       0
+       1
       ],
       [
        14,
-       0
+       1
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -1819,7 +1823,8 @@
      "go_hours": 5,
      "windows": "08-13 h",
      "causes": [
-      "wind"
+      "wind",
+      "storms"
      ],
      "action": "Check the anemometer before each lift.",
      "hours": [
@@ -1865,7 +1870,8 @@
      "go_hours": 3,
      "windows": "08-11 h",
      "causes": [
-      "wind"
+      "wind",
+      "storms"
      ],
      "action": "Clear roofs and scaffolds before storms.",
      "hours": [
@@ -1907,10 +1913,11 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-16 h only",
-     "go_hours": 7,
-     "windows": "08-13 h, 14-16 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
+      "rain",
       "humidity or dew"
      ],
      "action": "Check the surface is 3 \u00b0C above dew point.",
@@ -1937,11 +1944,11 @@
       ],
       [
        14,
-       0
+       1
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -2044,16 +2051,16 @@
    "facts": {
     "rain_mm": 4.5,
     "rain_chance": 58,
-    "storm": "low",
-    "storm_from": "",
+    "storm": "possible",
+    "storm_from": "14",
     "wbgt_peak": 30.4,
     "gust_hook_max": 18.5,
     "go_hours": {
      "concrete": 1,
-     "asphalt": 7,
+     "asphalt": 3,
      "crane": 5,
      "height": 3,
-     "coatings": 7,
+     "coatings": 5,
      "labour": 0,
      "earthworks": 8
     }

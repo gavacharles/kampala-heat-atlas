@@ -2,7 +2,7 @@
  "site": "Arua",
  "lat": 3.0201,
  "lon": 30.9111,
- "issued": "2026-11-30 05:32",
+ "issued": "2026-11-30 06:46",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -333,7 +333,7 @@
    ],
    "facts": {
     "rain_mm": 0.4,
-    "rain_chance": 12,
+    "rain_chance": 4,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.7,
@@ -673,7 +673,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 10,
+    "rain_chance": 14,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.1,
@@ -1016,7 +1016,7 @@
    ],
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 43,
+    "rain_chance": 41,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.7,
@@ -1077,7 +1077,7 @@
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
@@ -1120,7 +1120,7 @@
       ],
       [
        14,
-       1
+       2
       ],
       [
        15,
@@ -1367,7 +1367,7 @@
    ],
    "facts": {
     "rain_mm": 6.2,
-    "rain_chance": 70,
+    "rain_chance": 75,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 27.0,
@@ -1386,7 +1386,7 @@
   {
    "date": "2026-12-04",
    "day": "Friday 04 December",
-   "headline": "Pour concrete 08-10 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 08-11 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "earthworks",
@@ -1439,9 +1439,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
       "rain",
       "fast drying"
@@ -1458,7 +1458,7 @@
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -1486,9 +1486,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -1504,7 +1504,7 @@
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -1578,9 +1578,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 10-12 h only",
-     "go_hours": 2,
-     "windows": "10-12 h",
+     "label": "go 10-13 h only",
+     "go_hours": 3,
+     "windows": "10-13 h",
      "causes": [
       "humidity or dew",
       "rain"
@@ -1605,7 +1605,7 @@
       ],
       [
        12,
-       1
+       0
       ],
       [
        14,
@@ -1715,17 +1715,17 @@
    ],
    "facts": {
     "rain_mm": 13.6,
-    "rain_chance": 80,
+    "rain_chance": 91,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.2,
     "gust_hook_max": 12.2,
     "go_hours": {
      "earthworks": 0,
-     "concrete": 2,
-     "asphalt": 2,
+     "concrete": 3,
+     "asphalt": 3,
      "height": 5,
-     "coatings": 2,
+     "coatings": 3,
      "labour": 8,
      "crane": 8
     }
@@ -2065,7 +2065,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 7.7,
-    "rain_chance": 73,
+    "rain_chance": 71,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 25.3,

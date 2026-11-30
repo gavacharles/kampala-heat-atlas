@@ -1,12 +1,12 @@
 # Site note · Dakar
 
-Issued Monday 30 November 2026, 02:37 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 30 November 2026, 03:46 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 30 November
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 24.5 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 24.5 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 08-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 08-13 h only.** Limited by wind. Clear roofs and scaffolds before storms.

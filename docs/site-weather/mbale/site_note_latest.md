@@ -1,12 +1,12 @@
 # Site note · Mbale
 
-Issued Monday 30 November 2026, 05:32 (Africa/Kampala). Site 1.0821, 34.1750. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 30 November 2026, 06:46 (Africa/Kampala). Site 1.0821, 34.1750. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 30 November
 
 **Some limits today: check your trade below.**
 
-Rain 1 mm (chance up to 29 %) · storms low · WBGT peak 28.6 °C · gusts 6 m/s at hook height
+Rain 1 mm (chance up to 33 %) · storms low · WBGT peak 28.6 °C · gusts 6 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 11-13 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Asphalt & surfacing — go 08-13 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -21,7 +21,7 @@ Rain 1 mm (chance up to 29 %) · storms low · WBGT peak 28.6 °C · gusts 6 m/s
 
 **Storms possible from 15:00: do exposed work in the morning.**
 
-Rain 0 mm (chance up to 57 %) · storms possible · WBGT peak 27.9 °C · gusts 7 m/s at hook height
+Rain 0 mm (chance up to 67 %) · storms possible · WBGT peak 27.9 °C · gusts 7 m/s at hook height
 
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-12 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -36,7 +36,7 @@ Rain 0 mm (chance up to 57 %) · storms possible · WBGT peak 27.9 °C · gusts 
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 2 mm (chance up to 75 %) · storms possible · WBGT peak 28.5 °C · gusts 8 m/s at hook height
+Rain 2 mm (chance up to 76 %) · storms possible · WBGT peak 28.5 °C · gusts 8 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 11-13 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -50,9 +50,9 @@ Rain 2 mm (chance up to 75 %) · storms possible · WBGT peak 28.5 °C · gusts 
 
 ## Outlook
 
-- **Thursday 03 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 7 mm (93 %); concrete 1 h go.
-- **Friday 04 December**: Storms possible from 11:00: do exposed work in the morning. Rain 5 mm (100 %); concrete 1 h go.
-- **Saturday 05 December**: Storms likely from 16:00: finish lifts, roof and asphalt work before then. Rain 10 mm (93 %); concrete 3 h go.
+- **Thursday 03 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 7 mm (94 %); concrete 1 h go.
+- **Friday 04 December**: Storms possible from 11:00: do exposed work in the morning. Rain 5 mm (92 %); concrete 1 h go.
+- **Saturday 05 December**: Storms likely from 16:00: finish lifts, roof and asphalt work before then. Rain 10 mm (98 %); concrete 2 h go.
 - **Sunday 06 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 25 mm (97 %); concrete 2 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

@@ -1,12 +1,12 @@
 # Site note · Jeddah
 
-Issued Monday 30 November 2026, 05:32 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 30 November 2026, 06:44 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 30 November
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 29.0 °C · gusts 21 m/s at hook height
+Rain 0 mm (chance up to 22 %) · storms low · WBGT peak 29.0 °C · gusts 21 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 13-17 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go 07-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -20,9 +20,9 @@ Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 29.0 °C · gusts 21 m/
 
 ## Tuesday 01 December
 
-**Storms likely from 09:00: finish lifts, roof and asphalt work before then.**
+**Storms likely from 10:00: finish lifts, roof and asphalt work before then.**
 
-Rain 12 mm (chance up to 97 %) · storms likely · WBGT peak 28.7 °C · gusts 15 m/s at hook height
+Rain 12 mm (chance up to 96 %) · storms likely · WBGT peak 28.7 °C · gusts 15 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -38,7 +38,7 @@ Rain 12 mm (chance up to 97 %) · storms likely · WBGT peak 28.7 °C · gusts 1
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 23.7 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 25 %) · storms low · WBGT peak 23.7 °C · gusts 12 m/s at hook height
 
 - **Asphalt & surfacing — go 08-12 h, 13-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.

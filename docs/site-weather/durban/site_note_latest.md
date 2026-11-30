@@ -1,12 +1,12 @@
 # Site note · Durban
 
-Issued Monday 30 November 2026, 04:32 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 30 November 2026, 05:44 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 30 November
 
 **Some limits today: check your trade below.**
 
-Rain 2 mm (chance up to 20 %) · storms low · WBGT peak 24.7 °C · gusts 12 m/s at hook height
+Rain 2 mm (chance up to 49 %) · storms low · WBGT peak 24.7 °C · gusts 12 m/s at hook height
 
 - **Asphalt & surfacing — go 07-12 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Work at height — go 07-12 h, 15-17 h only.** Limited by rain. Clear roofs and scaffolds before storms.
@@ -18,7 +18,7 @@ Rain 2 mm (chance up to 20 %) · storms low · WBGT peak 24.7 °C · gusts 12 m/
 
 **Some limits today: check your trade below.**
 
-Rain 1 mm (chance up to 31 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/s at hook height
+Rain 1 mm (chance up to 32 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/s at hook height
 
 - **Asphalt & surfacing — go 14-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Work at height — go 07-09 h, 15-17 h only.** Limited by wind, rain. Clear roofs and scaffolds before storms.
@@ -30,7 +30,7 @@ Rain 1 mm (chance up to 31 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/
 
 **Wet day (10 mm): no concrete or asphalt window.**
 
-Rain 10 mm (chance up to 92 %) · storms low · WBGT peak 25.9 °C · gusts 10 m/s at hook height
+Rain 10 mm (chance up to 95 %) · storms low · WBGT peak 25.9 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface. No dry window: do not lay or spray.
@@ -41,9 +41,9 @@ Rain 10 mm (chance up to 92 %) · storms low · WBGT peak 25.9 °C · gusts 10 m
 
 ## Outlook
 
-- **Thursday 03 December**: Storms possible from 15:00: do exposed work in the morning. Rain 1 mm (60 %); concrete 5 h go.
-- **Friday 04 December**: Storms possible from 13:00: do exposed work in the morning. Rain 13 mm (76 %); concrete 3 h go.
-- **Saturday 05 December**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (20 %); concrete 2 h go.
+- **Thursday 03 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 1 mm (58 %); concrete 7 h go.
+- **Friday 04 December**: Storms possible from 13:00: do exposed work in the morning. Rain 13 mm (75 %); concrete 3 h go.
+- **Saturday 05 December**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (15 %); concrete 2 h go.
 - **Sunday 06 December**: Pour concrete 14-17 h; fast drying limits the rest of the day. Rain 1 mm (24 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
