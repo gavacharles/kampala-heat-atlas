@@ -2,13 +2,13 @@
  "site": "Jeddah",
  "lat": 21.4858,
  "lon": 39.1925,
- "issued": "2026-12-01 05:45",
+ "issued": "2026-12-01 06:54",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
    "date": "2026-12-01",
    "day": "Tuesday 01 December",
-   "headline": "Storms likely from 08:00: finish lifts, roof and asphalt work before then.",
+   "headline": "Storms likely from 09:00: finish lifts, roof and asphalt work before then.",
    "rows": [
     {
      "key": "concrete",
@@ -114,17 +114,17 @@
      ]
     },
     {
-     "key": "crane",
-     "trade": "Crane lifts",
+     "key": "coatings",
+     "trade": "Painting & coatings",
      "status": "STOP",
      "label": "STOP",
      "go_hours": 0,
      "windows": "",
      "causes": [
-      "storms",
-      "wind"
+      "humidity or dew",
+      "rain"
      ],
-     "action": "No safe lift window: leave the crane in free slew.",
+     "action": "Too humid or wet for painting and coatings.",
      "hours": [
       [
        7,
@@ -133,6 +133,57 @@
       [
        8,
        2
+      ],
+      [
+       9,
+       2
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       13,
+       2
+      ],
+      [
+       14,
+       2
+      ],
+      [
+       15,
+       2
+      ],
+      [
+       16,
+       1
+      ]
+     ]
+    },
+    {
+     "key": "crane",
+     "trade": "Crane lifts",
+     "status": "LIMITED",
+     "label": "go 07-08 h only",
+     "go_hours": 1,
+     "windows": "07-08 h",
+     "causes": [
+      "storms",
+      "wind"
+     ],
+     "action": "Check the anemometer before each lift.",
+     "hours": [
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       1
       ],
       [
        9,
@@ -167,71 +218,20 @@
     {
      "key": "height",
      "trade": "Work at height",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
+     "status": "LIMITED",
+     "label": "go 07-08 h only",
+     "go_hours": 1,
+     "windows": "07-08 h",
      "causes": [
       "storms",
       "rain",
       "wind"
      ],
-     "action": "Keep off roofs and scaffolds.",
+     "action": "Clear roofs and scaffolds before storms.",
      "hours": [
       [
        7,
-       1
-      ],
-      [
-       8,
-       2
-      ],
-      [
-       9,
-       2
-      ],
-      [
-       10,
-       2
-      ],
-      [
-       11,
-       2
-      ],
-      [
-       13,
-       2
-      ],
-      [
-       14,
-       2
-      ],
-      [
-       15,
-       2
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
-    {
-     "key": "coatings",
-     "trade": "Painting & coatings",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "rain",
-      "humidity or dew"
-     ],
-     "action": "Too humid or wet for painting and coatings.",
-     "hours": [
-      [
-       7,
-       1
+       0
       ],
       [
        8,
@@ -373,17 +373,17 @@
    ],
    "facts": {
     "rain_mm": 15.5,
-    "rain_chance": 92,
+    "rain_chance": 95,
     "storm": "likely",
-    "storm_from": "08",
+    "storm_from": "09",
     "wbgt_peak": 27.0,
     "gust_hook_max": 16.0,
     "go_hours": {
      "concrete": 0,
      "asphalt": 0,
-     "crane": 0,
-     "height": 0,
      "coatings": 0,
+     "crane": 1,
+     "height": 1,
      "earthworks": 1,
      "labour": 9
     }
@@ -741,7 +741,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 20,
+    "rain_chance": 39,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.2,

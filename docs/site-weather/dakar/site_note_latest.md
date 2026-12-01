@@ -1,12 +1,12 @@
 # Site note · Dakar
 
-Issued Tuesday 01 December 2026, 02:45 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 01 December 2026, 03:53 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 01 December
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 25.3 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 25.3 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 08-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -32,7 +32,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.9 °C · gusts 14 m/s
 
 ## Outlook
 
-- **Friday 04 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
+- **Friday 04 December**: Some limits today: check your trade below. Rain 0 mm (4 %); concrete 0 h go.
 - **Saturday 05 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Sunday 06 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Monday 07 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.

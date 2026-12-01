@@ -1,18 +1,18 @@
 # Site note · Jeddah
 
-Issued Tuesday 01 December 2026, 05:45 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 01 December 2026, 06:54 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 01 December
 
-**Storms likely from 08:00: finish lifts, roof and asphalt work before then.**
+**Storms likely from 09:00: finish lifts, roof and asphalt work before then.**
 
-Rain 16 mm (chance up to 92 %) · storms likely · WBGT peak 27.0 °C · gusts 16 m/s at hook height
+Rain 16 mm (chance up to 95 %) · storms likely · WBGT peak 27.0 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms, fast drying. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
-- **Crane lifts — STOP.** Limited by storms, wind. No safe lift window: leave the crane in free slew.
-- **Work at height — STOP.** Limited by storms, rain, wind. Keep off roofs and scaffolds.
-- **Painting & coatings — STOP.** Limited by rain, humidity or dew. Too humid or wet for painting and coatings.
+- **Painting & coatings — STOP.** Limited by humidity or dew, rain. Too humid or wet for painting and coatings.
+- **Crane lifts — go 07-08 h only.** Limited by storms, wind. Check the anemometer before each lift.
+- **Work at height — go 07-08 h only.** Limited by storms, rain, wind. Clear roofs and scaffolds before storms.
 - **Earthworks — go 07-08 h only.** Limited by rain, wet ground. Protect formation and stockpiles. Ground wet after 15 mm in 24 h.
 - **No weather limits:** Outdoor labour.
 - Dust: PM2.5 up to 68 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
@@ -22,7 +22,7 @@ Rain 16 mm (chance up to 92 %) · storms likely · WBGT peak 27.0 °C · gusts 1
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 20 %) · storms low · WBGT peak 24.2 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 39 %) · storms low · WBGT peak 24.2 °C · gusts 12 m/s at hook height
 
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **Earthworks — go 13-17 h only.** Limited by wet ground. Protect formation and stockpiles. Ground wet after 15 mm in 24 h.

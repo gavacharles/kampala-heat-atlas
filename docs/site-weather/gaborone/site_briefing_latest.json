@@ -2,7 +2,7 @@
  "site": "Gaborone",
  "lat": -24.6282,
  "lon": 25.9231,
- "issued": "2026-12-01 04:45",
+ "issued": "2026-12-01 05:52",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -328,7 +328,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 4,
+    "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.4,
@@ -669,7 +669,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 37,
+    "rain_chance": 33,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 29.6,
@@ -688,7 +688,7 @@
   {
    "date": "2026-12-03",
    "day": "Thursday 03 December",
-   "headline": "Pour concrete 08-10 h; fast drying limits the rest of the day.",
+   "headline": "Storms possible from 16:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "labour",
@@ -745,7 +745,8 @@
      "windows": "08-10 h",
      "causes": [
       "fast drying",
-      "rain"
+      "rain",
+      "storms"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -791,7 +792,8 @@
      "go_hours": 3,
      "windows": "10-13 h",
      "causes": [
-      "rain or wet surface"
+      "rain or wet surface",
+      "storms"
      ],
      "action": "Never lay or spray on a wet surface.",
      "hours": [
@@ -837,7 +839,8 @@
      "go_hours": 6,
      "windows": "08-13 h, 14-15 h",
      "causes": [
-      "wind"
+      "wind",
+      "storms"
      ],
      "action": "Check the anemometer before each lift.",
      "hours": [
@@ -884,7 +887,8 @@
      "windows": "08-13 h, 14-15 h",
      "causes": [
       "wind",
-      "rain"
+      "rain",
+      "storms"
      ],
      "action": "Clear roofs and scaffolds before storms.",
      "hours": [
@@ -1018,9 +1022,9 @@
    "extras": [],
    "facts": {
     "rain_mm": 4.5,
-    "rain_chance": 59,
-    "storm": "low",
-    "storm_from": "",
+    "rain_chance": 55,
+    "storm": "possible",
+    "storm_from": "16",
     "wbgt_peak": 28.8,
     "gust_hook_max": 16.6,
     "go_hours": {
@@ -1371,7 +1375,7 @@
    ],
    "facts": {
     "rain_mm": 0.9,
-    "rain_chance": 58,
+    "rain_chance": 59,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 27.1,
@@ -2049,7 +2053,7 @@
    ],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 12,
+    "rain_chance": 35,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.4,
@@ -2388,7 +2392,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 3,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.1,

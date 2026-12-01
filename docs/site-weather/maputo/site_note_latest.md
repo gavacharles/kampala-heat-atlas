@@ -1,6 +1,6 @@
 # Site note · Maputo
 
-Issued Tuesday 01 December 2026, 04:45 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 01 December 2026, 05:52 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 01 December
 
@@ -31,7 +31,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 31.5 °C · gusts 13 m/s
 
 **Heat stress: stop moderate work in the sun 11-13 h.**
 
-Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 31.7 °C · gusts 13 m/s at hook height
+Rain 0 mm (chance up to 27 %) · storms low · WBGT peak 31.7 °C · gusts 13 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 15-16 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -40,9 +40,9 @@ Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 31.7 °C · gusts 13 m/
 
 ## Outlook
 
-- **Friday 04 December**: Heat stress: stop moderate work in the sun 11-13 h. Rain 12 mm (69 %); concrete 1 h go.
-- **Saturday 05 December**: Some limits today: check your trade below. Rain 0 mm (38 %); concrete 0 h go.
-- **Sunday 06 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (34 %); concrete 2 h go.
+- **Friday 04 December**: Heat stress: stop moderate work in the sun 11-13 h. Rain 12 mm (56 %); concrete 1 h go.
+- **Saturday 05 December**: Some limits today: check your trade below. Rain 0 mm (48 %); concrete 0 h go.
+- **Sunday 06 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (27 %); concrete 2 h go.
 - **Monday 07 December**: Good working day: no weather limits on any trade. Rain 0 mm (25 %); concrete 8 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

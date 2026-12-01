@@ -1,12 +1,12 @@
 # Site note · Dodoma
 
-Issued Tuesday 01 December 2026, 05:39 (Africa/Dar_es_Salaam). Site -6.1630, 35.7516. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 01 December 2026, 06:52 (Africa/Dar_es_Salaam). Site -6.1630, 35.7516. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 01 December
 
 **Pour concrete 08-09 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 22 %) · storms low · WBGT peak 27.6 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 15 %) · storms low · WBGT peak 27.6 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 08-09 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-11 h, 15-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 22 %) · storms low · WBGT peak 27.6 °C · gusts 16 m/
 
 **Pour concrete 08-09 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 51 %) · storms low · WBGT peak 27.1 °C · gusts 17 m/s at hook height
+Rain 1 mm (chance up to 65 %) · storms low · WBGT peak 27.1 °C · gusts 17 m/s at hook height
 
 - **Concrete pour — go 08-09 h only.** Limited by fast drying, rain. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-11 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -31,7 +31,7 @@ Rain 1 mm (chance up to 51 %) · storms low · WBGT peak 27.1 °C · gusts 17 m/
 
 **Pour concrete 08-11 h; fast drying limits the rest of the day.**
 
-Rain 2 mm (chance up to 57 %) · storms low · WBGT peak 26.9 °C · gusts 15 m/s at hook height
+Rain 2 mm (chance up to 73 %) · storms low · WBGT peak 26.9 °C · gusts 15 m/s at hook height
 
 - **Concrete pour — go 08-11 h only.** Limited by fast drying, rain. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 09-11 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -43,9 +43,9 @@ Rain 2 mm (chance up to 57 %) · storms low · WBGT peak 26.9 °C · gusts 15 m/
 
 ## Outlook
 
-- **Friday 04 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 1 mm (39 %); concrete 3 h go.
-- **Saturday 05 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 1 mm (31 %); concrete 4 h go.
-- **Sunday 06 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (24 %); concrete 2 h go.
+- **Friday 04 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 1 mm (57 %); concrete 3 h go.
+- **Saturday 05 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 1 mm (39 %); concrete 4 h go.
+- **Sunday 06 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (22 %); concrete 2 h go.
 - **Monday 07 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (21 %); concrete 1 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

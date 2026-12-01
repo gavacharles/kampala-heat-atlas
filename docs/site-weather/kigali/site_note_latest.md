@@ -1,12 +1,12 @@
 # Site note · Kigali
 
-Issued Tuesday 01 December 2026, 04:39 (Africa/Kigali). Site -1.9441, 30.0619. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 01 December 2026, 05:52 (Africa/Kigali). Site -1.9441, 30.0619. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 01 December
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 6 mm (chance up to 91 %) · storms possible · WBGT peak 25.4 °C · gusts 8 m/s at hook height
+Rain 6 mm (chance up to 83 %) · storms possible · WBGT peak 25.4 °C · gusts 8 m/s at hook height
 
 - **Concrete pour — go 07-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-11 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -22,7 +22,7 @@ Rain 6 mm (chance up to 91 %) · storms possible · WBGT peak 25.4 °C · gusts 
 
 **Storms likely from 13:00: finish lifts, roof and asphalt work before then.**
 
-Rain 7 mm (chance up to 100 %) · storms likely · WBGT peak 25.8 °C · gusts 11 m/s at hook height
+Rain 7 mm (chance up to 96 %) · storms likely · WBGT peak 25.8 °C · gusts 11 m/s at hook height
 
 - **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 6 mm in 24 h.
 - **Concrete pour — go 07-10 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -38,23 +38,23 @@ Rain 7 mm (chance up to 100 %) · storms likely · WBGT peak 25.8 °C · gusts 1
 
 **Storms likely from 13:00: finish lifts, roof and asphalt work before then.**
 
-Rain 9 mm (chance up to 86 %) · storms likely · WBGT peak 25.3 °C · gusts 13 m/s at hook height
+Rain 9 mm (chance up to 90 %) · storms likely · WBGT peak 25.3 °C · gusts 13 m/s at hook height
 
 - **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 11 mm in 24 h.
-- **Concrete pour — go 07-10 h only.** Limited by rain, storms. Keep covers ready outside this window.
-- **Asphalt & surfacing — go 07-10 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
-- **Crane lifts — go 07-12 h, 14-16 h only.** Limited by storms. Check the anemometer before each lift.
-- **Work at height — go 07-12 h, 15-16 h only.** Limited by rain, storms, wind. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 10-12 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
+- **Concrete pour — go 07-09 h only.** Limited by rain, storms. Keep covers ready outside this window.
+- **Asphalt & surfacing — go 07-09 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
+- **Crane lifts — go 07-11 h, 14-16 h only.** Limited by storms. Check the anemometer before each lift.
+- **Work at height — go 07-11 h, 15-16 h only.** Limited by storms, rain, wind. Clear roofs and scaffolds before storms.
+- **Painting & coatings — go 10-11 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour.
 - UV index up to 8 (very high): hats with neck cover, long sleeves, sunscreen.
 - Dust: PM2.5 up to 56 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
 
 ## Outlook
 
-- **Friday 04 December**: Storms possible from 13:00: do exposed work in the morning. Rain 4 mm (83 %); concrete 2 h go.
-- **Saturday 05 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 10 mm (74 %); concrete 0 h go.
-- **Sunday 06 December**: Storms possible from 13:00: do exposed work in the morning. Rain 1 mm (77 %); concrete 4 h go.
+- **Friday 04 December**: Storms possible from 10:00: do exposed work in the morning. Rain 4 mm (79 %); concrete 1 h go.
+- **Saturday 05 December**: Storms likely from 13:00: finish lifts, roof and asphalt work before then. Rain 10 mm (81 %); concrete 0 h go.
+- **Sunday 06 December**: Storms possible from 13:00: do exposed work in the morning. Rain 1 mm (78 %); concrete 4 h go.
 - **Monday 07 December**: Wet day (14 mm): no concrete or asphalt window. Rain 14 mm (88 %); concrete 0 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

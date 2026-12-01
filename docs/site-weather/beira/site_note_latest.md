@@ -1,12 +1,12 @@
 # Site note · Beira
 
-Issued Tuesday 01 December 2026, 04:45 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 01 December 2026, 05:52 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 01 December
 
 **Pour concrete 08-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 28.5 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 28.5 °C · gusts 14 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-12 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -41,7 +41,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 28.9 °C · gusts 14 m/s
 ## Outlook
 
 - **Friday 04 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 1 h go.
-- **Saturday 05 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 3 mm (78 %); concrete 1 h go.
+- **Saturday 05 December**: Heat stress: stop moderate work in the sun 09-12 h. Rain 3 mm (65 %); concrete 1 h go.
 - **Sunday 06 December**: Wet day (3 mm): no concrete or asphalt window. Rain 3 mm (86 %); concrete 0 h go.
 - **Monday 07 December**: Wet day (6 mm): no concrete or asphalt window. Rain 6 mm (75 %); concrete 0 h go.
 

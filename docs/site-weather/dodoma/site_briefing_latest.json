@@ -2,7 +2,7 @@
  "site": "Dodoma",
  "lat": -6.163,
  "lon": 35.7516,
- "issued": "2026-12-01 05:39",
+ "issued": "2026-12-01 06:52",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -328,7 +328,7 @@
    ],
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 22,
+    "rain_chance": 15,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.6,
@@ -675,7 +675,7 @@
    ],
    "facts": {
     "rain_mm": 0.9,
-    "rain_chance": 51,
+    "rain_chance": 65,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.1,
@@ -1021,7 +1021,7 @@
    ],
    "facts": {
     "rain_mm": 1.9,
-    "rain_chance": 57,
+    "rain_chance": 73,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.9,
@@ -1050,7 +1050,8 @@
      "go_hours": 3,
      "windows": "08-11 h",
      "causes": [
-      "fast drying"
+      "fast drying",
+      "rain"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -1092,9 +1093,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-11 h, 15-16 h only",
-     "go_hours": 4,
-     "windows": "08-11 h, 15-16 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -1126,7 +1127,7 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -1362,14 +1363,14 @@
    ],
    "facts": {
     "rain_mm": 0.7,
-    "rain_chance": 39,
+    "rain_chance": 57,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.7,
     "gust_hook_max": 13.3,
     "go_hours": {
      "concrete": 3,
-     "asphalt": 4,
+     "asphalt": 3,
      "coatings": 7,
      "labour": 8,
      "crane": 8,
@@ -1705,7 +1706,7 @@
    ],
    "facts": {
     "rain_mm": 0.6,
-    "rain_chance": 31,
+    "rain_chance": 39,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.9,
@@ -2042,7 +2043,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 24,
+    "rain_chance": 22,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.9,
