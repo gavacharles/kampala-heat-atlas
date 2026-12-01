@@ -1,49 +1,53 @@
 # Site note · Durban
 
-Issued Monday 30 November 2026, 05:44 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
-
-## Monday 30 November
-
-**Some limits today: check your trade below.**
-
-Rain 2 mm (chance up to 49 %) · storms low · WBGT peak 24.7 °C · gusts 12 m/s at hook height
-
-- **Asphalt & surfacing — go 07-12 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
-- **Work at height — go 07-12 h, 15-17 h only.** Limited by rain. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 08-12 h, 15-17 h only.** Limited by rain, humidity or dew. Check the surface is 3 °C above dew point.
-- **No weather limits:** Outdoor labour, Concrete pour, Crane lifts, Earthworks.
-- UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.
+Issued Tuesday 01 December 2026, 04:15 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 01 December
 
-**Some limits today: check your trade below.**
+**Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 32 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/s at hook height
+Rain 1 mm (chance up to 27 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/s at hook height
 
-- **Asphalt & surfacing — go 14-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
-- **Work at height — go 07-09 h, 15-17 h only.** Limited by wind, rain. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 13-15 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
-- **No weather limits:** Outdoor labour, Concrete pour, Crane lifts, Earthworks.
+- **Concrete pour — go 07-12 h, 15-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Asphalt & surfacing — go 13-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
+- **Work at height — go 07-09 h, 10-11 h, 16-17 h only.** Limited by wind, rain. Clear roofs and scaffolds before storms.
+- **Painting & coatings — go 11-12 h, 13-17 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
+- **No weather limits:** Outdoor labour, Crane lifts, Earthworks.
 - UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.
 
 ## Wednesday 02 December
 
-**Wet day (10 mm): no concrete or asphalt window.**
+**Storms likely from 16:00: finish lifts, roof and asphalt work before then.**
 
-Rain 10 mm (chance up to 95 %) · storms low · WBGT peak 25.9 °C · gusts 10 m/s at hook height
+Rain 14 mm (chance up to 100 %) · storms likely · WBGT peak 25.3 °C · gusts 10 m/s at hook height
 
-- **Concrete pour — STOP.** Limited by rain. No pour window: postpone, or pour under cover.
-- **Asphalt & surfacing — STOP.** Limited by rain or wet surface. No dry window: do not lay or spray.
+- **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
+- **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
+- **Work at height — STOP.** Limited by rain, storms. Keep off roofs and scaffolds.
 - **Painting & coatings — STOP.** Limited by humidity or dew, rain. Too humid or wet for painting and coatings.
-- **Work at height — go 07-09 h only.** Limited by rain. Clear roofs and scaffolds before storms.
-- **Earthworks — go 07-12 h only.** Limited by wet ground, rain. Protect formation and stockpiles. Ground wet after 8 mm in 24 h.
-- **No weather limits:** Outdoor labour, Crane lifts.
+- **Earthworks — STOP.** Limited by rain, wet ground. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 12 mm in 24 h.
+- **Crane lifts — go 07-12 h, 13-15 h only.** Limited by storms. Check the anemometer before each lift.
+- **No weather limits:** Outdoor labour.
+
+## Thursday 03 December
+
+**Pour concrete 07-11 h; fast drying limits the rest of the day.**
+
+Rain 0 mm (chance up to 48 %) · storms low · WBGT peak 24.9 °C · gusts 19 m/s at hook height
+
+- **Painting & coatings — STOP.** Limited by humidity or dew. Too humid or wet for painting and coatings.
+- **Concrete pour — go 07-11 h, 13-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Asphalt & surfacing — go 07-12 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
+- **Crane lifts — go 07-11 h only.** Limited by wind. Check the anemometer before each lift.
+- **Work at height — go 07-10 h only.** Limited by wind. Clear roofs and scaffolds before storms.
+- **Earthworks — go 13-17 h only.** Limited by wet ground. Protect formation and stockpiles. Ground wet after 9 mm in 24 h.
+- **No weather limits:** Outdoor labour.
 
 ## Outlook
 
-- **Thursday 03 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 1 mm (58 %); concrete 7 h go.
-- **Friday 04 December**: Storms possible from 13:00: do exposed work in the morning. Rain 13 mm (75 %); concrete 3 h go.
-- **Saturday 05 December**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (15 %); concrete 2 h go.
-- **Sunday 06 December**: Pour concrete 14-17 h; fast drying limits the rest of the day. Rain 1 mm (24 %); concrete 5 h go.
+- **Friday 04 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 18 mm (93 %); concrete 4 h go.
+- **Saturday 05 December**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (13 %); concrete 2 h go.
+- **Sunday 06 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 1 mm (24 %); concrete 6 h go.
+- **Monday 07 December**: Good working day: no weather limits on any trade. Rain 0 mm (5 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
