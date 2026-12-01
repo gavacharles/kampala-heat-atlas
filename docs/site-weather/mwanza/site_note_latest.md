@@ -1,6 +1,6 @@
 # Site note · Mwanza
 
-Issued Tuesday 01 December 2026, 05:25 (Africa/Dar_es_Salaam). Site -2.5164, 32.9175. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 01 December 2026, 05:40 (Africa/Dar_es_Salaam). Site -2.5164, 32.9175. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 01 December
 

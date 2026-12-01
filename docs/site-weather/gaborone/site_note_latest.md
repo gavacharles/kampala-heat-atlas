@@ -1,6 +1,6 @@
 # Site note · Gaborone
 
-Issued Tuesday 01 December 2026, 04:25 (Africa/Gaborone). Site -24.6282, 25.9231. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 01 December 2026, 04:45 (Africa/Gaborone). Site -24.6282, 25.9231. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 01 December
 
