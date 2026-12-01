@@ -1,6 +1,6 @@
 # Site note · Doha
 
-Issued Tuesday 01 December 2026, 05:15 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 01 December 2026, 05:25 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 01 December
 

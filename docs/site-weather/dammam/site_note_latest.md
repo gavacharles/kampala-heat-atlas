@@ -1,6 +1,6 @@
 # Site note · Dammam
 
-Issued Tuesday 01 December 2026, 05:16 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 01 December 2026, 05:26 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 01 December
 
