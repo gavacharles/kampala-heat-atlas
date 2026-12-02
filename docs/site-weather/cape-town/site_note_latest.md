@@ -1,6 +1,6 @@
 # Site note · Cape Town
 
-Issued Wednesday 02 December 2026, 04:39 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 02 December 2026, 05:50 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 02 December
 
@@ -29,15 +29,15 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 19.8 °C · gusts 19 m/s
 
 ## Friday 04 December
 
-**Pour concrete 07-09 h; rain limits the rest of the day.**
+**Pour concrete 07-08 h; rain limits the rest of the day.**
 
-Rain 1 mm (chance up to 83 %) · storms low · WBGT peak 20.0 °C · gusts 19 m/s at hook height
+Rain 1 mm (chance up to 82 %) · storms low · WBGT peak 20.0 °C · gusts 19 m/s at hook height
 
-- **Concrete pour — go 07-09 h, 16-17 h only.** Limited by rain, fast drying. Curing cover and windbreaks ready.
+- **Concrete pour — go 07-08 h, 16-17 h only.** Limited by rain, fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 16-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Crane lifts — go 07-08 h only.** Limited by wind. Check the anemometer before each lift.
 - **Work at height — go 07-08 h only.** Limited by wind, rain. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 07-11 h, 16-17 h only.** Limited by rain. Check the surface is 3 °C above dew point.
+- **Painting & coatings — go 07-10 h, 16-17 h only.** Limited by rain. Check the surface is 3 °C above dew point.
 - **Earthworks — go 07-11 h, 13-17 h only.** Limited by rain. Protect formation and stockpiles.
 - **No weather limits:** Outdoor labour.
 

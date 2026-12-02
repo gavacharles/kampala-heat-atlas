@@ -1,6 +1,6 @@
 # Site note · Maputo
 
-Issued Wednesday 02 December 2026, 04:39 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Wednesday 02 December 2026, 05:50 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Wednesday 02 December
 
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 31.6 °C · gusts 12 m/s
 
 **Heat stress: stop moderate work in the sun 11-13 h.**
 
-Rain 0 mm (chance up to 27 %) · storms low · WBGT peak 31.8 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 30 %) · storms low · WBGT peak 31.8 °C · gusts 16 m/s at hook height
 
 - **Outdoor labour — STOP moderate work in sun.** Work/rest cycles 08-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — STOP.** Limited by fast drying. No pour window: postpone, or pour under cover.
@@ -32,7 +32,7 @@ Rain 5 mm (chance up to 76 %) · storms low · WBGT peak 31.1 °C · gusts 25 m/
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-09 h only.** Limited by fast drying, rain. Curing cover and windbreaks ready.
-- **Asphalt & surfacing — go 15-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
+- **Asphalt & surfacing — go 15-16 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Crane lifts — go 08-13 h, 15-17 h only.** Limited by wind. Check the anemometer before each lift.
 - **Work at height — go 08-09 h, 11-13 h only.** Limited by wind, rain. Clear roofs and scaffolds before storms.
 - **Painting & coatings — go 11-13 h, 14-17 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
@@ -41,8 +41,8 @@ Rain 5 mm (chance up to 76 %) · storms low · WBGT peak 31.1 °C · gusts 25 m/
 
 ## Outlook
 
-- **Saturday 05 December**: Pour concrete 10-12 h; fast drying limits the rest of the day. Rain 1 mm (26 %); concrete 3 h go.
-- **Sunday 06 December**: Good working day: no weather limits on any trade. Rain 0 mm (22 %); concrete 8 h go.
+- **Saturday 05 December**: Pour concrete 10-12 h; fast drying limits the rest of the day. Rain 1 mm (23 %); concrete 3 h go.
+- **Sunday 06 December**: Good working day: no weather limits on any trade. Rain 0 mm (32 %); concrete 8 h go.
 - **Monday 07 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 1 mm (16 %); concrete 4 h go.
 - **Tuesday 08 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 3 h go.
 

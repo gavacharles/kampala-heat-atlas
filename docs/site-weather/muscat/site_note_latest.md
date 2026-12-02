@@ -1,12 +1,12 @@
 # Site note · Muscat
 
-Issued Wednesday 02 December 2026, 06:43 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 02 December 2026, 07:54 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 02 December
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 26.6 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.6 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 07-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 07-12 h, 13-14 h, 16-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.

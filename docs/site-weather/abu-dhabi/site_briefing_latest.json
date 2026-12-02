@@ -2,7 +2,7 @@
  "site": "Abu Dhabi",
  "lat": 24.4539,
  "lon": 54.3773,
- "issued": "2026-12-02 06:42",
+ "issued": "2026-12-02 07:53",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -744,20 +744,20 @@
   {
    "date": "2026-12-04",
    "day": "Friday 04 December",
-   "headline": "Some limits today: check your trade below.",
+   "headline": "Pour concrete 10-11 h; fast drying limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
+     "status": "LIMITED",
+     "label": "go 10-11 h only",
+     "go_hours": 1,
+     "windows": "10-11 h",
      "causes": [
       "fast drying",
       "rain"
      ],
-     "action": "No pour window: postpone, or pour under cover.",
+     "action": "Curing cover and windbreaks ready.",
      "hours": [
       [
        7,
@@ -773,7 +773,7 @@
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -902,9 +902,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 11-12 h, 13-17 h only",
-     "go_hours": 5,
-     "windows": "11-12 h, 13-17 h",
+     "label": "go 10-12 h, 13-17 h only",
+     "go_hours": 6,
+     "windows": "10-12 h, 13-17 h",
      "causes": [
       "rain",
       "humidity or dew"
@@ -925,7 +925,7 @@
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -1101,16 +1101,16 @@
    ],
    "facts": {
     "rain_mm": 2.0,
-    "rain_chance": 57,
+    "rain_chance": 63,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.9,
     "gust_hook_max": 14.2,
     "go_hours": {
-     "concrete": 0,
+     "concrete": 1,
      "asphalt": 3,
      "height": 2,
-     "coatings": 5,
+     "coatings": 6,
      "earthworks": 7,
      "labour": 9,
      "crane": 9

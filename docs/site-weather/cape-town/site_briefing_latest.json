@@ -2,7 +2,7 @@
  "site": "Cape Town",
  "lat": -33.9249,
  "lon": 18.4241,
- "issued": "2026-12-02 04:39",
+ "issued": "2026-12-02 05:50",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -748,15 +748,15 @@
   {
    "date": "2026-12-04",
    "day": "Friday 04 December",
-   "headline": "Pour concrete 07-09 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 07-08 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-09 h, 16-17 h only",
-     "go_hours": 3,
-     "windows": "07-09 h, 16-17 h",
+     "label": "go 07-08 h, 16-17 h only",
+     "go_hours": 2,
+     "windows": "07-08 h, 16-17 h",
      "causes": [
       "rain",
       "fast drying"
@@ -769,11 +769,11 @@
       ],
       [
        8,
-       0
+       1
       ],
       [
        9,
-       1
+       2
       ],
       [
        10,
@@ -823,7 +823,7 @@
       ],
       [
        9,
-       1
+       2
       ],
       [
        10,
@@ -956,9 +956,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 07-11 h, 16-17 h only",
-     "go_hours": 5,
-     "windows": "07-11 h, 16-17 h",
+     "label": "go 07-10 h, 16-17 h only",
+     "go_hours": 4,
+     "windows": "07-10 h, 16-17 h",
      "causes": [
       "rain"
      ],
@@ -978,7 +978,7 @@
       ],
       [
        10,
-       0
+       1
       ],
       [
        11,
@@ -1104,17 +1104,17 @@
    "extras": [],
    "facts": {
     "rain_mm": 1.1,
-    "rain_chance": 83,
+    "rain_chance": 82,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 20.0,
     "gust_hook_max": 19.0,
     "go_hours": {
-     "concrete": 3,
+     "concrete": 2,
      "asphalt": 1,
      "crane": 1,
      "height": 1,
-     "coatings": 5,
+     "coatings": 4,
      "earthworks": 8,
      "labour": 9
     }
