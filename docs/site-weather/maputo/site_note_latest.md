@@ -1,6 +1,6 @@
 # Site note · Maputo
 
-Issued Wednesday 02 December 2026, 04:25 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Wednesday 02 December 2026, 04:39 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Wednesday 02 December
 
