@@ -1,6 +1,6 @@
 # Site note · Durban
 
-Issued Thursday 03 December 2026, 04:24 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 03 December 2026, 04:42 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 03 December
 
