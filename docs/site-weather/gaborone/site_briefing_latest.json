@@ -2,7 +2,7 @@
  "site": "Gaborone",
  "lat": -24.6282,
  "lon": 25.9231,
- "issued": "2026-12-03 04:43",
+ "issued": "2026-12-03 05:52",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -60,12 +60,11 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "label": "go 08-10 h, 14-16 h only",
+     "go_hours": 4,
+     "windows": "08-10 h, 14-16 h",
      "causes": [
-      "fast drying",
-      "rain"
+      "fast drying"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -91,11 +90,11 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
@@ -107,9 +106,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -137,7 +136,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -333,15 +332,15 @@
    "extras": [],
    "facts": {
     "rain_mm": 1.9,
-    "rain_chance": 63,
+    "rain_chance": 83,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 29.5,
     "gust_hook_max": 13.1,
     "go_hours": {
      "labour": 4,
-     "concrete": 2,
-     "asphalt": 5,
+     "concrete": 4,
+     "asphalt": 6,
      "height": 7,
      "coatings": 7,
      "crane": 8,
@@ -676,7 +675,7 @@
    ],
    "facts": {
     "rain_mm": 0.7,
-    "rain_chance": 37,
+    "rain_chance": 49,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.6,
@@ -1356,7 +1355,7 @@
    ],
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 14,
+    "rain_chance": 10,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.4,
@@ -1697,7 +1696,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 4,
+    "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.3,

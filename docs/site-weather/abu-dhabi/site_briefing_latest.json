@@ -2,7 +2,7 @@
  "site": "Abu Dhabi",
  "lat": 24.4539,
  "lon": 54.3773,
- "issued": "2026-12-03 06:41",
+ "issued": "2026-12-03 07:50",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -375,24 +375,23 @@
   {
    "date": "2026-12-04",
    "day": "Friday 04 December",
-   "headline": "Pour concrete 08-10 h; fast drying limits the rest of the day.",
+   "headline": "Pour concrete 07-10 h; fast drying limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "label": "go 07-10 h only",
+     "go_hours": 3,
+     "windows": "07-10 h",
      "causes": [
-      "fast drying",
-      "rain"
+      "fast drying"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
       [
        7,
-       1
+       0
       ],
       [
        8,
@@ -536,8 +535,7 @@
      "go_hours": 8,
      "windows": "08-12 h, 13-17 h",
      "causes": [
-      "humidity or dew",
-      "rain"
+      "humidity or dew"
      ],
      "action": "Check the surface is 3 \u00b0C above dew point.",
      "hours": [
@@ -729,13 +727,13 @@
    ],
    "facts": {
     "rain_mm": 1.0,
-    "rain_chance": 66,
+    "rain_chance": 45,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.7,
     "gust_hook_max": 14.2,
     "go_hours": {
-     "concrete": 2,
+     "concrete": 3,
      "asphalt": 8,
      "height": 5,
      "coatings": 8,

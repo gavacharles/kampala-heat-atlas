@@ -1,12 +1,12 @@
 # Site note · Dakar
 
-Issued Thursday 03 December 2026, 02:41 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 03 December 2026, 03:51 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 03 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.7 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 25.7 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by fast drying. No pour window: postpone, or pour under cover.
 - **Work at height — go 08-13 h only.** Limited by wind. Clear roofs and scaffolds before storms.
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.7 °C · gusts 14 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.4 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 23.4 °C · gusts 14 m/s at hook height
 
 - **Work at height — go 08-10 h, 14-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.
@@ -29,7 +29,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.4 °C · gusts 14 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 23.1 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.1 °C · gusts 14 m/s at hook height
 
 - **Work at height — go 08-10 h, 14-16 h only.** Limited by wind. Clear roofs and scaffolds before storms.
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.
@@ -40,7 +40,7 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 23.1 °C · gusts 14 m/s
 ## Outlook
 
 - **Sunday 06 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
-- **Monday 07 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 1 h go.
+- **Monday 07 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 1 h go.
 - **Tuesday 08 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (5 %); concrete 2 h go.
 - **Wednesday 09 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (6 %); concrete 1 h go.
 
