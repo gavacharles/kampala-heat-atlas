@@ -1,12 +1,12 @@
 # Site note · Gaborone
 
-Issued Friday 04 December 2026, 04:33 (Africa/Gaborone). Site -24.6282, 25.9231. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 04 December 2026, 05:43 (Africa/Gaborone). Site -24.6282, 25.9231. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 04 December
 
 **Pour concrete 08-09 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 45 %) · storms low · WBGT peak 27.3 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 35 %) · storms low · WBGT peak 27.3 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 08-09 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 08-12 h only.** Limited by wind. Check the anemometer before each lift.
@@ -18,7 +18,7 @@ Rain 0 mm (chance up to 45 %) · storms low · WBGT peak 27.3 °C · gusts 16 m/
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 25.0 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.0 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by fast drying. No pour window: postpone, or pour under cover.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -28,7 +28,7 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 25.0 °C · gusts 12 m/s
 
 **Pour concrete 08-09 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 35 %) · storms low · WBGT peak 25.6 °C · gusts 18 m/s at hook height
+Rain 1 mm (chance up to 25 %) · storms low · WBGT peak 25.6 °C · gusts 18 m/s at hook height
 
 - **Concrete pour — go 08-09 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 09-11 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -39,8 +39,8 @@ Rain 1 mm (chance up to 35 %) · storms low · WBGT peak 25.6 °C · gusts 18 m/
 
 ## Outlook
 
-- **Monday 07 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (6 %); concrete 1 h go.
-- **Tuesday 08 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (6 %); concrete 1 h go.
+- **Monday 07 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (10 %); concrete 1 h go.
+- **Tuesday 08 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (16 %); concrete 1 h go.
 - **Wednesday 09 December**: Some limits today: check your trade below. Rain 0 mm (30 %); concrete 0 h go.
 - **Thursday 10 December**: Some limits today: check your trade below. Rain 0 mm (35 %); concrete 0 h go.
 

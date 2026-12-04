@@ -2,13 +2,13 @@
  "site": "Arua",
  "lat": 3.0201,
  "lon": 30.9111,
- "issued": "2026-12-04 05:33",
+ "issued": "2026-12-04 06:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
    "date": "2026-12-04",
    "day": "Friday 04 December",
-   "headline": "Pour concrete 15-17 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 14-17 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "earthworks",
@@ -61,9 +61,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 15-17 h only",
-     "go_hours": 2,
-     "windows": "15-17 h",
+     "label": "go 14-17 h only",
+     "go_hours": 3,
+     "windows": "14-17 h",
      "causes": [
       "rain"
      ],
@@ -87,11 +87,11 @@
       ],
       [
        12,
-       2
+       1
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -199,12 +199,12 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 15-17 h only",
-     "go_hours": 2,
-     "windows": "15-17 h",
+     "label": "go 14-17 h only",
+     "go_hours": 3,
+     "windows": "14-17 h",
      "causes": [
-      "rain",
-      "humidity or dew"
+      "humidity or dew",
+      "rain"
      ],
      "action": "Check the surface is 3 \u00b0C above dew point.",
      "hours": [
@@ -230,7 +230,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -337,17 +337,17 @@
    ],
    "facts": {
     "rain_mm": 14.7,
-    "rain_chance": 86,
+    "rain_chance": 57,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.1,
     "gust_hook_max": 9.8,
     "go_hours": {
      "earthworks": 0,
-     "concrete": 2,
+     "concrete": 3,
      "asphalt": 2,
      "height": 4,
-     "coatings": 2,
+     "coatings": 3,
      "labour": 8,
      "crane": 8
     }
@@ -362,9 +362,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 08-13 h, 14-16 h only",
+     "go_hours": 7,
+     "windows": "08-13 h, 14-16 h",
      "causes": [
       "rain"
      ],
@@ -392,11 +392,11 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
@@ -408,59 +408,13 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
-     "causes": [
-      "rain or wet surface"
-     ],
-     "action": "Never lay or spray on a wet surface.",
-     "hours": [
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       10,
-       0
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       12,
-       0
-      ],
-      [
-       14,
-       1
-      ],
-      [
-       15,
-       1
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
-    {
-     "key": "coatings",
-     "trade": "Painting & coatings",
-     "status": "LIMITED",
      "label": "go 08-13 h, 14-16 h only",
      "go_hours": 7,
      "windows": "08-13 h, 14-16 h",
      "causes": [
-      "rain"
+      "rain or wet surface"
      ],
-     "action": "Check the surface is 3 \u00b0C above dew point.",
+     "action": "Never lay or spray on a wet surface.",
      "hours": [
       [
        8,
@@ -629,6 +583,50 @@
      ]
     },
     {
+     "key": "coatings",
+     "trade": "Painting & coatings",
+     "status": "GO",
+     "label": "no limits",
+     "go_hours": 8,
+     "windows": "08-13 h, 14-17 h",
+     "causes": [],
+     "action": "No weather limits.",
+     "hours": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       15,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ]
+    },
+    {
      "key": "earthworks",
      "trade": "Earthworks",
      "status": "GO",
@@ -679,18 +677,18 @@
    ],
    "facts": {
     "rain_mm": 1.6,
-    "rain_chance": 59,
+    "rain_chance": 57,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.8,
     "gust_hook_max": 9.0,
     "go_hours": {
-     "concrete": 5,
-     "asphalt": 5,
-     "coatings": 7,
+     "concrete": 7,
+     "asphalt": 7,
      "labour": 8,
      "crane": 8,
      "height": 8,
+     "coatings": 8,
      "earthworks": 8
     }
    }
@@ -1030,7 +1028,7 @@
    ],
    "facts": {
     "rain_mm": 7.4,
-    "rain_chance": 95,
+    "rain_chance": 94,
     "storm": "possible",
     "storm_from": "16",
     "wbgt_peak": 25.3,
@@ -1384,7 +1382,7 @@
    ],
    "facts": {
     "rain_mm": 1.3,
-    "rain_chance": 84,
+    "rain_chance": 82,
     "storm": "possible",
     "storm_from": "16",
     "wbgt_peak": 25.2,
@@ -1723,7 +1721,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 35,
+    "rain_chance": 43,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.7,

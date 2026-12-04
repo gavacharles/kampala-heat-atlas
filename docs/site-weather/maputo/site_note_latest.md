@@ -1,12 +1,12 @@
 # Site note · Maputo
 
-Issued Friday 04 December 2026, 04:33 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 04 December 2026, 05:43 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 04 December
 
 **Some limits today: check your trade below.**
 
-Rain 2 mm (chance up to 80 %) · storms low · WBGT peak 30.9 °C · gusts 27 m/s at hook height
+Rain 2 mm (chance up to 100 %) · storms low · WBGT peak 30.9 °C · gusts 27 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by fast drying. No pour window: postpone, or pour under cover.
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
@@ -19,7 +19,7 @@ Rain 2 mm (chance up to 80 %) · storms low · WBGT peak 30.9 °C · gusts 27 m/
 
 **Some limits today: check your trade below.**
 
-Rain 1 mm (chance up to 33 %) · storms low · WBGT peak 22.7 °C · gusts 12 m/s at hook height
+Rain 1 mm (chance up to 27 %) · storms low · WBGT peak 22.7 °C · gusts 12 m/s at hook height
 
 - **Asphalt & surfacing — go 08-10 h, 15-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Work at height — go 08-10 h, 12-13 h, 14-17 h only.** Limited by rain. Clear roofs and scaffolds before storms.
@@ -41,8 +41,8 @@ Rain 1 mm (chance up to 27 %) · storms low · WBGT peak 24.7 °C · gusts 10 m/
 
 ## Outlook
 
-- **Monday 07 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (13 %); concrete 3 h go.
-- **Tuesday 08 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 2 h go.
+- **Monday 07 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (12 %); concrete 3 h go.
+- **Tuesday 08 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
 - **Wednesday 09 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (10 %); concrete 3 h go.
 - **Thursday 10 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 1 mm (34 %); concrete 3 h go.
 

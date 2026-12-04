@@ -1,12 +1,12 @@
 # Site note · Mbale
 
-Issued Friday 04 December 2026, 05:32 (Africa/Kampala). Site 1.0821, 34.1750. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 04 December 2026, 06:43 (Africa/Kampala). Site 1.0821, 34.1750. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 04 December
 
 **Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
 
-Rain 10 mm (chance up to 82 %) · storms likely · WBGT peak 27.9 °C · gusts 7 m/s at hook height
+Rain 10 mm (chance up to 96 %) · storms likely · WBGT peak 27.9 °C · gusts 7 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Concrete pour — go 08-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -24,7 +24,7 @@ Rain 10 mm (chance up to 82 %) · storms likely · WBGT peak 27.9 °C · gusts 7
 Rain 2 mm (chance up to 92 %) · storms possible · WBGT peak 28.0 °C · gusts 7 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
-- **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
+- **Concrete pour — go 08-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Crane lifts — go 08-13 h only.** Limited by storms. Check the anemometer before each lift.
 - **Work at height — go 09-13 h only.** Limited by rain, storms. Clear roofs and scaffolds before storms.
 - **Painting & coatings — go 10-13 h only.** Limited by rain, humidity or dew. Check the surface is 3 °C above dew point.
@@ -37,7 +37,7 @@ Rain 2 mm (chance up to 92 %) · storms possible · WBGT peak 28.0 °C · gusts 
 
 **Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
 
-Rain 7 mm (chance up to 99 %) · storms likely · WBGT peak 27.1 °C · gusts 6 m/s at hook height
+Rain 7 mm (chance up to 95 %) · storms likely · WBGT peak 27.1 °C · gusts 6 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Concrete pour — go 08-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -51,9 +51,9 @@ Rain 7 mm (chance up to 99 %) · storms likely · WBGT peak 27.1 °C · gusts 6 
 
 ## Outlook
 
-- **Monday 07 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 10 mm (86 %); concrete 2 h go.
-- **Tuesday 08 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 10 mm (94 %); concrete 1 h go.
-- **Wednesday 09 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 3 mm (94 %); concrete 2 h go.
+- **Monday 07 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 10 mm (88 %); concrete 3 h go.
+- **Tuesday 08 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 10 mm (94 %); concrete 2 h go.
+- **Wednesday 09 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 3 mm (92 %); concrete 2 h go.
 - **Thursday 10 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (76 %); concrete 3 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
