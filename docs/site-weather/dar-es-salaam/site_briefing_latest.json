@@ -2,62 +2,14 @@
  "site": "Dar es Salaam",
  "lat": -6.7924,
  "lon": 39.2083,
- "issued": "2026-12-05 05:30",
+ "issued": "2026-12-05 06:42",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
    "date": "2026-12-05",
    "day": "Saturday 05 December",
-   "headline": "Wet day (2 mm): no concrete or asphalt window.",
+   "headline": "Pour concrete 08-11 h; fast drying limits the rest of the day.",
    "rows": [
-    {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "fast drying",
-      "rain",
-      "storms"
-     ],
-     "action": "No pour window: postpone, or pour under cover.",
-     "hours": [
-      [
-       8,
-       2
-      ],
-      [
-       9,
-       2
-      ],
-      [
-       10,
-       1
-      ],
-      [
-       11,
-       2
-      ],
-      [
-       12,
-       1
-      ],
-      [
-       14,
-       1
-      ],
-      [
-       15,
-       1
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
@@ -66,8 +18,7 @@
      "go_hours": 0,
      "windows": "",
      "causes": [
-      "rain or wet surface",
-      "storms"
+      "rain or wet surface"
      ],
      "action": "No dry window: do not lay or spray.",
      "hours": [
@@ -106,48 +57,49 @@
      ]
     },
     {
-     "key": "crane",
-     "trade": "Crane lifts",
+     "key": "concrete",
+     "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 12-13 h, 14-17 h only",
-     "go_hours": 4,
-     "windows": "12-13 h, 14-17 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
-      "storms"
+      "fast drying",
+      "rain"
      ],
-     "action": "Check the anemometer before each lift.",
+     "action": "Curing cover and windbreaks ready.",
      "hours": [
       [
        8,
-       1
+       0
       ],
       [
        9,
-       1
+       0
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
-       1
+       2
       ],
       [
        12,
-       0
+       1
       ],
       [
        14,
-       0
+       1
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
@@ -155,19 +107,18 @@
      "key": "height",
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 14-15 h only",
-     "go_hours": 1,
-     "windows": "14-15 h",
+     "label": "go 08-09 h, 14-15 h only",
+     "go_hours": 2,
+     "windows": "08-09 h, 14-15 h",
      "causes": [
       "rain",
-      "storms",
       "wind"
      ],
      "action": "Clear roofs and scaffolds before storms.",
      "hours": [
       [
        8,
-       1
+       0
       ],
       [
        9,
@@ -203,9 +154,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 14-17 h only",
-     "go_hours": 3,
-     "windows": "14-17 h",
+     "label": "go 08-09 h, 14-17 h only",
+     "go_hours": 4,
+     "windows": "08-09 h, 14-17 h",
      "causes": [
       "rain"
      ],
@@ -213,7 +164,7 @@
      "hours": [
       [
        8,
-       1
+       0
       ],
       [
        9,
@@ -336,6 +287,50 @@
        1
       ]
      ]
+    },
+    {
+     "key": "crane",
+     "trade": "Crane lifts",
+     "status": "GO",
+     "label": "no limits",
+     "go_hours": 8,
+     "windows": "08-13 h, 14-17 h",
+     "causes": [],
+     "action": "No weather limits.",
+     "hours": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       15,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ]
     }
    ],
    "extras": [
@@ -343,19 +338,19 @@
    ],
    "facts": {
     "rain_mm": 2.2,
-    "rain_chance": 76,
-    "storm": "possible",
-    "storm_from": "08",
+    "rain_chance": 40,
+    "storm": "low",
+    "storm_from": "",
     "wbgt_peak": 30.1,
     "gust_hook_max": 13.2,
     "go_hours": {
-     "concrete": 0,
      "asphalt": 0,
-     "crane": 4,
-     "height": 1,
-     "coatings": 3,
+     "concrete": 3,
+     "height": 2,
+     "coatings": 4,
      "earthworks": 6,
-     "labour": 0
+     "labour": 0,
+     "crane": 8
     }
    }
   },
@@ -686,7 +681,7 @@
    ],
    "facts": {
     "rain_mm": 0.6,
-    "rain_chance": 47,
+    "rain_chance": 33,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 30.2,
@@ -816,15 +811,15 @@
      "hours": [
       [
        8,
-       1
+       2
       ],
       [
        9,
-       1
+       2
       ],
       [
        10,
-       1
+       2
       ],
       [
        11,
@@ -1040,7 +1035,7 @@
    ],
    "facts": {
     "rain_mm": 2.8,
-    "rain_chance": 63,
+    "rain_chance": 76,
     "storm": "possible",
     "storm_from": "08",
     "wbgt_peak": 30.5,
@@ -1059,7 +1054,7 @@
   {
    "date": "2026-12-08",
    "day": "Tuesday 08 December",
-   "headline": "Storms likely from 12:00: finish lifts, roof and asphalt work before then.",
+   "headline": "Wet day (4 mm): no concrete or asphalt window.",
    "rows": [
     {
      "key": "concrete",
@@ -1076,19 +1071,19 @@
      "hours": [
       [
        8,
-       2
+       1
       ],
       [
        9,
-       2
+       1
       ],
       [
        10,
-       2
+       1
       ],
       [
        11,
-       2
+       1
       ],
       [
        12,
@@ -1096,11 +1091,11 @@
       ],
       [
        14,
-       2
+       1
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
@@ -1127,11 +1122,11 @@
       ],
       [
        9,
-       2
+       1
       ],
       [
        10,
-       2
+       1
       ],
       [
        11,
@@ -1278,7 +1273,7 @@
       ],
       [
        12,
-       2
+       1
       ],
       [
        14,
@@ -1394,9 +1389,9 @@
    ],
    "facts": {
     "rain_mm": 4.4,
-    "rain_chance": 79,
-    "storm": "likely",
-    "storm_from": "12",
+    "rain_chance": 76,
+    "storm": "possible",
+    "storm_from": "09",
     "wbgt_peak": 30.7,
     "gust_hook_max": 11.5,
     "go_hours": {
@@ -1415,53 +1410,6 @@
    "day": "Wednesday 09 December",
    "headline": "Storms likely from 11:00: finish lifts, roof and asphalt work before then.",
    "rows": [
-    {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "rain",
-      "storms"
-     ],
-     "action": "No pour window: postpone, or pour under cover.",
-     "hours": [
-      [
-       8,
-       1
-      ],
-      [
-       9,
-       2
-      ],
-      [
-       10,
-       2
-      ],
-      [
-       11,
-       2
-      ],
-      [
-       12,
-       2
-      ],
-      [
-       14,
-       2
-      ],
-      [
-       15,
-       1
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
@@ -1510,99 +1458,6 @@
      ]
     },
     {
-     "key": "crane",
-     "trade": "Crane lifts",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "storms"
-     ],
-     "action": "No safe lift window: leave the crane in free slew.",
-     "hours": [
-      [
-       8,
-       1
-      ],
-      [
-       9,
-       1
-      ],
-      [
-       10,
-       1
-      ],
-      [
-       11,
-       2
-      ],
-      [
-       12,
-       2
-      ],
-      [
-       14,
-       1
-      ],
-      [
-       15,
-       1
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
-    {
-     "key": "height",
-     "trade": "Work at height",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "storms",
-      "rain"
-     ],
-     "action": "Keep off roofs and scaffolds.",
-     "hours": [
-      [
-       8,
-       1
-      ],
-      [
-       9,
-       1
-      ],
-      [
-       10,
-       2
-      ],
-      [
-       11,
-       2
-      ],
-      [
-       12,
-       2
-      ],
-      [
-       14,
-       2
-      ],
-      [
-       15,
-       2
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
-    {
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "STOP",
@@ -1646,6 +1501,146 @@
       [
        16,
        1
+      ]
+     ]
+    },
+    {
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "LIMITED",
+     "label": "go 16-17 h only",
+     "go_hours": 1,
+     "windows": "16-17 h",
+     "causes": [
+      "rain",
+      "storms"
+     ],
+     "action": "Keep covers ready outside this window.",
+     "hours": [
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       2
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       14,
+       1
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       16,
+       0
+      ]
+     ]
+    },
+    {
+     "key": "crane",
+     "trade": "Crane lifts",
+     "status": "LIMITED",
+     "label": "go 16-17 h only",
+     "go_hours": 1,
+     "windows": "16-17 h",
+     "causes": [
+      "storms"
+     ],
+     "action": "Check the anemometer before each lift.",
+     "hours": [
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       14,
+       1
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       16,
+       0
+      ]
+     ]
+    },
+    {
+     "key": "height",
+     "trade": "Work at height",
+     "status": "LIMITED",
+     "label": "go 16-17 h only",
+     "go_hours": 1,
+     "windows": "16-17 h",
+     "causes": [
+      "storms",
+      "rain"
+     ],
+     "action": "Clear roofs and scaffolds before storms.",
+     "hours": [
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       14,
+       2
+      ],
+      [
+       15,
+       2
+      ],
+      [
+       16,
+       0
       ]
      ]
     },
@@ -1747,17 +1742,17 @@
    ],
    "facts": {
     "rain_mm": 3.6,
-    "rain_chance": 85,
+    "rain_chance": 80,
     "storm": "likely",
     "storm_from": "11",
     "wbgt_peak": 29.5,
     "gust_hook_max": 11.9,
     "go_hours": {
-     "concrete": 0,
      "asphalt": 0,
-     "crane": 0,
-     "height": 0,
      "coatings": 0,
+     "concrete": 1,
+     "crane": 1,
+     "height": 1,
      "earthworks": 5,
      "labour": 0
     }
@@ -1812,7 +1807,7 @@
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -1866,22 +1861,22 @@
     {
      "key": "crane",
      "trade": "Crane lifts",
-     "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "status": "STOP",
+     "label": "STOP",
+     "go_hours": 0,
+     "windows": "",
      "causes": [
       "storms"
      ],
-     "action": "Check the anemometer before each lift.",
+     "action": "No safe lift window: leave the crane in free slew.",
      "hours": [
       [
        8,
-       0
+       1
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
@@ -1912,23 +1907,23 @@
     {
      "key": "height",
      "trade": "Work at height",
-     "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "status": "STOP",
+     "label": "STOP",
+     "go_hours": 0,
+     "windows": "",
      "causes": [
       "storms",
       "rain"
      ],
-     "action": "Clear roofs and scaffolds before storms.",
+     "action": "Keep off roofs and scaffolds.",
      "hours": [
       [
        8,
-       0
+       1
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
@@ -1959,15 +1954,15 @@
     {
      "key": "coatings",
      "trade": "Painting & coatings",
-     "status": "LIMITED",
-     "label": "go 09-10 h only",
-     "go_hours": 1,
-     "windows": "09-10 h",
+     "status": "STOP",
+     "label": "STOP",
+     "go_hours": 0,
+     "windows": "",
      "causes": [
       "rain",
       "humidity or dew"
      ],
-     "action": "Check the surface is 3 \u00b0C above dew point.",
+     "action": "Too humid or wet for painting and coatings.",
      "hours": [
       [
        8,
@@ -1975,7 +1970,7 @@
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
@@ -2101,7 +2096,7 @@
    ],
    "facts": {
     "rain_mm": 2.6,
-    "rain_chance": 84,
+    "rain_chance": 88,
     "storm": "likely",
     "storm_from": "14",
     "wbgt_peak": 30.2,
@@ -2109,9 +2104,9 @@
     "go_hours": {
      "concrete": 0,
      "asphalt": 0,
-     "crane": 2,
-     "height": 2,
-     "coatings": 1,
+     "crane": 0,
+     "height": 0,
+     "coatings": 0,
      "earthworks": 6,
      "labour": 0
     }

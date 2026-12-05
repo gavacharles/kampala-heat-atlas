@@ -1,6 +1,6 @@
 # Site note · Abu Dhabi
 
-Issued Saturday 05 December 2026, 06:30 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 05 December 2026, 07:42 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 05 December
 
@@ -40,7 +40,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.8 °C · gusts 8 m/s 
 ## Outlook
 
 - **Tuesday 08 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
-- **Wednesday 09 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (8 %); concrete 6 h go.
+- **Wednesday 09 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 6 h go.
 - **Thursday 10 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Friday 11 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 

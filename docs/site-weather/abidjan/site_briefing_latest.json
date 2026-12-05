@@ -2,7 +2,7 @@
  "site": "Abidjan",
  "lat": 5.36,
  "lon": -4.0083,
- "issued": "2026-12-05 02:30",
+ "issued": "2026-12-05 03:42",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -60,9 +60,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-11 h only",
-     "go_hours": 3,
-     "windows": "08-11 h",
+     "label": "go 08-12 h only",
+     "go_hours": 4,
+     "windows": "08-12 h",
      "causes": [
       "rain",
       "storms"
@@ -83,7 +83,7 @@
       ],
       [
        11,
-       1
+       0
       ],
       [
        12,
@@ -340,14 +340,14 @@
    "extras": [],
    "facts": {
     "rain_mm": 2.9,
-    "rain_chance": 75,
+    "rain_chance": 76,
     "storm": "likely",
     "storm_from": "15",
     "wbgt_peak": 30.6,
     "gust_hook_max": 8.3,
     "go_hours": {
      "labour": 1,
-     "concrete": 3,
+     "concrete": 4,
      "asphalt": 3,
      "crane": 5,
      "height": 3,
@@ -691,7 +691,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 1.5,
-    "rain_chance": 90,
+    "rain_chance": 98,
     "storm": "likely",
     "storm_from": "14",
     "wbgt_peak": 29.6,
@@ -809,9 +809,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
       "rain",
       "storms"
@@ -832,7 +832,7 @@
       ],
       [
        11,
-       0
+       1
       ],
       [
        12,
@@ -1050,7 +1050,7 @@
     "go_hours": {
      "asphalt": 0,
      "labour": 3,
-     "concrete": 4,
+     "concrete": 3,
      "crane": 5,
      "height": 4,
      "coatings": 1,
@@ -1207,9 +1207,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-16 h only",
-     "go_hours": 7,
-     "windows": "08-13 h, 14-16 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
       "storms"
      ],
@@ -1241,7 +1241,7 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -1253,12 +1253,12 @@
      "key": "height",
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-16 h only",
-     "go_hours": 7,
-     "windows": "08-13 h, 14-16 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
-      "rain",
-      "storms"
+      "storms",
+      "rain"
      ],
      "action": "Clear roofs and scaffolds before storms.",
      "hours": [
@@ -1288,7 +1288,7 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -1300,9 +1300,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 11-13 h, 14-16 h only",
-     "go_hours": 4,
-     "windows": "11-13 h, 14-16 h",
+     "label": "go 11-13 h, 14-15 h only",
+     "go_hours": 3,
+     "windows": "11-13 h, 14-15 h",
      "causes": [
       "humidity or dew",
       "rain"
@@ -1335,7 +1335,7 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -1393,18 +1393,18 @@
    "extras": [],
    "facts": {
     "rain_mm": 1.8,
-    "rain_chance": 64,
+    "rain_chance": 60,
     "storm": "possible",
-    "storm_from": "16",
+    "storm_from": "15",
     "wbgt_peak": 31.6,
     "gust_hook_max": 9.0,
     "go_hours": {
      "labour": 1,
      "concrete": 5,
      "asphalt": 5,
-     "crane": 7,
-     "height": 7,
-     "coatings": 4,
+     "crane": 6,
+     "height": 6,
+     "coatings": 3,
      "earthworks": 7
     }
    }
@@ -1743,7 +1743,7 @@
    ],
    "facts": {
     "rain_mm": 3.6,
-    "rain_chance": 39,
+    "rain_chance": 31,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 31.1,
@@ -2082,7 +2082,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.9,
-    "rain_chance": 15,
+    "rain_chance": 24,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 31.0,

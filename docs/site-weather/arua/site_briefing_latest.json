@@ -2,7 +2,7 @@
  "site": "Arua",
  "lat": 3.0201,
  "lon": 30.9111,
- "issued": "2026-12-05 05:30",
+ "issued": "2026-12-05 06:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -333,7 +333,7 @@
    ],
    "facts": {
     "rain_mm": 0.4,
-    "rain_chance": 20,
+    "rain_chance": 16,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.9,
@@ -704,7 +704,7 @@
   {
    "date": "2026-12-07",
    "day": "Monday 07 December",
-   "headline": "Storms possible from 15:00: do exposed work in the morning.",
+   "headline": "Storms possible from 16:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "concrete",
@@ -746,11 +746,11 @@
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
-       2
+       1
       ]
      ]
     },
@@ -793,7 +793,7 @@
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
@@ -805,9 +805,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-15 h only",
-     "go_hours": 6,
-     "windows": "08-13 h, 14-15 h",
+     "label": "go 08-13 h, 14-16 h only",
+     "go_hours": 7,
+     "windows": "08-13 h, 14-16 h",
      "causes": [
       "storms"
      ],
@@ -839,7 +839,7 @@
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
@@ -851,12 +851,12 @@
      "key": "height",
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 08-12 h, 14-15 h only",
-     "go_hours": 5,
-     "windows": "08-12 h, 14-15 h",
+     "label": "go 08-12 h, 14-16 h only",
+     "go_hours": 6,
+     "windows": "08-12 h, 14-16 h",
      "causes": [
-      "storms",
-      "wind"
+      "wind",
+      "storms"
      ],
      "action": "Clear roofs and scaffolds before storms.",
      "hours": [
@@ -886,7 +886,7 @@
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
@@ -898,9 +898,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 11-13 h, 14-15 h only",
-     "go_hours": 3,
-     "windows": "11-13 h, 14-15 h",
+     "label": "go 11-13 h, 14-16 h only",
+     "go_hours": 4,
+     "windows": "11-13 h, 14-16 h",
      "causes": [
       "humidity or dew",
       "rain"
@@ -933,7 +933,7 @@
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
@@ -1037,17 +1037,17 @@
    ],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 81,
+    "rain_chance": 73,
     "storm": "possible",
-    "storm_from": "15",
+    "storm_from": "16",
     "wbgt_peak": 25.6,
     "gust_hook_max": 13.5,
     "go_hours": {
      "concrete": 4,
      "asphalt": 3,
-     "crane": 6,
-     "height": 5,
-     "coatings": 3,
+     "crane": 7,
+     "height": 6,
+     "coatings": 4,
      "earthworks": 0,
      "labour": 8
     }
@@ -1378,7 +1378,7 @@
    ],
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 47,
+    "rain_chance": 24,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.9,
@@ -1715,7 +1715,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 49,
+    "rain_chance": 41,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.0,
@@ -1771,11 +1771,11 @@
       ],
       [
        14,
-       1
+       2
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
@@ -2058,7 +2058,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.9,
-    "rain_chance": 73,
+    "rain_chance": 75,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.3,
