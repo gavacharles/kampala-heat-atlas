@@ -1,45 +1,45 @@
 # Site note · Manama
 
-Issued Saturday 05 December 2026, 06:43 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
-
-## Saturday 05 December
-
-**Good working day: no weather limits on any trade.**
-
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.0 °C · gusts 10 m/s at hook height
-
-- **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
-- Dust: PM2.5 up to 36 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
+Issued Sunday 06 December 2026, 05:16 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 06 December
 
-**Pour concrete 07-11 h; fast drying limits the rest of the day.**
+**Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.4 °C · gusts 9 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.2 °C · gusts 8 m/s at hook height
 
-- **Concrete pour — go 07-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Concrete pour — go 07-12 h, 15-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
-- Dust: PM2.5 up to 39 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
+- Dust: PM2.5 up to 38 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
 
 ## Monday 07 December
 
-**Pour concrete 13-17 h; fast drying limits the rest of the day.**
+**Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 27 %) · storms low · WBGT peak 22.9 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 15 %) · storms low · WBGT peak 24.4 °C · gusts 12 m/s at hook height
 
-- **Concrete pour — go 07-10 h, 13-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
-- **Work at height — go 07-10 h, 16-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 07-12 h, 13-16 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
-- **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Earthworks.
-- Dust: PM2.5 up to 83 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
-- Dust storm risk (dust up to 413 µg/m³): goggles and masks, secure sheeting and loose materials, stop lifts if the operator loses sight of the load.
+- **Painting & coatings — go 11-12 h, 13-16 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
+- **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
+- Dust: PM2.5 up to 69 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
+- Dust storm risk (dust up to 263 µg/m³): goggles and masks, secure sheeting and loose materials, stop lifts if the operator loses sight of the load.
+
+## Tuesday 08 December
+
+**Some limits today: check your trade below.**
+
+Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 22.2 °C · gusts 10 m/s at hook height
+
+- **Painting & coatings — go 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
+- **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
+- Dust: PM2.5 up to 57 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
+- Dust storm risk (dust up to 277 µg/m³): goggles and masks, secure sheeting and loose materials, stop lifts if the operator loses sight of the load.
 
 ## Outlook
 
-- **Tuesday 08 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (8 %); concrete 6 h go.
-- **Wednesday 09 December**: Some limits today: check your trade below. Rain 0 mm (6 %); concrete 0 h go.
-- **Thursday 10 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
+- **Wednesday 09 December**: Some limits today: check your trade below. Rain 0 mm (3 %); concrete 0 h go.
+- **Thursday 10 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 4 h go.
 - **Friday 11 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
+- **Saturday 12 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
