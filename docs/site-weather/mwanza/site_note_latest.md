@@ -1,12 +1,12 @@
 # Site note · Mwanza
 
-Issued Sunday 06 December 2026, 05:31 (Africa/Dar_es_Salaam). Site -2.5164, 32.9175. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 06 December 2026, 06:43 (Africa/Dar_es_Salaam). Site -2.5164, 32.9175. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 06 December
 
 **Wet day (5 mm): no concrete or asphalt window.**
 
-Rain 5 mm (chance up to 75 %) · storms possible · WBGT peak 26.8 °C · gusts 9 m/s at hook height
+Rain 5 mm (chance up to 80 %) · storms possible · WBGT peak 26.8 °C · gusts 9 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -21,7 +21,7 @@ Rain 5 mm (chance up to 75 %) · storms possible · WBGT peak 26.8 °C · gusts 
 
 **Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
 
-Rain 12 mm (chance up to 88 %) · storms likely · WBGT peak 26.3 °C · gusts 11 m/s at hook height
+Rain 12 mm (chance up to 82 %) · storms likely · WBGT peak 26.3 °C · gusts 11 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -36,7 +36,7 @@ Rain 12 mm (chance up to 88 %) · storms likely · WBGT peak 26.3 °C · gusts 1
 
 **Storms likely from 15:00: finish lifts, roof and asphalt work before then.**
 
-Rain 15 mm (chance up to 86 %) · storms likely · WBGT peak 27.7 °C · gusts 10 m/s at hook height
+Rain 15 mm (chance up to 83 %) · storms likely · WBGT peak 27.7 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 13 mm in 24 h.
@@ -49,8 +49,8 @@ Rain 15 mm (chance up to 86 %) · storms likely · WBGT peak 27.7 °C · gusts 1
 
 ## Outlook
 
-- **Wednesday 09 December**: Pour concrete 08-13 h; rain limits the rest of the day. Rain 6 mm (69 %); concrete 7 h go.
-- **Thursday 10 December**: Storms possible from 16:00: do exposed work in the morning. Rain 0 mm (59 %); concrete 5 h go.
+- **Wednesday 09 December**: Storms possible from 16:00: do exposed work in the morning. Rain 6 mm (69 %); concrete 5 h go.
+- **Thursday 10 December**: Some limits today: check your trade below. Rain 0 mm (39 %); concrete 8 h go.
 - **Friday 11 December**: Some limits today: check your trade below. Rain 3 mm (47 %); concrete 8 h go.
 - **Saturday 12 December**: Storms likely from 12:00: finish lifts, roof and asphalt work before then. Rain 12 mm (78 %); concrete 0 h go.
 

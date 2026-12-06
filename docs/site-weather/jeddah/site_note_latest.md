@@ -1,12 +1,12 @@
 # Site note · Jeddah
 
-Issued Sunday 06 December 2026, 05:31 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 06 December 2026, 06:43 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 06 December
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 25.3 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 25.3 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 07-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 07-12 h, 13-14 h only.** Limited by wind. Check the anemometer before each lift.

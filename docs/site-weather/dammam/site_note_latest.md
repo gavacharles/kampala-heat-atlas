@@ -1,6 +1,6 @@
 # Site note · Dammam
 
-Issued Sunday 06 December 2026, 05:32 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 06 December 2026, 06:44 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 06 December
 
@@ -16,7 +16,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.2 °C · gusts 9 m/s 
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 23.1 °C · gusts 11 m/s at hook height
+Rain 0 mm (chance up to 20 %) · storms low · WBGT peak 23.1 °C · gusts 11 m/s at hook height
 
 - **Painting & coatings — go 07-08 h, 10-11 h, 16-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -27,7 +27,7 @@ Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 23.1 °C · gusts 11 m/
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 21.6 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 21.6 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — go 14-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -37,7 +37,7 @@ Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 21.6 °C · gusts 10 m/
 
 ## Outlook
 
-- **Wednesday 09 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (1 %); concrete 3 h go.
+- **Wednesday 09 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 3 h go.
 - **Thursday 10 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 8 h go.
 - **Friday 11 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 7 h go.
 - **Saturday 12 December**: Good working day: no weather limits on any trade. Rain 0 mm (0 %); concrete 9 h go.

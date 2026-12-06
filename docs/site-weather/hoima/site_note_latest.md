@@ -1,12 +1,12 @@
 # Site note · Hoima
 
-Issued Sunday 06 December 2026, 05:31 (Africa/Kampala). Site 1.4331, 31.3524. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 06 December 2026, 06:43 (Africa/Kampala). Site 1.4331, 31.3524. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 06 December
 
 **Wet day (21 mm): no concrete or asphalt window.**
 
-Rain 21 mm (chance up to 98 %) · storms possible · WBGT peak 26.0 °C · gusts 8 m/s at hook height
+Rain 21 mm (chance up to 96 %) · storms possible · WBGT peak 26.0 °C · gusts 8 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -21,7 +21,7 @@ Rain 21 mm (chance up to 98 %) · storms possible · WBGT peak 26.0 °C · gusts
 
 **Storms likely from 16:00: finish lifts, roof and asphalt work before then.**
 
-Rain 1 mm (chance up to 89 %) · storms likely · WBGT peak 26.0 °C · gusts 10 m/s at hook height
+Rain 1 mm (chance up to 93 %) · storms likely · WBGT peak 26.0 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-12 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -36,7 +36,7 @@ Rain 1 mm (chance up to 89 %) · storms likely · WBGT peak 26.0 °C · gusts 10
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 2 mm (chance up to 75 %) · storms possible · WBGT peak 27.5 °C · gusts 8 m/s at hook height
+Rain 2 mm (chance up to 88 %) · storms possible · WBGT peak 27.5 °C · gusts 8 m/s at hook height
 
 - **Concrete pour — go 08-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-11 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -49,9 +49,9 @@ Rain 2 mm (chance up to 75 %) · storms possible · WBGT peak 27.5 °C · gusts 
 
 ## Outlook
 
-- **Wednesday 09 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (73 %); concrete 4 h go.
-- **Thursday 10 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (69 %); concrete 4 h go.
-- **Friday 11 December**: Storms possible from 16:00: do exposed work in the morning. Rain 1 mm (59 %); concrete 5 h go.
+- **Wednesday 09 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (74 %); concrete 4 h go.
+- **Thursday 10 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (73 %); concrete 4 h go.
+- **Friday 11 December**: Storms possible from 16:00: do exposed work in the morning. Rain 1 mm (71 %); concrete 4 h go.
 - **Saturday 12 December**: Pour concrete 10-11 h; rain limits the rest of the day. Rain 4 mm (67 %); concrete 1 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

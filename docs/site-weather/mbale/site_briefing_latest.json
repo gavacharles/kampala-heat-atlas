@@ -2,7 +2,7 @@
  "site": "Mbale",
  "lat": 1.0821,
  "lon": 34.175,
- "issued": "2026-12-06 05:31",
+ "issued": "2026-12-06 06:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -463,9 +463,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-11 h only",
-     "go_hours": 3,
-     "windows": "08-11 h",
+     "label": "go 08-10 h only",
+     "go_hours": 2,
+     "windows": "08-10 h",
      "causes": [
       "rain",
       "storms"
@@ -482,7 +482,7 @@
       ],
       [
        10,
-       0
+       1
       ],
       [
        11,
@@ -510,9 +510,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 08-12 h only",
+     "go_hours": 4,
+     "windows": "08-12 h",
      "causes": [
       "storms"
      ],
@@ -536,7 +536,7 @@
       ],
       [
        12,
-       0
+       1
       ],
       [
        14,
@@ -697,7 +697,7 @@
    ],
    "facts": {
     "rain_mm": 6.8,
-    "rain_chance": 93,
+    "rain_chance": 86,
     "storm": "likely",
     "storm_from": "15",
     "wbgt_peak": 27.3,
@@ -705,8 +705,8 @@
     "go_hours": {
      "asphalt": 0,
      "earthworks": 0,
-     "concrete": 3,
-     "crane": 5,
+     "concrete": 2,
+     "crane": 4,
      "height": 3,
      "coatings": 2,
      "labour": 8
@@ -1050,7 +1050,7 @@
    ],
    "facts": {
     "rain_mm": 1.9,
-    "rain_chance": 90,
+    "rain_chance": 98,
     "storm": "likely",
     "storm_from": "16",
     "wbgt_peak": 27.6,
@@ -1094,7 +1094,7 @@
       ],
       [
        10,
-       1
+       2
       ],
       [
        11,
@@ -1141,7 +1141,7 @@
       ],
       [
        10,
-       1
+       2
       ],
       [
        11,
@@ -1749,7 +1749,7 @@
    ],
    "facts": {
     "rain_mm": 0.6,
-    "rain_chance": 84,
+    "rain_chance": 86,
     "storm": "possible",
     "storm_from": "12",
     "wbgt_peak": 27.2,
@@ -1768,7 +1768,7 @@
   {
    "date": "2026-12-11",
    "day": "Friday 11 December",
-   "headline": "Storms possible from 14:00: do exposed work in the morning.",
+   "headline": "Storms possible from 12:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "asphalt",
@@ -1914,9 +1914,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-11 h only",
-     "go_hours": 3,
-     "windows": "08-11 h",
+     "label": "go 08-10 h only",
+     "go_hours": 2,
+     "windows": "08-10 h",
      "causes": [
       "rain",
       "storms"
@@ -1933,7 +1933,7 @@
       ],
       [
        10,
-       0
+       1
       ],
       [
        11,
@@ -1961,9 +1961,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 08-12 h only",
+     "go_hours": 4,
+     "windows": "08-12 h",
      "causes": [
       "storms"
      ],
@@ -1987,7 +1987,7 @@
       ],
       [
        12,
-       0
+       1
       ],
       [
        14,
@@ -2100,17 +2100,17 @@
    "extras": [],
    "facts": {
     "rain_mm": 3.6,
-    "rain_chance": 82,
+    "rain_chance": 84,
     "storm": "possible",
-    "storm_from": "14",
+    "storm_from": "12",
     "wbgt_peak": 28.3,
     "gust_hook_max": 7.4,
     "go_hours": {
      "asphalt": 0,
      "coatings": 0,
      "labour": 7,
-     "concrete": 3,
-     "crane": 5,
+     "concrete": 2,
+     "crane": 4,
      "height": 2,
      "earthworks": 3
     }

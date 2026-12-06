@@ -2,7 +2,7 @@
  "site": "Gulu",
  "lat": 2.7724,
  "lon": 32.2881,
- "issued": "2026-12-06 05:31",
+ "issued": "2026-12-06 06:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -10,6 +10,53 @@
    "day": "Sunday 06 December",
    "headline": "Storms likely from 15:00: finish lifts, roof and asphalt work before then.",
    "rows": [
+    {
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "STOP",
+     "label": "STOP",
+     "go_hours": 0,
+     "windows": "",
+     "causes": [
+      "rain",
+      "storms"
+     ],
+     "action": "No pour window: postpone, or pour under cover.",
+     "hours": [
+      [
+       8,
+       2
+      ],
+      [
+       9,
+       2
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       14,
+       2
+      ],
+      [
+       15,
+       2
+      ],
+      [
+       16,
+       2
+      ]
+     ]
+    },
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
@@ -199,59 +246,12 @@
      ]
     },
     {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "LIMITED",
-     "label": "go 11-12 h only",
-     "go_hours": 1,
-     "windows": "11-12 h",
-     "causes": [
-      "rain",
-      "storms"
-     ],
-     "action": "Keep covers ready outside this window.",
-     "hours": [
-      [
-       8,
-       2
-      ],
-      [
-       9,
-       2
-      ],
-      [
-       10,
-       2
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       12,
-       1
-      ],
-      [
-       14,
-       2
-      ],
-      [
-       15,
-       2
-      ],
-      [
-       16,
-       2
-      ]
-     ]
-    },
-    {
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 08-12 h only",
+     "go_hours": 4,
+     "windows": "08-12 h",
      "causes": [
       "storms"
      ],
@@ -275,7 +275,7 @@
       ],
       [
        12,
-       0
+       1
       ],
       [
        14,
@@ -339,18 +339,18 @@
    "extras": [],
    "facts": {
     "rain_mm": 18.9,
-    "rain_chance": 98,
+    "rain_chance": 100,
     "storm": "likely",
     "storm_from": "15",
     "wbgt_peak": 26.4,
     "gust_hook_max": 9.9,
     "go_hours": {
+     "concrete": 0,
      "asphalt": 0,
      "height": 0,
      "coatings": 0,
      "earthworks": 0,
-     "concrete": 1,
-     "crane": 5,
+     "crane": 4,
      "labour": 8
     }
    }
@@ -403,7 +403,7 @@
       ],
       [
        16,
-       2
+       1
       ]
      ]
     },
@@ -449,7 +449,7 @@
       ],
       [
        16,
-       2
+       1
       ]
      ]
     },
@@ -685,7 +685,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 1.0,
-    "rain_chance": 82,
+    "rain_chance": 73,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.9,
@@ -1026,7 +1026,7 @@
    ],
    "facts": {
     "rain_mm": 0.5,
-    "rain_chance": 25,
+    "rain_chance": 31,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.5,
@@ -1363,7 +1363,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 32,
+    "rain_chance": 24,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.9,
@@ -1702,7 +1702,7 @@
    ],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 27,
+    "rain_chance": 32,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.9,
@@ -2041,7 +2041,7 @@
    ],
    "facts": {
     "rain_mm": 0.6,
-    "rain_chance": 17,
+    "rain_chance": 24,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.1,

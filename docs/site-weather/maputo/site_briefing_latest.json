@@ -2,21 +2,21 @@
  "site": "Maputo",
  "lat": -25.9692,
  "lon": 32.5732,
- "issued": "2026-12-06 04:31",
+ "issued": "2026-12-06 05:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
    "date": "2026-12-06",
    "day": "Sunday 06 December",
-   "headline": "Pour concrete 08-13 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 08-11 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-15 h only",
-     "go_hours": 6,
-     "windows": "08-13 h, 14-15 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
       "rain"
      ],
@@ -36,15 +36,15 @@
       ],
       [
        11,
-       0
+       1
       ],
       [
        12,
-       0
+       2
       ],
       [
        14,
-       0
+       2
       ],
       [
        15,
@@ -332,13 +332,13 @@
    "extras": [],
    "facts": {
     "rain_mm": 2.7,
-    "rain_chance": 67,
+    "rain_chance": 81,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.4,
     "gust_hook_max": 9.0,
     "go_hours": {
-     "concrete": 6,
+     "concrete": 3,
      "asphalt": 3,
      "height": 3,
      "coatings": 3,
@@ -669,7 +669,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 0,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.5,
@@ -1008,7 +1008,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 2,
+    "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.8,
@@ -1686,7 +1686,7 @@
    ],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 36,
+    "rain_chance": 25,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.9,
@@ -2025,7 +2025,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 14,
+    "rain_chance": 22,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.8,

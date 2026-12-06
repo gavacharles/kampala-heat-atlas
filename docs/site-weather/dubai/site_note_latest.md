@@ -1,6 +1,6 @@
 # Site note · Dubai
 
-Issued Sunday 06 December 2026, 06:31 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 06 December 2026, 07:43 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 06 December
 
@@ -33,7 +33,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.8 °C · gusts 7 m/s 
 
 ## Outlook
 
-- **Wednesday 09 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 1 mm (22 %); concrete 7 h go.
+- **Wednesday 09 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 1 mm (14 %); concrete 7 h go.
 - **Thursday 10 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Friday 11 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 4 h go.
 - **Saturday 12 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 6 h go.
