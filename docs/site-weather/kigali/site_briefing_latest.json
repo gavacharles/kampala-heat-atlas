@@ -2,65 +2,14 @@
  "site": "Kigali",
  "lat": -1.9441,
  "lon": 30.0619,
- "issued": "2026-12-07 04:32",
+ "issued": "2026-12-07 05:44",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
    "date": "2026-12-07",
    "day": "Monday 07 December",
-   "headline": "Wet day (3 mm): no concrete or asphalt window.",
+   "headline": "Storms possible from 13:00: do exposed work in the morning.",
    "rows": [
-    {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "rain",
-      "storms"
-     ],
-     "action": "No pour window: postpone, or pour under cover.",
-     "hours": [
-      [
-       7,
-       2
-      ],
-      [
-       8,
-       1
-      ],
-      [
-       9,
-       1
-      ],
-      [
-       10,
-       1
-      ],
-      [
-       11,
-       1
-      ],
-      [
-       13,
-       1
-      ],
-      [
-       14,
-       1
-      ],
-      [
-       15,
-       1
-      ],
-      [
-       16,
-       2
-      ]
-     ]
-    },
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
@@ -113,17 +62,17 @@
      ]
     },
     {
-     "key": "coatings",
-     "trade": "Painting & coatings",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "LIMITED",
+     "label": "go 08-09 h only",
+     "go_hours": 1,
+     "windows": "08-09 h",
      "causes": [
       "rain",
-      "humidity or dew"
+      "storms"
      ],
-     "action": "Too humid or wet for painting and coatings.",
+     "action": "Keep covers ready outside this window.",
      "hours": [
       [
        7,
@@ -131,7 +80,7 @@
       ],
       [
        8,
-       2
+       0
       ],
       [
        9,
@@ -143,7 +92,7 @@
       ],
       [
        11,
-       2
+       1
       ],
       [
        13,
@@ -167,9 +116,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 07-12 h, 16-17 h only",
-     "go_hours": 6,
-     "windows": "07-12 h, 16-17 h",
+     "label": "go 07-12 h only",
+     "go_hours": 5,
+     "windows": "07-12 h",
      "causes": [
       "storms"
      ],
@@ -209,7 +158,7 @@
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
@@ -237,6 +186,57 @@
       [
        9,
        0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       13,
+       1
+      ],
+      [
+       14,
+       1
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       16,
+       2
+      ]
+     ]
+    },
+    {
+     "key": "coatings",
+     "trade": "Painting & coatings",
+     "status": "LIMITED",
+     "label": "go 10-11 h only",
+     "go_hours": 1,
+     "windows": "10-11 h",
+     "causes": [
+      "rain",
+      "humidity or dew"
+     ],
+     "action": "Check the surface is 3 \u00b0C above dew point.",
+     "hours": [
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       9,
+       1
       ],
       [
        10,
@@ -369,17 +369,17 @@
    ],
    "facts": {
     "rain_mm": 2.6,
-    "rain_chance": 61,
+    "rain_chance": 71,
     "storm": "possible",
     "storm_from": "13",
     "wbgt_peak": 24.2,
     "gust_hook_max": 8.4,
     "go_hours": {
-     "concrete": 0,
      "asphalt": 0,
-     "coatings": 0,
-     "crane": 6,
+     "concrete": 1,
+     "crane": 5,
      "height": 2,
+     "coatings": 1,
      "earthworks": 7,
      "labour": 9
     }
@@ -394,9 +394,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-11 h only",
-     "go_hours": 4,
-     "windows": "07-11 h",
+     "label": "go 07-09 h only",
+     "go_hours": 2,
+     "windows": "07-09 h",
      "causes": [
       "rain",
       "storms"
@@ -413,15 +413,15 @@
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
-       0
+       1
       ],
       [
        11,
-       1
+       2
       ],
       [
        13,
@@ -445,9 +445,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 07-10 h only",
-     "go_hours": 3,
-     "windows": "07-10 h",
+     "label": "go 07-09 h only",
+     "go_hours": 2,
+     "windows": "07-09 h",
      "causes": [
       "rain or wet surface",
       "storms"
@@ -464,7 +464,7 @@
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
@@ -496,9 +496,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 07-12 h only",
-     "go_hours": 5,
-     "windows": "07-12 h",
+     "label": "go 07-11 h only",
+     "go_hours": 4,
+     "windows": "07-11 h",
      "causes": [
       "storms"
      ],
@@ -522,7 +522,7 @@
       ],
       [
        11,
-       0
+       1
       ],
       [
        13,
@@ -749,15 +749,15 @@
    ],
    "facts": {
     "rain_mm": 7.4,
-    "rain_chance": 89,
+    "rain_chance": 99,
     "storm": "likely",
     "storm_from": "16",
     "wbgt_peak": 25.3,
     "gust_hook_max": 14.9,
     "go_hours": {
-     "concrete": 4,
-     "asphalt": 3,
-     "crane": 5,
+     "concrete": 2,
+     "asphalt": 2,
+     "crane": 4,
      "height": 4,
      "coatings": 2,
      "earthworks": 5,
@@ -768,7 +768,7 @@
   {
    "date": "2026-12-09",
    "day": "Wednesday 09 December",
-   "headline": "Storms possible from 13:00: do exposed work in the morning.",
+   "headline": "Storms likely from 14:00: finish lifts, roof and asphalt work before then.",
    "rows": [
     {
      "key": "concrete",
@@ -910,7 +910,7 @@
       ],
       [
        14,
-       1
+       2
       ],
       [
        15,
@@ -1130,9 +1130,9 @@
    ],
    "facts": {
     "rain_mm": 1.4,
-    "rain_chance": 83,
-    "storm": "possible",
-    "storm_from": "13",
+    "rain_chance": 87,
+    "storm": "likely",
+    "storm_from": "14",
     "wbgt_peak": 25.1,
     "gust_hook_max": 10.5,
     "go_hours": {
@@ -1149,7 +1149,7 @@
   {
    "date": "2026-12-10",
    "day": "Thursday 10 December",
-   "headline": "Storms possible from 13:00: do exposed work in the morning.",
+   "headline": "Storms likely from 13:00: finish lifts, roof and asphalt work before then.",
    "rows": [
     {
      "key": "concrete",
@@ -1288,7 +1288,7 @@
       ],
       [
        13,
-       1
+       2
       ],
       [
        14,
@@ -1512,8 +1512,8 @@
    ],
    "facts": {
     "rain_mm": 2.3,
-    "rain_chance": 86,
-    "storm": "possible",
+    "rain_chance": 93,
+    "storm": "likely",
     "storm_from": "13",
     "wbgt_peak": 24.9,
     "gust_hook_max": 10.1,
@@ -1537,9 +1537,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-10 h only",
-     "go_hours": 3,
-     "windows": "07-10 h",
+     "label": "go 07-11 h only",
+     "go_hours": 4,
+     "windows": "07-11 h",
      "causes": [
       "rain",
       "storms"
@@ -1560,7 +1560,7 @@
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -1580,7 +1580,7 @@
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -1588,9 +1588,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 07-10 h only",
-     "go_hours": 3,
-     "windows": "07-10 h",
+     "label": "go 07-11 h only",
+     "go_hours": 4,
+     "windows": "07-11 h",
      "causes": [
       "rain or wet surface",
       "storms"
@@ -1611,7 +1611,7 @@
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -1892,14 +1892,14 @@
    ],
    "facts": {
     "rain_mm": 4.5,
-    "rain_chance": 79,
+    "rain_chance": 87,
     "storm": "likely",
     "storm_from": "14",
     "wbgt_peak": 24.7,
     "gust_hook_max": 10.6,
     "go_hours": {
-     "concrete": 3,
-     "asphalt": 3,
+     "concrete": 4,
+     "asphalt": 4,
      "crane": 5,
      "height": 5,
      "coatings": 2,
@@ -1911,7 +1911,7 @@
   {
    "date": "2026-12-12",
    "day": "Saturday 12 December",
-   "headline": "Storms possible from 13:00: do exposed work in the morning.",
+   "headline": "Storms possible from 11:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "coatings",
@@ -2070,9 +2070,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 07-12 h, 15-17 h only",
-     "go_hours": 7,
-     "windows": "07-12 h, 15-17 h",
+     "label": "go 07-11 h, 15-17 h only",
+     "go_hours": 6,
+     "windows": "07-11 h, 15-17 h",
      "causes": [
       "storms"
      ],
@@ -2096,7 +2096,7 @@
       ],
       [
        11,
-       0
+       1
       ],
       [
        13,
@@ -2270,16 +2270,16 @@
    "extras": [],
    "facts": {
     "rain_mm": 6.9,
-    "rain_chance": 94,
+    "rain_chance": 84,
     "storm": "possible",
-    "storm_from": "13",
+    "storm_from": "11",
     "wbgt_peak": 23.9,
     "gust_hook_max": 10.3,
     "go_hours": {
      "coatings": 0,
      "concrete": 2,
      "asphalt": 2,
-     "crane": 7,
+     "crane": 6,
      "height": 2,
      "earthworks": 3,
      "labour": 9

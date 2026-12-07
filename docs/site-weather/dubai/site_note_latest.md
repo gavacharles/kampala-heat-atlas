@@ -1,6 +1,6 @@
 # Site note · Dubai
 
-Issued Monday 07 December 2026, 06:32 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 07 December 2026, 07:44 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 07 December
 
@@ -16,7 +16,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.9 °C · gusts 6 m/s 
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 27.3 °C · gusts 6 m/s at hook height
+Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 27.3 °C · gusts 6 m/s at hook height
 
 - **Painting & coatings — go 11-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -26,7 +26,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 27.3 °C · gusts 6 m/s 
 
 **Pour concrete 13-17 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 23 %) · storms low · WBGT peak 24.9 °C · gusts 13 m/s at hook height
+Rain 1 mm (chance up to 27 %) · storms low · WBGT peak 24.9 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 07-10 h, 13-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 07-12 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.

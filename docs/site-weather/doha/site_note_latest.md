@@ -1,6 +1,6 @@
 # Site note · Doha
 
-Issued Monday 07 December 2026, 05:32 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 07 December 2026, 06:44 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 07 December
 
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.3 °C · gusts 10 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.3 °C · gusts 8 m/s at hook height
+Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 24.3 °C · gusts 8 m/s at hook height
 
 - **Painting & coatings — go 10-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.

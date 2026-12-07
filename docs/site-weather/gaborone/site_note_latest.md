@@ -1,12 +1,12 @@
 # Site note · Gaborone
 
-Issued Monday 07 December 2026, 04:32 (Africa/Gaborone). Site -24.6282, 25.9231. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 07 December 2026, 05:44 (Africa/Gaborone). Site -24.6282, 25.9231. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 07 December
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 25.1 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 12 %) · storms low · WBGT peak 25.1 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 08-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 16-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 25.1 °C · gusts 14 m/s
 
 **Pour concrete 08-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 26.5 °C · gusts 13 m/s at hook height
+Rain 0 mm (chance up to 14 %) · storms low · WBGT peak 26.5 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -27,7 +27,7 @@ Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 26.5 °C · gusts 13 m/s
 
 **Pour concrete 08-09 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 27.2 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 35 %) · storms low · WBGT peak 27.2 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 08-09 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -35,8 +35,8 @@ Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 27.2 °C · gusts 16 m/
 
 ## Outlook
 
-- **Thursday 10 December**: Some limits today: check your trade below. Rain 1 mm (28 %); concrete 0 h go.
-- **Friday 11 December**: Some limits today: check your trade below. Rain 0 mm (2 %); concrete 0 h go.
+- **Thursday 10 December**: Some limits today: check your trade below. Rain 1 mm (41 %); concrete 0 h go.
+- **Friday 11 December**: Some limits today: check your trade below. Rain 0 mm (3 %); concrete 0 h go.
 - **Saturday 12 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (16 %); concrete 1 h go.
 - **Sunday 13 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (33 %); concrete 4 h go.
 

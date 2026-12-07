@@ -1,6 +1,6 @@
 # Site note · Cape Town
 
-Issued Monday 07 December 2026, 04:32 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 07 December 2026, 05:44 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 07 December
 
@@ -41,9 +41,9 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.6 °C · gusts 30 m/s
 
 ## Outlook
 
-- **Thursday 10 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (9 %); concrete 4 h go.
-- **Friday 11 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 2 mm (43 %); concrete 6 h go.
-- **Saturday 12 December**: Some limits today: check your trade below. Rain 6 mm (45 %); concrete 9 h go.
-- **Sunday 13 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (35 %); concrete 5 h go.
+- **Thursday 10 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (11 %); concrete 4 h go.
+- **Friday 11 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 2 mm (27 %); concrete 6 h go.
+- **Saturday 12 December**: Some limits today: check your trade below. Rain 6 mm (51 %); concrete 9 h go.
+- **Sunday 13 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (36 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

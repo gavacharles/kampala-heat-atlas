@@ -1,6 +1,6 @@
 # Site note · Durban
 
-Issued Monday 07 December 2026, 04:32 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 07 December 2026, 05:44 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 07 December
 
@@ -29,7 +29,7 @@ Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 28.3 °C · gusts 15 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 4 mm (chance up to 55 %) · storms low · WBGT peak 26.6 °C · gusts 12 m/s at hook height
+Rain 4 mm (chance up to 51 %) · storms low · WBGT peak 26.6 °C · gusts 12 m/s at hook height
 
 - **Asphalt & surfacing — go 13-14 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Painting & coatings — go 10-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -38,9 +38,9 @@ Rain 4 mm (chance up to 55 %) · storms low · WBGT peak 26.6 °C · gusts 12 m/
 
 ## Outlook
 
-- **Thursday 10 December**: Storms possible from 11:00: do exposed work in the morning. Rain 2 mm (80 %); concrete 4 h go.
-- **Friday 11 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (16 %); concrete 3 h go.
-- **Saturday 12 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 2 mm (36 %); concrete 5 h go.
+- **Thursday 10 December**: Storms possible from 11:00: do exposed work in the morning. Rain 2 mm (80 %); concrete 2 h go.
+- **Friday 11 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (20 %); concrete 3 h go.
+- **Saturday 12 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 2 mm (35 %); concrete 5 h go.
 - **Sunday 13 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 5 mm (60 %); concrete 3 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

@@ -1,12 +1,12 @@
 # Site note · Riyadh
 
-Issued Monday 07 December 2026, 05:32 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 07 December 2026, 06:44 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 07 December
 
 **Good working day: no weather limits on any trade.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 21.0 °C · gusts 9 m/s at hook height
+Rain 0 mm (chance up to 11 %) · storms low · WBGT peak 21.0 °C · gusts 9 m/s at hook height
 
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
 - Dust: PM2.5 up to 386 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
@@ -16,7 +16,7 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 21.0 °C · gusts 9 m/s 
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 41 %) · storms low · WBGT peak 23.1 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 34 %) · storms low · WBGT peak 23.1 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 13-15 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 07-08 h, 13-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
