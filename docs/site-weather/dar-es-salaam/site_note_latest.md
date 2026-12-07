@@ -1,6 +1,6 @@
 # Site note · Dar es Salaam
 
-Issued Monday 07 December 2026, 05:29 (Africa/Dar_es_Salaam). Site -6.7924, 39.2083. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 07 December 2026, 05:32 (Africa/Dar_es_Salaam). Site -6.7924, 39.2083. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 07 December
 

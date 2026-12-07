@@ -1,6 +1,6 @@
 # Site note · Nairobi
 
-Issued Monday 07 December 2026, 05:29 (Africa/Nairobi). Site -1.2864, 36.8172. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 07 December 2026, 05:32 (Africa/Nairobi). Site -1.2864, 36.8172. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 07 December
 

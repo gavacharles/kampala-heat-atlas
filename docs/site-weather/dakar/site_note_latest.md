@@ -1,6 +1,6 @@
 # Site note · Dakar
 
-Issued Monday 07 December 2026, 02:29 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 07 December 2026, 02:32 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 07 December
 
