@@ -1,6 +1,6 @@
 # Site note · Arusha
 
-Issued Tuesday 08 December 2026, 05:25 (Africa/Dar_es_Salaam). Site -3.3869, 36.6830. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 08 December 2026, 05:31 (Africa/Dar_es_Salaam). Site -3.3869, 36.6830. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 08 December
 
