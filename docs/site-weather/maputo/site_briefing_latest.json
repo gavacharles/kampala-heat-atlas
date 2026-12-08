@@ -2,7 +2,7 @@
  "site": "Maputo",
  "lat": -25.9692,
  "lon": 32.5732,
- "issued": "2026-12-08 04:31",
+ "issued": "2026-12-08 05:42",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -688,54 +688,8 @@
   {
    "date": "2026-12-10",
    "day": "Thursday 10 December",
-   "headline": "Pour concrete 08-12 h; fast drying limits the rest of the day.",
+   "headline": "Some limits today: check your trade below.",
    "rows": [
-    {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
-     "causes": [
-      "fast drying"
-     ],
-     "action": "Curing cover and windbreaks ready.",
-     "hours": [
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       10,
-       0
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       12,
-       1
-      ],
-      [
-       14,
-       1
-      ],
-      [
-       15,
-       1
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
@@ -832,9 +786,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 12-13 h, 14-17 h only",
-     "go_hours": 4,
-     "windows": "12-13 h, 14-17 h",
+     "label": "go 14-17 h only",
+     "go_hours": 3,
+     "windows": "14-17 h",
      "causes": [
       "rain"
      ],
@@ -858,7 +812,7 @@
       ],
       [
        12,
-       0
+       1
       ],
       [
        14,
@@ -917,6 +871,53 @@
       [
        16,
        0
+      ]
+     ]
+    },
+    {
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "CAUTION",
+     "label": "go with care",
+     "go_hours": 0,
+     "windows": "",
+     "causes": [
+      "rain",
+      "fast drying"
+     ],
+     "action": "Pour with care: covers and curing ready.",
+     "hours": [
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       14,
+       1
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       16,
+       1
       ]
      ]
     },
@@ -1014,17 +1015,17 @@
    ],
    "facts": {
     "rain_mm": 2.1,
-    "rain_chance": 40,
+    "rain_chance": 61,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.1,
     "gust_hook_max": 11.9,
     "go_hours": {
-     "concrete": 4,
      "asphalt": 2,
      "height": 4,
-     "coatings": 4,
+     "coatings": 3,
      "earthworks": 4,
+     "concrete": 0,
      "labour": 8,
      "crane": 8
     }
@@ -1358,7 +1359,7 @@
    ],
    "facts": {
     "rain_mm": 0.7,
-    "rain_chance": 12,
+    "rain_chance": 20,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.5,
@@ -1699,7 +1700,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 10,
+    "rain_chance": 6,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 30.2,
@@ -1775,7 +1776,8 @@
      "windows": "09-10 h",
      "causes": [
       "fast drying",
-      "rain"
+      "rain",
+      "storms"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -1817,11 +1819,12 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-16 h only",
-     "go_hours": 7,
-     "windows": "08-13 h, 14-16 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
-      "rain or wet surface"
+      "rain or wet surface",
+      "storms"
      ],
      "action": "Never lay or spray on a wet surface.",
      "hours": [
@@ -1847,11 +1850,11 @@
       ],
       [
        14,
-       0
+       1
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -1867,7 +1870,8 @@
      "go_hours": 5,
      "windows": "08-13 h",
      "causes": [
-      "wind"
+      "wind",
+      "storms"
      ],
      "action": "Check the anemometer before each lift.",
      "hours": [
@@ -1913,7 +1917,8 @@
      "go_hours": 4,
      "windows": "08-12 h",
      "causes": [
-      "wind"
+      "wind",
+      "storms"
      ],
      "action": "Clear roofs and scaffolds before storms.",
      "hours": [
@@ -1954,12 +1959,14 @@
     {
      "key": "coatings",
      "trade": "Painting & coatings",
-     "status": "GO",
-     "label": "no limits",
-     "go_hours": 8,
-     "windows": "08-13 h, 14-17 h",
-     "causes": [],
-     "action": "No weather limits.",
+     "status": "LIMITED",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
+     "causes": [
+      "rain"
+     ],
+     "action": "Check the surface is 3 \u00b0C above dew point.",
      "hours": [
       [
        8,
@@ -1987,11 +1994,11 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
@@ -2043,18 +2050,18 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 59,
-    "storm": "low",
-    "storm_from": "",
+    "rain_chance": 52,
+    "storm": "possible",
+    "storm_from": "15",
     "wbgt_peak": 31.4,
     "gust_hook_max": 19.1,
     "go_hours": {
      "labour": 3,
      "concrete": 1,
-     "asphalt": 7,
+     "asphalt": 5,
      "crane": 5,
      "height": 4,
-     "coatings": 8,
+     "coatings": 6,
      "earthworks": 8
     }
    }
@@ -2389,7 +2396,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 13.8,
-    "rain_chance": 41,
+    "rain_chance": 43,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.7,

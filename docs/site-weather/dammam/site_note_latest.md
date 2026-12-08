@@ -1,6 +1,6 @@
 # Site note · Dammam
 
-Issued Tuesday 08 December 2026, 05:31 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 08 December 2026, 06:43 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 08 December
 
@@ -18,7 +18,7 @@ Rain 1 mm (chance up to 65 %) · storms low · WBGT peak 22.6 °C · gusts 15 m/
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 18.8 °C · gusts 18 m/s at hook height
+Rain 0 mm (chance up to 5 %) · storms low · WBGT peak 18.8 °C · gusts 18 m/s at hook height
 
 - **Concrete pour — go 07-10 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 07-11 h only.** Limited by wind. Check the anemometer before each lift.

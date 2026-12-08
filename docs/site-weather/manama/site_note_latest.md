@@ -1,6 +1,6 @@
 # Site note · Manama
 
-Issued Tuesday 08 December 2026, 05:31 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 08 December 2026, 06:43 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 08 December
 
@@ -16,7 +16,7 @@ Rain 0 mm (chance up to 30 %) · storms low · WBGT peak 23.4 °C · gusts 13 m/
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 20 %) · storms low · WBGT peak 20.8 °C · gusts 19 m/s at hook height
+Rain 0 mm (chance up to 28 %) · storms low · WBGT peak 20.8 °C · gusts 19 m/s at hook height
 
 - **Work at height — STOP.** Limited by wind. Keep off roofs and scaffolds.
 - **Asphalt & surfacing — go 07-11 h, 16-17 h only.** Limited by wind. Never lay or spray on a wet surface.
@@ -30,7 +30,7 @@ Rain 0 mm (chance up to 20 %) · storms low · WBGT peak 20.8 °C · gusts 19 m/
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 5 %) · storms low · WBGT peak 15.0 °C · gusts 19 m/s at hook height
+Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 15.0 °C · gusts 19 m/s at hook height
 
 - **Work at height — STOP.** Limited by wind. Keep off roofs and scaffolds.
 - **Concrete pour — go 07-11 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.

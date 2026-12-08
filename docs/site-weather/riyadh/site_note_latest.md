@@ -1,12 +1,12 @@
 # Site note · Riyadh
 
-Issued Tuesday 08 December 2026, 05:31 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 08 December 2026, 06:42 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 08 December
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 24 %) · storms low · WBGT peak 23.4 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 23.4 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 13-15 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 07-11 h, 15-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.

@@ -1,12 +1,12 @@
 # Site note · Kuwait City
 
-Issued Tuesday 08 December 2026, 05:31 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 08 December 2026, 06:43 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 08 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 16.7 °C · gusts 7 m/s at hook height
+Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 16.7 °C · gusts 7 m/s at hook height
 
 - **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.

@@ -1,6 +1,6 @@
 # Site note · Jeddah
 
-Issued Tuesday 08 December 2026, 05:31 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 08 December 2026, 06:43 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 08 December
 
@@ -44,8 +44,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 22.1 °C · gusts 16 m/s
 ## Outlook
 
 - **Friday 11 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 7 h go.
-- **Saturday 12 December**: Good working day: no weather limits on any trade. Rain 0 mm (0 %); concrete 9 h go.
-- **Sunday 13 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 7 h go.
+- **Saturday 12 December**: Good working day: no weather limits on any trade. Rain 0 mm (1 %); concrete 9 h go.
+- **Sunday 13 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 7 h go.
 - **Monday 14 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

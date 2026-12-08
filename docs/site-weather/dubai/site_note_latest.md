@@ -1,6 +1,6 @@
 # Site note · Dubai
 
-Issued Tuesday 08 December 2026, 06:31 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 08 December 2026, 07:42 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 08 December
 
@@ -16,7 +16,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.8 °C · gusts 6 m/s 
 
 **Pour concrete 07-09 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 25 %) · storms low · WBGT peak 25.2 °C · gusts 13 m/s at hook height
+Rain 0 mm (chance up to 20 %) · storms low · WBGT peak 25.2 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 07-09 h, 15-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 07-12 h, 13-14 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.

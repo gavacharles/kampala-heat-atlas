@@ -2,7 +2,7 @@
  "site": "Dodoma",
  "lat": -6.163,
  "lon": 35.7516,
- "issued": "2026-12-08 05:31",
+ "issued": "2026-12-08 06:42",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -335,7 +335,7 @@
    ],
    "facts": {
     "rain_mm": 0.8,
-    "rain_chance": 18,
+    "rain_chance": 47,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.9,
@@ -364,8 +364,7 @@
      "go_hours": 2,
      "windows": "08-10 h",
      "causes": [
-      "fast drying",
-      "rain"
+      "fast drying"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -396,52 +395,6 @@
       [
        15,
        1
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
-    {
-     "key": "asphalt",
-     "trade": "Asphalt & surfacing",
-     "status": "LIMITED",
-     "label": "go 08-13 h, 14-16 h only",
-     "go_hours": 7,
-     "windows": "08-13 h, 14-16 h",
-     "causes": [
-      "rain or wet surface"
-     ],
-     "action": "Never lay or spray on a wet surface.",
-     "hours": [
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       10,
-       0
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       12,
-       0
-      ],
-      [
-       14,
-       0
-      ],
-      [
-       15,
-       0
       ],
       [
        16,
@@ -504,6 +457,50 @@
      "windows": "",
      "causes": [],
      "action": "No heat limits; keep water and shade available.",
+     "hours": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       15,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ]
+    },
+    {
+     "key": "asphalt",
+     "trade": "Asphalt & surfacing",
+     "status": "GO",
+     "label": "no limits",
+     "go_hours": 8,
+     "windows": "08-13 h, 14-17 h",
+     "causes": [],
+     "action": "No weather limits.",
      "hours": [
       [
        8,
@@ -677,16 +674,16 @@
    ],
    "facts": {
     "rain_mm": 0.9,
-    "rain_chance": 53,
+    "rain_chance": 39,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.0,
     "gust_hook_max": 16.0,
     "go_hours": {
      "concrete": 2,
-     "asphalt": 7,
      "height": 6,
      "labour": 8,
+     "asphalt": 8,
      "crane": 8,
      "coatings": 8,
      "earthworks": 8
@@ -706,8 +703,7 @@
      "go_hours": 1,
      "windows": "08-09 h",
      "causes": [
-      "fast drying",
-      "rain"
+      "fast drying"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -1024,7 +1020,7 @@
    ],
    "facts": {
     "rain_mm": 1.4,
-    "rain_chance": 57,
+    "rain_chance": 37,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.2,
@@ -1364,7 +1360,7 @@
    ],
    "facts": {
     "rain_mm": 1.1,
-    "rain_chance": 67,
+    "rain_chance": 63,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.3,
@@ -1420,7 +1416,7 @@
       ],
       [
        14,
-       1
+       2
       ],
       [
        15,
@@ -1436,9 +1432,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -1462,7 +1458,7 @@
       ],
       [
        12,
-       1
+       0
       ],
       [
        14,
@@ -1528,9 +1524,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
       "rain"
      ],
@@ -1558,7 +1554,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -1710,16 +1706,16 @@
    ],
    "facts": {
     "rain_mm": 7.3,
-    "rain_chance": 86,
+    "rain_chance": 88,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.7,
     "gust_hook_max": 15.6,
     "go_hours": {
      "concrete": 2,
-     "asphalt": 4,
+     "asphalt": 5,
      "height": 7,
-     "coatings": 5,
+     "coatings": 6,
      "earthworks": 7,
      "labour": 8,
      "crane": 8
@@ -1775,7 +1771,7 @@
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -2063,7 +2059,7 @@
    ],
    "facts": {
     "rain_mm": 6.3,
-    "rain_chance": 91,
+    "rain_chance": 82,
     "storm": "possible",
     "storm_from": "16",
     "wbgt_peak": 26.8,
