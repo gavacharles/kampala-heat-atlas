@@ -2,7 +2,7 @@
  "site": "Arua",
  "lat": 3.0201,
  "lon": 30.9111,
- "issued": "2026-12-09 05:31",
+ "issued": "2026-12-09 06:48",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -326,7 +326,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 39,
+    "rain_chance": 45,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.4,
@@ -670,7 +670,7 @@
    ],
    "facts": {
     "rain_mm": 0.4,
-    "rain_chance": 65,
+    "rain_chance": 61,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.6,
@@ -1046,7 +1046,8 @@
      "go_hours": 2,
      "windows": "08-10 h",
      "causes": [
-      "fast drying"
+      "fast drying",
+      "rain"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -1076,7 +1077,7 @@
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
@@ -1088,9 +1089,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 08-12 h only",
+     "go_hours": 4,
+     "windows": "08-12 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -1114,15 +1115,15 @@
       ],
       [
        12,
-       0
+       1
       ],
       [
        14,
-       1
+       2
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
@@ -1161,6 +1162,52 @@
       [
        12,
        1
+      ],
+      [
+       14,
+       1
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       16,
+       1
+      ]
+     ]
+    },
+    {
+     "key": "coatings",
+     "trade": "Painting & coatings",
+     "status": "LIMITED",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
+     "causes": [
+      "rain"
+     ],
+     "action": "Check the surface is 3 \u00b0C above dew point.",
+     "hours": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       12,
+       0
       ],
       [
        14,
@@ -1265,50 +1312,6 @@
      ]
     },
     {
-     "key": "coatings",
-     "trade": "Painting & coatings",
-     "status": "GO",
-     "label": "no limits",
-     "go_hours": 8,
-     "windows": "08-13 h, 14-17 h",
-     "causes": [],
-     "action": "No weather limits.",
-     "hours": [
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       10,
-       0
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       12,
-       0
-      ],
-      [
-       14,
-       0
-      ],
-      [
-       15,
-       0
-      ],
-      [
-       16,
-       0
-      ]
-     ]
-    },
-    {
      "key": "earthworks",
      "trade": "Earthworks",
      "status": "GO",
@@ -1358,18 +1361,18 @@
    ],
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 41,
+    "rain_chance": 76,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.0,
     "gust_hook_max": 14.6,
     "go_hours": {
      "concrete": 2,
-     "asphalt": 5,
+     "asphalt": 4,
      "height": 4,
+     "coatings": 5,
      "labour": 8,
      "crane": 8,
-     "coatings": 8,
      "earthworks": 8
     }
    }
@@ -2032,7 +2035,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 18,
+    "rain_chance": 8,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.9,

@@ -2,7 +2,7 @@
  "site": "Lusaka",
  "lat": -15.3875,
  "lon": 28.3228,
- "issued": "2026-12-09 04:31",
+ "issued": "2026-12-09 05:47",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -14,9 +14,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
       "rain",
       "storms"
@@ -37,7 +37,7 @@
       ],
       [
        11,
-       0
+       1
       ],
       [
        12,
@@ -337,13 +337,13 @@
    ],
    "facts": {
     "rain_mm": 1.6,
-    "rain_chance": 76,
+    "rain_chance": 82,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 26.2,
     "gust_hook_max": 10.2,
     "go_hours": {
-     "concrete": 4,
+     "concrete": 3,
      "asphalt": 2,
      "crane": 7,
      "height": 4,
@@ -1027,7 +1027,7 @@
    ],
    "facts": {
     "rain_mm": 1.2,
-    "rain_chance": 55,
+    "rain_chance": 57,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.1,
@@ -1046,7 +1046,7 @@
   {
    "date": "2026-12-12",
    "day": "Saturday 12 December",
-   "headline": "Storms likely from 16:00: finish lifts, roof and asphalt work before then.",
+   "headline": "Storms possible from 15:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "concrete",
@@ -1184,7 +1184,7 @@
       ],
       [
        16,
-       2
+       1
       ]
      ]
     },
@@ -1379,9 +1379,9 @@
    ],
    "facts": {
     "rain_mm": 14.6,
-    "rain_chance": 82,
-    "storm": "likely",
-    "storm_from": "16",
+    "rain_chance": 73,
+    "storm": "possible",
+    "storm_from": "15",
     "wbgt_peak": 26.5,
     "gust_hook_max": 12.5,
     "go_hours": {
@@ -1731,7 +1731,7 @@
    ],
    "facts": {
     "rain_mm": 7.2,
-    "rain_chance": 82,
+    "rain_chance": 83,
     "storm": "likely",
     "storm_from": "14",
     "wbgt_peak": 25.5,
@@ -1750,7 +1750,7 @@
   {
    "date": "2026-12-14",
    "day": "Monday 14 December",
-   "headline": "Storms likely from 12:00: finish lifts, roof and asphalt work before then.",
+   "headline": "Storms likely from 14:00: finish lifts, roof and asphalt work before then.",
    "rows": [
     {
      "key": "coatings",
@@ -1970,7 +1970,7 @@
       ],
       [
        12,
-       2
+       1
       ],
       [
        14,
@@ -2081,9 +2081,9 @@
    "extras": [],
    "facts": {
     "rain_mm": 6.9,
-    "rain_chance": 93,
+    "rain_chance": 89,
     "storm": "likely",
-    "storm_from": "12",
+    "storm_from": "14",
     "wbgt_peak": 25.7,
     "gust_hook_max": 11.8,
     "go_hours": {

@@ -1,6 +1,6 @@
 # Site note · Cape Town
 
-Issued Wednesday 09 December 2026, 04:31 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 09 December 2026, 05:47 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 09 December
 
@@ -43,8 +43,8 @@ Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 22.5 °C · gusts 22 m/
 
 ## Outlook
 
-- **Saturday 12 December**: Pour concrete 13-17 h; rain limits the rest of the day. Rain 5 mm (72 %); concrete 4 h go.
-- **Sunday 13 December**: Some limits today: check your trade below. Rain 1 mm (24 %); concrete 9 h go.
+- **Saturday 12 December**: Pour concrete 13-17 h; rain limits the rest of the day. Rain 5 mm (66 %); concrete 4 h go.
+- **Sunday 13 December**: Some limits today: check your trade below. Rain 1 mm (29 %); concrete 9 h go.
 - **Monday 14 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 7 h go.
 - **Tuesday 15 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 

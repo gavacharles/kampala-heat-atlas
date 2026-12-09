@@ -1,5 +1,5 @@
 {
- "issued": "2026-12-09 05:33",
+ "issued": "2026-12-09 06:50",
  "towns": [
   {
    "name": "Central Kampala",
@@ -9,37 +9,47 @@
    "lat": 0.3136,
    "lon": 32.5811,
    "slug": "central-kampala",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:47",
    "day": "Wednesday 09 December",
-   "headline": "Pour concrete 09-13 h; rain limits the rest of the day.",
+   "headline": "Storms possible from 09:00: do exposed work in the morning.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 6.9,
-    "rain_chance": 65,
-    "storm": "low",
-    "storm_from": "",
+    "rain_chance": 100,
+    "storm": "possible",
+    "storm_from": "09",
     "wbgt_peak": 27.4,
     "gust_hook_max": 7.6,
     "go_hours": {
-     "concrete": 7,
+     "concrete": 6,
      "asphalt": 3,
+     "crane": 7,
+     "height": 7,
      "coatings": 5,
      "earthworks": 0,
-     "labour": 8,
-     "crane": 8,
-     "height": 8
+     "labour": 8
     }
    },
    "rows": [
     {
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 09-13 h, 14-17 h only"
+     "label": "go 10-13 h, 14-17 h only"
     },
     {
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
      "label": "go 11-13 h, 14-15 h only"
+    },
+    {
+     "trade": "Crane lifts",
+     "status": "LIMITED",
+     "label": "go 08-09 h, 10-13 h, 14-17 h only"
+    },
+    {
+     "trade": "Work at height",
+     "status": "LIMITED",
+     "label": "go 08-09 h, 10-13 h, 14-17 h only"
     },
     {
      "trade": "Painting & coatings",
@@ -55,22 +65,12 @@
      "trade": "Outdoor labour",
      "status": "GO",
      "label": "no limits"
-    },
-    {
-     "trade": "Crane lifts",
-     "status": "GO",
-     "label": "no limits"
-    },
-    {
-     "trade": "Work at height",
-     "status": "GO",
-     "label": "no limits"
     }
    ],
    "outlook": [
     {
      "day": "Thursday 10 December",
-     "headline": "Storms possible from 14:00: do exposed work in the morning."
+     "headline": "Storms possible from 08:00: do exposed work in the morning."
     },
     {
      "day": "Friday 11 December",
@@ -90,7 +90,7 @@
    "lat": -0.6072,
    "lon": 30.6545,
    "slug": "mbarara",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:47",
    "day": "Wednesday 09 December",
    "headline": "Some limits today: check your trade below.",
    "worst": "LIMITED",
@@ -155,11 +155,11 @@
     },
     {
      "day": "Friday 11 December",
-     "headline": "Storms possible from 11:00: do exposed work in the morning."
+     "headline": "Storms possible from 14:00: do exposed work in the morning."
     },
     {
      "day": "Saturday 12 December",
-     "headline": "Storms possible from 10:00: do exposed work in the morning."
+     "headline": "Pour concrete 08-12 h; rain limits the rest of the day."
     }
    ]
   },
@@ -171,13 +171,13 @@
    "lat": 1.4331,
    "lon": 31.3524,
    "slug": "hoima",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:47",
    "day": "Wednesday 09 December",
    "headline": "Storms possible from 15:00: do exposed work in the morning.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 1.0,
-    "rain_chance": 67,
+    "rain_chance": 64,
     "storm": "possible",
     "storm_from": "15",
     "wbgt_peak": 27.3,
@@ -232,7 +232,7 @@
    "outlook": [
     {
      "day": "Thursday 10 December",
-     "headline": "Storms possible from 15:00: do exposed work in the morning."
+     "headline": "Storms possible from 14:00: do exposed work in the morning."
     },
     {
      "day": "Friday 11 December",
@@ -240,7 +240,7 @@
     },
     {
      "day": "Saturday 12 December",
-     "headline": "Pour concrete 08-13 h; fast drying limits the rest of the day."
+     "headline": "Storms possible from 15:00: do exposed work in the morning."
     }
    ]
   },
@@ -252,13 +252,13 @@
    "lat": 1.0821,
    "lon": 34.175,
    "slug": "mbale",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:47",
    "day": "Wednesday 09 December",
    "headline": "Storms possible from 12:00: do exposed work in the morning.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 1.4,
-    "rain_chance": 98,
+    "rain_chance": 96,
     "storm": "possible",
     "storm_from": "12",
     "wbgt_peak": 28.4,
@@ -317,11 +317,11 @@
     },
     {
      "day": "Friday 11 December",
-     "headline": "Storms possible from 12:00: do exposed work in the morning."
+     "headline": "Storms possible from 14:00: do exposed work in the morning."
     },
     {
      "day": "Saturday 12 December",
-     "headline": "Wet day (1 mm): no concrete or asphalt window."
+     "headline": "Storms possible from 11:00: do exposed work in the morning."
     }
    ]
   },
@@ -333,23 +333,23 @@
    "lat": 0.4244,
    "lon": 33.2042,
    "slug": "jinja",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:48",
    "day": "Wednesday 09 December",
-   "headline": "Some limits today: check your trade below.",
+   "headline": "Pour concrete 09-13 h; rain limits the rest of the day.",
    "worst": "STOP",
    "facts": {
     "rain_mm": 13.2,
-    "rain_chance": 67,
+    "rain_chance": 100,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.0,
     "gust_hook_max": 10.1,
     "go_hours": {
      "earthworks": 0,
+     "concrete": 7,
      "asphalt": 5,
      "coatings": 4,
      "labour": 8,
-     "concrete": 8,
      "crane": 8,
      "height": 8
     }
@@ -359,6 +359,11 @@
      "trade": "Earthworks",
      "status": "STOP",
      "label": "STOP"
+    },
+    {
+     "trade": "Concrete pour",
+     "status": "LIMITED",
+     "label": "go 09-13 h, 14-17 h only"
     },
     {
      "trade": "Asphalt & surfacing",
@@ -376,11 +381,6 @@
      "label": "no limits"
     },
     {
-     "trade": "Concrete pour",
-     "status": "GO",
-     "label": "no limits"
-    },
-    {
      "trade": "Crane lifts",
      "status": "GO",
      "label": "no limits"
@@ -394,7 +394,7 @@
    "outlook": [
     {
      "day": "Thursday 10 December",
-     "headline": "Some limits today: check your trade below."
+     "headline": "Storms possible from 15:00: do exposed work in the morning."
     },
     {
      "day": "Friday 11 December",
@@ -402,7 +402,7 @@
     },
     {
      "day": "Saturday 12 December",
-     "headline": "Storms possible from 14:00: do exposed work in the morning."
+     "headline": "Storms possible from 12:00: do exposed work in the morning."
     }
    ]
   },
@@ -414,13 +414,13 @@
    "lat": 2.7724,
    "lon": 32.2881,
    "slug": "gulu",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:48",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 08-09 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 22,
+    "rain_chance": 21,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.0,
@@ -495,13 +495,13 @@
    "lat": 3.0201,
    "lon": 30.9111,
    "slug": "arua",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:48",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 08-11 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 39,
+    "rain_chance": 45,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.4,
@@ -576,22 +576,22 @@
    "lat": -1.2864,
    "lon": 36.8172,
    "slug": "nairobi",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:47",
    "day": "Wednesday 09 December",
-   "headline": "Pour concrete 08-13 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 08-12 h; rain limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 2.8,
-    "rain_chance": 88,
+    "rain_chance": 98,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.9,
     "gust_hook_max": 11.7,
     "go_hours": {
-     "concrete": 5,
-     "asphalt": 5,
+     "concrete": 4,
+     "asphalt": 4,
      "height": 6,
-     "coatings": 4,
+     "coatings": 3,
      "earthworks": 6,
      "labour": 8,
      "crane": 8
@@ -601,12 +601,12 @@
     {
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-13 h only"
+     "label": "go 08-12 h only"
     },
     {
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-13 h only"
+     "label": "go 08-12 h only"
     },
     {
      "trade": "Work at height",
@@ -616,7 +616,7 @@
     {
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 10-13 h, 14-15 h only"
+     "label": "go 10-13 h only"
     },
     {
      "trade": "Earthworks",
@@ -637,11 +637,11 @@
    "outlook": [
     {
      "day": "Thursday 10 December",
-     "headline": "Wet day (2 mm): no concrete or asphalt window."
+     "headline": "Storms possible from 14:00: do exposed work in the morning."
     },
     {
      "day": "Friday 11 December",
-     "headline": "Storms likely from 12:00: finish lifts, roof and asphalt work before then."
+     "headline": "Wet day (4 mm): no concrete or asphalt window."
     },
     {
      "day": "Saturday 12 December",
@@ -657,24 +657,24 @@
    "lat": -26.2041,
    "lon": 28.0473,
    "slug": "johannesburg",
-   "issued": "2026-12-09 04:31",
+   "issued": "2026-12-09 05:47",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 07-11 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 1.3,
-    "rain_chance": 88,
+    "rain_chance": 80,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.5,
     "gust_hook_max": 12.5,
     "go_hours": {
      "concrete": 4,
-     "asphalt": 6,
-     "coatings": 8,
+     "asphalt": 8,
      "labour": 9,
      "crane": 9,
      "height": 9,
+     "coatings": 9,
      "earthworks": 9
     }
    },
@@ -686,11 +686,6 @@
     },
     {
      "trade": "Asphalt & surfacing",
-     "status": "LIMITED",
-     "label": "go 07-12 h, 13-14 h only"
-    },
-    {
-     "trade": "Painting & coatings",
      "status": "LIMITED",
      "label": "go 07-12 h, 13-16 h only"
     },
@@ -706,6 +701,11 @@
     },
     {
      "trade": "Work at height",
+     "status": "GO",
+     "label": "no limits"
+    },
+    {
+     "trade": "Painting & coatings",
      "status": "GO",
      "label": "no limits"
     },
@@ -738,7 +738,7 @@
    "lat": 24.7136,
    "lon": 46.6753,
    "slug": "riyadh",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:47",
    "day": "Wednesday 09 December",
    "headline": "Good working day: no weather limits on any trade.",
    "worst": "GO",
@@ -819,23 +819,23 @@
    "lat": -1.9441,
    "lon": 30.0619,
    "slug": "kigali",
-   "issued": "2026-12-09 04:31",
+   "issued": "2026-12-09 05:47",
    "day": "Wednesday 09 December",
-   "headline": "Storms likely from 16:00: finish lifts, roof and asphalt work before then.",
+   "headline": "Storms likely from 15:00: finish lifts, roof and asphalt work before then.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 3.8,
-    "rain_chance": 75,
+    "rain_chance": 80,
     "storm": "likely",
-    "storm_from": "16",
+    "storm_from": "15",
     "wbgt_peak": 24.7,
     "gust_hook_max": 9.4,
     "go_hours": {
-     "concrete": 5,
-     "asphalt": 5,
-     "crane": 6,
-     "height": 6,
-     "coatings": 4,
+     "concrete": 4,
+     "asphalt": 4,
+     "crane": 5,
+     "height": 5,
+     "coatings": 3,
      "earthworks": 2,
      "labour": 9
     }
@@ -844,27 +844,27 @@
     {
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-12 h only"
+     "label": "go 07-11 h only"
     },
     {
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 07-12 h only"
+     "label": "go 07-11 h only"
     },
     {
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 07-12 h, 13-14 h only"
+     "label": "go 07-12 h only"
     },
     {
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 07-12 h, 13-14 h only"
+     "label": "go 07-12 h only"
     },
     {
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 09-12 h, 13-14 h only"
+     "label": "go 09-12 h only"
     },
     {
      "trade": "Earthworks",
@@ -900,13 +900,13 @@
    "lat": -6.7924,
    "lon": 39.2083,
    "slug": "dar-es-salaam",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:47",
    "day": "Wednesday 09 December",
    "headline": "Storms possible from 11:00: do exposed work in the morning.",
    "worst": "STOP",
    "facts": {
     "rain_mm": 1.6,
-    "rain_chance": 98,
+    "rain_chance": 87,
     "storm": "possible",
     "storm_from": "11",
     "wbgt_peak": 30.6,
@@ -961,11 +961,11 @@
    "outlook": [
     {
      "day": "Thursday 10 December",
-     "headline": "Storms likely from 12:00: finish lifts, roof and asphalt work before then."
+     "headline": "Storms likely from 11:00: finish lifts, roof and asphalt work before then."
     },
     {
      "day": "Friday 11 December",
-     "headline": "Storms likely from 12:00: finish lifts, roof and asphalt work before then."
+     "headline": "Storms likely from 10:00: finish lifts, roof and asphalt work before then."
     },
     {
      "day": "Saturday 12 December",
@@ -981,13 +981,13 @@
    "lat": -6.163,
    "lon": 35.7516,
    "slug": "dodoma",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:47",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 08-10 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 4,
+    "rain_chance": 16,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.6,
@@ -1062,22 +1062,22 @@
    "lat": -3.3869,
    "lon": 36.683,
    "slug": "arusha",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:48",
    "day": "Wednesday 09 December",
-   "headline": "Pour concrete 08-13 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 08-12 h; rain limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.8,
-    "rain_chance": 51,
+    "rain_chance": 71,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.2,
     "gust_hook_max": 11.5,
     "go_hours": {
-     "concrete": 5,
+     "concrete": 4,
      "asphalt": 1,
      "height": 7,
-     "coatings": 5,
+     "coatings": 3,
      "labour": 8,
      "crane": 8,
      "earthworks": 8
@@ -1087,7 +1087,7 @@
     {
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-13 h only"
+     "label": "go 08-12 h only"
     },
     {
      "trade": "Asphalt & surfacing",
@@ -1102,7 +1102,7 @@
     {
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 10-13 h, 14-15 h, 16-17 h only"
+     "label": "go 10-13 h only"
     },
     {
      "trade": "Outdoor labour",
@@ -1123,11 +1123,11 @@
    "outlook": [
     {
      "day": "Thursday 10 December",
-     "headline": "Pour concrete 08-12 h; rain limits the rest of the day."
+     "headline": "Some limits today: check your trade below."
     },
     {
      "day": "Friday 11 December",
-     "headline": "Storms possible from 16:00: do exposed work in the morning."
+     "headline": "Storms likely from 16:00: finish lifts, roof and asphalt work before then."
     },
     {
      "day": "Saturday 12 December",
@@ -1143,13 +1143,13 @@
    "lat": -2.5164,
    "lon": 32.9175,
    "slug": "mwanza",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:48",
    "day": "Wednesday 09 December",
    "headline": "Storms likely from 15:00: finish lifts, roof and asphalt work before then.",
    "worst": "STOP",
    "facts": {
     "rain_mm": 7.9,
-    "rain_chance": 76,
+    "rain_chance": 80,
     "storm": "likely",
     "storm_from": "15",
     "wbgt_peak": 26.7,
@@ -1157,9 +1157,9 @@
     "go_hours": {
      "asphalt": 0,
      "earthworks": 0,
-     "concrete": 2,
-     "crane": 3,
-     "height": 3,
+     "concrete": 1,
+     "crane": 2,
+     "height": 2,
      "coatings": 2,
      "labour": 8
     }
@@ -1178,17 +1178,17 @@
     {
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 10-12 h only"
+     "label": "go 11-12 h only"
     },
     {
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 10-13 h only"
+     "label": "go 11-13 h only"
     },
     {
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 10-13 h only"
+     "label": "go 11-13 h only"
     },
     {
      "trade": "Painting & coatings",
@@ -1204,7 +1204,7 @@
    "outlook": [
     {
      "day": "Thursday 10 December",
-     "headline": "Storms possible from 15:00: do exposed work in the morning."
+     "headline": "Storms possible from 14:00: do exposed work in the morning."
     },
     {
      "day": "Friday 11 December",
@@ -1224,13 +1224,13 @@
    "lat": 25.2048,
    "lon": 55.2708,
    "slug": "dubai",
-   "issued": "2026-12-09 06:31",
+   "issued": "2026-12-09 07:47",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 07-09 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 10,
+    "rain_chance": 5,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.4,
@@ -1305,13 +1305,13 @@
    "lat": 24.4539,
    "lon": 54.3773,
    "slug": "abu-dhabi",
-   "issued": "2026-12-09 06:31",
+   "issued": "2026-12-09 07:47",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 07-10 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 33,
+    "rain_chance": 16,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.9,
@@ -1386,7 +1386,7 @@
    "lat": 25.2854,
    "lon": 51.531,
    "slug": "doha",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:47",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 07-08 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
@@ -1467,7 +1467,7 @@
    "lat": 29.3759,
    "lon": 47.9774,
    "slug": "kuwait-city",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:48",
    "day": "Wednesday 09 December",
    "headline": "Some limits today: check your trade below.",
    "worst": "LIMITED",
@@ -1548,7 +1548,7 @@
    "lat": 23.588,
    "lon": 58.3829,
    "slug": "muscat",
-   "issued": "2026-12-09 06:31",
+   "issued": "2026-12-09 07:48",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 07-12 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
@@ -1629,13 +1629,13 @@
    "lat": 26.2285,
    "lon": 50.586,
    "slug": "manama",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:48",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 07-08 h; fast drying limits the rest of the day.",
    "worst": "STOP",
    "facts": {
     "rain_mm": 0.2,
-    "rain_chance": 20,
+    "rain_chance": 15,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 21.8,
@@ -1710,7 +1710,7 @@
    "lat": 21.4858,
    "lon": 39.1925,
    "slug": "jeddah",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:48",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 07-09 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
@@ -1791,7 +1791,7 @@
    "lat": 26.4207,
    "lon": 50.0888,
    "slug": "dammam",
-   "issued": "2026-12-09 05:31",
+   "issued": "2026-12-09 06:48",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 07-11 h; fast drying limits the rest of the day.",
    "worst": "STOP",
@@ -1872,7 +1872,7 @@
    "lat": 6.5244,
    "lon": 3.3792,
    "slug": "lagos",
-   "issued": "2026-12-09 03:31",
+   "issued": "2026-12-09 04:47",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 08-12 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
@@ -1953,7 +1953,7 @@
    "lat": 9.0765,
    "lon": 7.3986,
    "slug": "abuja",
-   "issued": "2026-12-09 03:31",
+   "issued": "2026-12-09 04:47",
    "day": "Wednesday 09 December",
    "headline": "Some limits today: check your trade below.",
    "worst": "CAUTION",
@@ -2034,13 +2034,13 @@
    "lat": 5.6037,
    "lon": -0.187,
    "slug": "accra",
-   "issued": "2026-12-09 02:31",
+   "issued": "2026-12-09 03:47",
    "day": "Wednesday 09 December",
    "headline": "Heat stress: stop moderate work in the sun 12-13 h.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.5,
-    "rain_chance": 0,
+    "rain_chance": 6,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 31.4,
@@ -2115,13 +2115,13 @@
    "lat": 5.36,
    "lon": -4.0083,
    "slug": "abidjan",
-   "issued": "2026-12-09 02:31",
+   "issued": "2026-12-09 03:47",
    "day": "Wednesday 09 December",
    "headline": "Some limits today: check your trade below.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.5,
-    "rain_chance": 2,
+    "rain_chance": 12,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 31.0,
@@ -2180,11 +2180,11 @@
     },
     {
      "day": "Friday 11 December",
-     "headline": "Pour concrete 08-13 h; rain limits the rest of the day."
+     "headline": "Storms possible from 12:00: do exposed work in the morning."
     },
     {
      "day": "Saturday 12 December",
-     "headline": "Some limits today: check your trade below."
+     "headline": "Storms possible from 14:00: do exposed work in the morning."
     }
    ]
   },
@@ -2196,13 +2196,13 @@
    "lat": 14.7167,
    "lon": -17.4677,
    "slug": "dakar",
-   "issued": "2026-12-09 02:31",
+   "issued": "2026-12-09 03:48",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 08-11 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 4,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.1,
@@ -2277,7 +2277,7 @@
    "lat": -33.9249,
    "lon": 18.4241,
    "slug": "cape-town",
-   "issued": "2026-12-09 04:31",
+   "issued": "2026-12-09 05:47",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 07-08 h; fast drying limits the rest of the day.",
    "worst": "STOP",
@@ -2358,47 +2358,52 @@
    "lat": -29.8587,
    "lon": 31.0218,
    "slug": "durban",
-   "issued": "2026-12-09 04:31",
+   "issued": "2026-12-09 05:47",
    "day": "Wednesday 09 December",
-   "headline": "Pour concrete 13-17 h; rain limits the rest of the day.",
-   "worst": "LIMITED",
+   "headline": "Storms possible from 09:00: do exposed work in the morning.",
+   "worst": "STOP",
    "facts": {
     "rain_mm": 2.1,
-    "rain_chance": 63,
-    "storm": "low",
-    "storm_from": "",
+    "rain_chance": 71,
+    "storm": "possible",
+    "storm_from": "09",
     "wbgt_peak": 27.3,
     "gust_hook_max": 12.4,
     "go_hours": {
-     "concrete": 8,
-     "asphalt": 1,
-     "height": 5,
-     "coatings": 4,
+     "asphalt": 0,
+     "concrete": 1,
+     "crane": 3,
+     "height": 3,
+     "coatings": 2,
      "earthworks": 6,
-     "labour": 9,
-     "crane": 9
+     "labour": 9
     }
    },
    "rows": [
     {
-     "trade": "Concrete pour",
-     "status": "LIMITED",
-     "label": "go 07-10 h, 11-12 h, 13-17 h only"
+     "trade": "Asphalt & surfacing",
+     "status": "STOP",
+     "label": "STOP"
     },
     {
-     "trade": "Asphalt & surfacing",
+     "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-08 h only"
+     "label": "go 16-17 h only"
+    },
+    {
+     "trade": "Crane lifts",
+     "status": "LIMITED",
+     "label": "go 07-09 h, 16-17 h only"
     },
     {
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 07-09 h, 14-17 h only"
+     "label": "go 07-09 h, 16-17 h only"
     },
     {
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 08-09 h, 14-17 h only"
+     "label": "go 08-09 h, 16-17 h only"
     },
     {
      "trade": "Earthworks",
@@ -2409,17 +2414,12 @@
      "trade": "Outdoor labour",
      "status": "GO",
      "label": "no limits"
-    },
-    {
-     "trade": "Crane lifts",
-     "status": "GO",
-     "label": "no limits"
     }
    ],
    "outlook": [
     {
      "day": "Thursday 10 December",
-     "headline": "Pour concrete 16-17 h; rain limits the rest of the day."
+     "headline": "Wet day (7 mm): no concrete or asphalt window."
     },
     {
      "day": "Friday 11 December",
@@ -2439,19 +2439,19 @@
    "lat": -15.3875,
    "lon": 28.3228,
    "slug": "lusaka",
-   "issued": "2026-12-09 04:31",
+   "issued": "2026-12-09 05:47",
    "day": "Wednesday 09 December",
    "headline": "Storms possible from 14:00: do exposed work in the morning.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 1.6,
-    "rain_chance": 76,
+    "rain_chance": 82,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 26.2,
     "gust_hook_max": 10.2,
     "go_hours": {
-     "concrete": 4,
+     "concrete": 3,
      "asphalt": 2,
      "crane": 7,
      "height": 4,
@@ -2464,7 +2464,7 @@
     {
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-12 h only"
+     "label": "go 08-11 h only"
     },
     {
      "trade": "Asphalt & surfacing",
@@ -2508,7 +2508,7 @@
     },
     {
      "day": "Saturday 12 December",
-     "headline": "Storms likely from 16:00: finish lifts, roof and asphalt work before then."
+     "headline": "Storms possible from 15:00: do exposed work in the morning."
     }
    ]
   },
@@ -2520,7 +2520,7 @@
    "lat": -25.9692,
    "lon": 32.5732,
    "slug": "maputo",
-   "issued": "2026-12-09 04:31",
+   "issued": "2026-12-09 05:47",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 08-11 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
@@ -2581,7 +2581,7 @@
    "outlook": [
     {
      "day": "Thursday 10 December",
-     "headline": "Pour concrete 09-13 h; fast drying limits the rest of the day."
+     "headline": "Pour concrete 16-17 h; rain limits the rest of the day."
     },
     {
      "day": "Friday 11 December",
@@ -2601,13 +2601,13 @@
    "lat": -19.8436,
    "lon": 34.8389,
    "slug": "beira",
-   "issued": "2026-12-09 04:31",
+   "issued": "2026-12-09 05:47",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 08-11 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 4,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.7,
@@ -2682,13 +2682,13 @@
    "lat": -24.6282,
    "lon": 25.9231,
    "slug": "gaborone",
-   "issued": "2026-12-09 04:31",
+   "issued": "2026-12-09 05:47",
    "day": "Wednesday 09 December",
    "headline": "Pour concrete 08-09 h; fast drying limits the rest of the day.",
    "worst": "LIMITED",
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 0,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.4,

@@ -1,12 +1,12 @@
 # Site note · Abu Dhabi
 
-Issued Wednesday 09 December 2026, 06:31 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 09 December 2026, 07:47 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 09 December
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 33 %) · storms low · WBGT peak 25.9 °C · gusts 17 m/s at hook height
+Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 25.9 °C · gusts 17 m/s at hook height
 
 - **Concrete pour — go 07-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 07-12 h only.** Limited by wind. Check the anemometer before each lift.
