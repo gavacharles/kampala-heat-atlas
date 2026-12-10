@@ -1,6 +1,6 @@
 # Site note · Kuwait City
 
-Issued Thursday 10 December 2026, 05:19 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 10 December 2026, 05:37 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 10 December
 
