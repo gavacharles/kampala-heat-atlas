@@ -1,6 +1,6 @@
 # Site note · Arua
 
-Issued Thursday 10 December 2026, 05:16 (Africa/Kampala). Site 3.0201, 30.9111. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 10 December 2026, 05:19 (Africa/Kampala). Site 3.0201, 30.9111. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 10 December
 

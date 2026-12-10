@@ -1,6 +1,6 @@
 # Site note · Dubai
 
-Issued Thursday 10 December 2026, 06:15 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 10 December 2026, 06:18 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 10 December
 
