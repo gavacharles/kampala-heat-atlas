@@ -1,15 +1,15 @@
 # Site note · Kigali
 
-Issued Thursday 10 December 2026, 04:36 (Africa/Kigali). Site -1.9441, 30.0619. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 10 December 2026, 05:48 (Africa/Kigali). Site -1.9441, 30.0619. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 10 December
 
-**Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
+**Storms likely from 15:00: finish lifts, roof and asphalt work before then.**
 
-Rain 3 mm (chance up to 96 %) · storms likely · WBGT peak 24.5 °C · gusts 10 m/s at hook height
+Rain 3 mm (chance up to 80 %) · storms likely · WBGT peak 24.5 °C · gusts 10 m/s at hook height
 
-- **Concrete pour — go 07-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
-- **Asphalt & surfacing — go 07-11 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
+- **Concrete pour — go 07-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
+- **Asphalt & surfacing — go 07-12 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
 - **Crane lifts — go 07-12 h, 13-14 h only.** Limited by storms. Check the anemometer before each lift.
 - **Work at height — go 07-12 h only.** Limited by rain, storms. Clear roofs and scaffolds before storms.
 - **Painting & coatings — go 09-12 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
@@ -38,7 +38,7 @@ Rain 2 mm (chance up to 89 %) · storms possible · WBGT peak 25.1 °C · gusts 
 
 **Storms likely from 13:00: finish lifts, roof and asphalt work before then.**
 
-Rain 13 mm (chance up to 95 %) · storms likely · WBGT peak 24.7 °C · gusts 11 m/s at hook height
+Rain 13 mm (chance up to 94 %) · storms likely · WBGT peak 24.7 °C · gusts 11 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -52,9 +52,9 @@ Rain 13 mm (chance up to 95 %) · storms likely · WBGT peak 24.7 °C · gusts 1
 
 ## Outlook
 
-- **Sunday 13 December**: Pour concrete 07-11 h; rain limits the rest of the day. Rain 2 mm (79 %); concrete 4 h go.
-- **Monday 14 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 1 mm (22 %); concrete 8 h go.
-- **Tuesday 15 December**: Pour concrete 07-12 h; rain limits the rest of the day. Rain 4 mm (65 %); concrete 5 h go.
+- **Sunday 13 December**: Pour concrete 07-11 h; rain limits the rest of the day. Rain 2 mm (75 %); concrete 4 h go.
+- **Monday 14 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 1 mm (36 %); concrete 8 h go.
+- **Tuesday 15 December**: Pour concrete 07-12 h; rain limits the rest of the day. Rain 4 mm (61 %); concrete 6 h go.
 - **Wednesday 16 December**: Storms likely from 15:00: finish lifts, roof and asphalt work before then. Rain 12 mm (75 %); concrete 2 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

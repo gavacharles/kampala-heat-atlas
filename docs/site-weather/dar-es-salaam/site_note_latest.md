@@ -1,6 +1,6 @@
 # Site note · Dar es Salaam
 
-Issued Thursday 10 December 2026, 05:36 (Africa/Dar_es_Salaam). Site -6.7924, 39.2083. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 10 December 2026, 06:48 (Africa/Dar_es_Salaam). Site -6.7924, 39.2083. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 10 December
 
@@ -21,7 +21,7 @@ Rain 10 mm (chance up to 100 %) · storms likely · WBGT peak 29.9 °C · gusts 
 
 **Wet day (7 mm): no concrete or asphalt window.**
 
-Rain 7 mm (chance up to 87 %) · storms possible · WBGT peak 30.2 °C · gusts 10 m/s at hook height
+Rain 7 mm (chance up to 93 %) · storms possible · WBGT peak 30.2 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -36,7 +36,7 @@ Rain 7 mm (chance up to 87 %) · storms possible · WBGT peak 30.2 °C · gusts 
 
 **Wet day (7 mm): no concrete or asphalt window.**
 
-Rain 7 mm (chance up to 92 %) · storms possible · WBGT peak 29.6 °C · gusts 13 m/s at hook height
+Rain 7 mm (chance up to 98 %) · storms possible · WBGT peak 29.6 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -49,9 +49,9 @@ Rain 7 mm (chance up to 92 %) · storms possible · WBGT peak 29.6 °C · gusts 
 
 ## Outlook
 
-- **Sunday 13 December**: Storms possible from 11:00: do exposed work in the morning. Rain 4 mm (71 %); concrete 4 h go.
-- **Monday 14 December**: Storms possible from 12:00: do exposed work in the morning. Rain 2 mm (54 %); concrete 2 h go.
-- **Tuesday 15 December**: Storms possible from 08:00: do exposed work in the morning. Rain 2 mm (57 %); concrete 2 h go.
+- **Sunday 13 December**: Storms possible from 10:00: do exposed work in the morning. Rain 4 mm (56 %); concrete 3 h go.
+- **Monday 14 December**: Storms possible from 12:00: do exposed work in the morning. Rain 2 mm (55 %); concrete 2 h go.
+- **Tuesday 15 December**: Storms possible from 10:00: do exposed work in the morning. Rain 2 mm (69 %); concrete 2 h go.
 - **Wednesday 16 December**: Storms possible from 08:00: do exposed work in the morning. Rain 2 mm (65 %); concrete 1 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

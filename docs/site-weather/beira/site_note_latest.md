@@ -1,6 +1,6 @@
 # Site note · Beira
 
-Issued Thursday 10 December 2026, 04:38 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 10 December 2026, 05:48 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 10 December
 
@@ -21,7 +21,7 @@ Rain 4 mm (chance up to 94 %) · storms low · WBGT peak 26.4 °C · gusts 16 m/
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 26.4 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 26.4 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -31,7 +31,7 @@ Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 26.4 °C · gusts 12 m/s
 
 **Pour concrete 08-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 29.5 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 29.5 °C · gusts 14 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-11 h: at the peak, 30 min work / 30 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -41,9 +41,9 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 29.5 °C · gusts 14 m/s
 
 ## Outlook
 
-- **Sunday 13 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 1 h go.
-- **Monday 14 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (39 %); concrete 2 h go.
-- **Tuesday 15 December**: Some limits today: check your trade below. Rain 5 mm (69 %); concrete 0 h go.
+- **Sunday 13 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 1 h go.
+- **Monday 14 December**: Storms possible from 14:00: do exposed work in the morning. Rain 0 mm (51 %); concrete 2 h go.
+- **Tuesday 15 December**: Wet day (5 mm): no concrete or asphalt window. Rain 5 mm (77 %); concrete 0 h go.
 - **Wednesday 16 December**: Wet day (8 mm): no concrete or asphalt window. Rain 8 mm (76 %); concrete 0 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

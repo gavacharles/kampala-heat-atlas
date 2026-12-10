@@ -1,12 +1,12 @@
 # Site note · Cape Town
 
-Issued Thursday 10 December 2026, 04:36 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 10 December 2026, 05:48 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 10 December
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 31.0 °C · gusts 13 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 31.0 °C · gusts 13 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-11 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 07-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -18,7 +18,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 31.0 °C · gusts 13 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 1 mm (chance up to 20 %) · storms low · WBGT peak 22.5 °C · gusts 24 m/s at hook height
+Rain 1 mm (chance up to 25 %) · storms low · WBGT peak 22.5 °C · gusts 24 m/s at hook height
 
 - **Crane lifts — STOP.** Limited by wind. No safe lift window: leave the crane in free slew.
 - **Work at height — STOP.** Limited by wind. Keep off roofs and scaffolds.
@@ -32,7 +32,7 @@ Rain 1 mm (chance up to 20 %) · storms low · WBGT peak 22.5 °C · gusts 24 m/
 
 **Pour concrete 14-17 h; rain limits the rest of the day.**
 
-Rain 8 mm (chance up to 89 %) · storms low · WBGT peak 20.9 °C · gusts 18 m/s at hook height
+Rain 8 mm (chance up to 79 %) · storms low · WBGT peak 20.9 °C · gusts 18 m/s at hook height
 
 - **Work at height — STOP.** Limited by wind, rain, poor visibility. Keep off roofs and scaffolds.
 - **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 8 mm in 24 h.
@@ -46,7 +46,7 @@ Rain 8 mm (chance up to 89 %) · storms low · WBGT peak 20.9 °C · gusts 18 m/
 
 ## Outlook
 
-- **Sunday 13 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (39 %); concrete 5 h go.
+- **Sunday 13 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (35 %); concrete 5 h go.
 - **Monday 14 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
 - **Tuesday 15 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
 - **Wednesday 16 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 4 h go.

@@ -2,7 +2,7 @@
  "site": "Gaborone",
  "lat": -24.6282,
  "lon": 25.9231,
- "issued": "2026-12-10 04:38",
+ "issued": "2026-12-10 05:48",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -326,7 +326,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 2,
+    "rain_chance": 10,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.7,
@@ -1004,7 +1004,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 13,
+    "rain_chance": 20,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.5,
@@ -1023,7 +1023,7 @@
   {
    "date": "2026-12-13",
    "day": "Sunday 13 December",
-   "headline": "Storms possible from 16:00: do exposed work in the morning.",
+   "headline": "Storms likely from 16:00: finish lifts, roof and asphalt work before then.",
    "rows": [
     {
      "key": "labour",
@@ -1209,7 +1209,7 @@
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -1359,8 +1359,8 @@
    ],
    "facts": {
     "rain_mm": 4.6,
-    "rain_chance": 67,
-    "storm": "possible",
+    "rain_chance": 76,
+    "storm": "likely",
     "storm_from": "16",
     "wbgt_peak": 28.8,
     "gust_hook_max": 16.0,
@@ -1380,6 +1380,52 @@
    "day": "Monday 14 December",
    "headline": "Some limits today: check your trade below.",
    "rows": [
+    {
+     "key": "asphalt",
+     "trade": "Asphalt & surfacing",
+     "status": "LIMITED",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
+     "causes": [
+      "rain or wet surface"
+     ],
+     "action": "Never lay or spray on a wet surface.",
+     "hours": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       16,
+       1
+      ]
+     ]
+    },
     {
      "key": "crane",
      "trade": "Crane lifts",
@@ -1480,7 +1526,8 @@
      "go_hours": 0,
      "windows": "",
      "causes": [
-      "fast drying"
+      "fast drying",
+      "rain"
      ],
      "action": "Pour with care: covers and curing ready.",
      "hours": [
@@ -1527,50 +1574,6 @@
      "windows": "",
      "causes": [],
      "action": "No heat limits; keep water and shade available.",
-     "hours": [
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       10,
-       0
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       12,
-       0
-      ],
-      [
-       14,
-       0
-      ],
-      [
-       15,
-       0
-      ],
-      [
-       16,
-       0
-      ]
-     ]
-    },
-    {
-     "key": "asphalt",
-     "trade": "Asphalt & surfacing",
-     "status": "GO",
-     "label": "no limits",
-     "go_hours": 8,
-     "windows": "08-13 h, 14-17 h",
-     "causes": [],
-     "action": "No weather limits.",
      "hours": [
       [
        8,
@@ -1700,17 +1703,17 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 49,
+    "rain_chance": 51,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.5,
     "gust_hook_max": 32.6,
     "go_hours": {
+     "asphalt": 6,
      "crane": 4,
      "height": 2,
      "concrete": 0,
      "labour": 8,
-     "asphalt": 8,
      "coatings": 8,
      "earthworks": 8
     }
@@ -2039,7 +2042,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 20,
+    "rain_chance": 17,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.1,

@@ -2,7 +2,7 @@
  "site": "Arua",
  "lat": 3.0201,
  "lon": 30.9111,
- "issued": "2026-12-10 05:36",
+ "issued": "2026-12-10 06:48",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -331,7 +331,7 @@
    ],
    "facts": {
     "rain_mm": 0.4,
-    "rain_chance": 75,
+    "rain_chance": 78,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.4,
@@ -683,7 +683,7 @@
    ],
    "facts": {
     "rain_mm": 2.3,
-    "rain_chance": 88,
+    "rain_chance": 96,
     "storm": "likely",
     "storm_from": "15",
     "wbgt_peak": 25.1,
@@ -702,7 +702,7 @@
   {
    "date": "2026-12-12",
    "day": "Saturday 12 December",
-   "headline": "Pour concrete 08-10 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 08-10 h; fast drying limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
@@ -712,8 +712,8 @@
      "go_hours": 3,
      "windows": "08-10 h, 11-12 h",
      "causes": [
-      "rain",
-      "fast drying"
+      "fast drying",
+      "rain"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -847,9 +847,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 08-09 h, 11-13 h only",
-     "go_hours": 3,
-     "windows": "08-09 h, 11-13 h",
+     "label": "go 08-09 h, 11-13 h, 15-17 h only",
+     "go_hours": 5,
+     "windows": "08-09 h, 11-13 h, 15-17 h",
      "causes": [
       "rain"
      ],
@@ -881,11 +881,11 @@
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
-       1
+       0
       ]
      ]
     },
@@ -1029,7 +1029,7 @@
    ],
    "facts": {
     "rain_mm": 1.5,
-    "rain_chance": 53,
+    "rain_chance": 49,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.0,
@@ -1038,7 +1038,7 @@
      "concrete": 3,
      "asphalt": 1,
      "height": 5,
-     "coatings": 3,
+     "coatings": 5,
      "earthworks": 6,
      "labour": 8,
      "crane": 8
@@ -1368,7 +1368,7 @@
    ],
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 12,
+    "rain_chance": 16,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.1,
@@ -1703,7 +1703,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 29,
+    "rain_chance": 27,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.6,
@@ -2038,7 +2038,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 27,
+    "rain_chance": 24,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.6,

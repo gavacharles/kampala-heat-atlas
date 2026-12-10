@@ -1,12 +1,12 @@
 # Site note · Hoima
 
-Issued Thursday 10 December 2026, 05:36 (Africa/Kampala). Site 1.4331, 31.3524. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 10 December 2026, 06:48 (Africa/Kampala). Site 1.4331, 31.3524. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 10 December
 
 **Pour concrete 08-10 h; rain limits the rest of the day.**
 
-Rain 1 mm (chance up to 59 %) · storms low · WBGT peak 25.5 °C · gusts 9 m/s at hook height
+Rain 1 mm (chance up to 92 %) · storms low · WBGT peak 25.5 °C · gusts 9 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by rain, fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-10 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -19,7 +19,7 @@ Rain 1 mm (chance up to 59 %) · storms low · WBGT peak 25.5 °C · gusts 9 m/s
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 1 mm (chance up to 92 %) · storms possible · WBGT peak 26.9 °C · gusts 8 m/s at hook height
+Rain 1 mm (chance up to 82 %) · storms possible · WBGT peak 26.9 °C · gusts 8 m/s at hook height
 
 - **Concrete pour — go 08-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-11 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -33,7 +33,7 @@ Rain 1 mm (chance up to 92 %) · storms possible · WBGT peak 26.9 °C · gusts 
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 1 mm (chance up to 75 %) · storms possible · WBGT peak 26.9 °C · gusts 12 m/s at hook height
+Rain 1 mm (chance up to 67 %) · storms possible · WBGT peak 26.9 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-12 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -46,9 +46,9 @@ Rain 1 mm (chance up to 75 %) · storms possible · WBGT peak 26.9 °C · gusts 
 
 ## Outlook
 
-- **Sunday 13 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (24 %); concrete 5 h go.
-- **Monday 14 December**: Some limits today: check your trade below. Rain 1 mm (35 %); concrete 8 h go.
-- **Tuesday 15 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 0 mm (29 %); concrete 6 h go.
+- **Sunday 13 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (31 %); concrete 5 h go.
+- **Monday 14 December**: Some limits today: check your trade below. Rain 1 mm (25 %); concrete 8 h go.
+- **Tuesday 15 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 0 mm (41 %); concrete 6 h go.
 - **Wednesday 16 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 0 mm (18 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
