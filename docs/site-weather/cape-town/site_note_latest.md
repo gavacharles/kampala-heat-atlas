@@ -1,12 +1,12 @@
 # Site note · Cape Town
 
-Issued Friday 11 December 2026, 04:36 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 11 December 2026, 05:47 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 11 December
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 49 %) · storms low · WBGT peak 22.4 °C · gusts 23 m/s at hook height
+Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 22.4 °C · gusts 23 m/s at hook height
 
 - **Crane lifts — STOP.** Limited by wind, poor visibility. No safe lift window: leave the crane in free slew.
 - **Work at height — STOP.** Limited by wind, poor visibility. Keep off roofs and scaffolds.
@@ -21,7 +21,7 @@ Rain 0 mm (chance up to 49 %) · storms low · WBGT peak 22.4 °C · gusts 23 m/
 
 **Pour concrete 15-17 h; rain limits the rest of the day.**
 
-Rain 5 mm (chance up to 86 %) · storms low · WBGT peak 21.2 °C · gusts 19 m/s at hook height
+Rain 5 mm (chance up to 77 %) · storms low · WBGT peak 21.2 °C · gusts 19 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface. No dry window: do not lay or spray.
 - **Concrete pour — go 13-14 h, 15-17 h only.** Limited by rain. Keep covers ready outside this window.
@@ -37,7 +37,7 @@ Rain 5 mm (chance up to 86 %) · storms low · WBGT peak 21.2 °C · gusts 19 m/
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 55 %) · storms low · WBGT peak 19.8 °C · gusts 25 m/s at hook height
+Rain 0 mm (chance up to 52 %) · storms low · WBGT peak 19.8 °C · gusts 25 m/s at hook height
 
 - **Work at height — STOP.** Limited by wind. Keep off roofs and scaffolds.
 - **Concrete pour — go 07-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.

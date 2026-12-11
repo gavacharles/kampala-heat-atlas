@@ -2,7 +2,7 @@
  "site": "Maputo",
  "lat": -25.9692,
  "lon": 32.5732,
- "issued": "2026-12-11 04:37",
+ "issued": "2026-12-11 05:47",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -332,7 +332,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 10,
+    "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.3,
@@ -675,7 +675,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 0,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 29.2,
@@ -1030,7 +1030,7 @@
    ],
    "facts": {
     "rain_mm": 1.4,
-    "rain_chance": 86,
+    "rain_chance": 80,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 30.4,
@@ -1369,7 +1369,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 35,
+    "rain_chance": 33,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.2,
@@ -1388,20 +1388,20 @@
   {
    "date": "2026-12-15",
    "day": "Tuesday 15 December",
-   "headline": "Some limits today: check your trade below.",
+   "headline": "Pour concrete 09-10 h; fast drying limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
+     "status": "LIMITED",
+     "label": "go 09-10 h only",
+     "go_hours": 1,
+     "windows": "09-10 h",
      "causes": [
-      "rain",
-      "fast drying"
+      "fast drying",
+      "rain"
      ],
-     "action": "No pour window: postpone, or pour under cover.",
+     "action": "Curing cover and windbreaks ready.",
      "hours": [
       [
        8,
@@ -1409,7 +1409,7 @@
       ],
       [
        9,
-       1
+       0
       ],
       [
        10,
@@ -1441,9 +1441,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 15-17 h only",
-     "go_hours": 2,
-     "windows": "15-17 h",
+     "label": "go 14-17 h only",
+     "go_hours": 3,
+     "windows": "14-17 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -1471,7 +1471,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -1533,9 +1533,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 09-11 h, 15-17 h only",
-     "go_hours": 4,
-     "windows": "09-11 h, 15-17 h",
+     "label": "go 09-12 h, 14-17 h only",
+     "go_hours": 6,
+     "windows": "09-12 h, 14-17 h",
      "causes": [
       "rain"
      ],
@@ -1555,7 +1555,7 @@
       ],
       [
        11,
-       1
+       0
       ],
       [
        12,
@@ -1563,7 +1563,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -1715,16 +1715,16 @@
    ],
    "facts": {
     "rain_mm": 4.2,
-    "rain_chance": 61,
+    "rain_chance": 51,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.8,
     "gust_hook_max": 13.1,
     "go_hours": {
-     "concrete": 0,
-     "asphalt": 2,
+     "concrete": 1,
+     "asphalt": 3,
      "height": 7,
-     "coatings": 4,
+     "coatings": 6,
      "earthworks": 7,
      "labour": 8,
      "crane": 8
@@ -2052,7 +2052,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 38,
+    "rain_chance": 29,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.8,

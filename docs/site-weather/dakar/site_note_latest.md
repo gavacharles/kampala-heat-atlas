@@ -1,12 +1,12 @@
 # Site note · Dakar
 
-Issued Friday 11 December 2026, 02:36 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 11 December 2026, 03:47 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 11 December
 
 **Some limits today: check your trade below.**
 
-Rain 1 mm (chance up to 6 %) · storms low · WBGT peak 23.2 °C · gusts 16 m/s at hook height
+Rain 1 mm (chance up to 8 %) · storms low · WBGT peak 23.2 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by fast drying, rain. No pour window: postpone, or pour under cover.
 - **Work at height — STOP.** Limited by wind, rain. Keep off roofs and scaffolds.
@@ -33,7 +33,7 @@ Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 21.7 °C · gusts 12 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 20.5 °C · gusts 17 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 20.5 °C · gusts 17 m/s at hook height
 
 - **Crane lifts — go 08-11 h only.** Limited by wind. Check the anemometer before each lift.
 - **Work at height — go 08-11 h only.** Limited by wind. Clear roofs and scaffolds before storms.
@@ -44,8 +44,8 @@ Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 20.5 °C · gusts 17 m/s
 
 ## Outlook
 
-- **Monday 14 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (17 %); concrete 1 h go.
-- **Tuesday 15 December**: Some limits today: check your trade below. Rain 0 mm (10 %); concrete 0 h go.
+- **Monday 14 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (6 %); concrete 1 h go.
+- **Tuesday 15 December**: Some limits today: check your trade below. Rain 0 mm (4 %); concrete 0 h go.
 - **Wednesday 16 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Thursday 17 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 

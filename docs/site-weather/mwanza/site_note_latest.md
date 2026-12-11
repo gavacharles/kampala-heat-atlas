@@ -1,12 +1,12 @@
 # Site note · Mwanza
 
-Issued Friday 11 December 2026, 05:36 (Africa/Dar_es_Salaam). Site -2.5164, 32.9175. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 11 December 2026, 06:47 (Africa/Dar_es_Salaam). Site -2.5164, 32.9175. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 11 December
 
 **Storms possible from 15:00: do exposed work in the morning.**
 
-Rain 1 mm (chance up to 51 %) · storms possible · WBGT peak 25.8 °C · gusts 12 m/s at hook height
+Rain 1 mm (chance up to 55 %) · storms possible · WBGT peak 25.8 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 08-13 h, 16-17 h only.** Limited by rain, storms, fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-13 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -36,7 +36,7 @@ Rain 24 mm (chance up to 100 %) · storms likely · WBGT peak 25.2 °C · gusts 
 
 **Storms likely from 08:00: finish lifts, roof and asphalt work before then.**
 
-Rain 24 mm (chance up to 95 %) · storms likely · WBGT peak 24.6 °C · gusts 9 m/s at hook height
+Rain 24 mm (chance up to 96 %) · storms likely · WBGT peak 24.6 °C · gusts 9 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -49,9 +49,9 @@ Rain 24 mm (chance up to 95 %) · storms likely · WBGT peak 24.6 °C · gusts 9
 
 ## Outlook
 
-- **Monday 14 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (59 %); concrete 4 h go.
-- **Tuesday 15 December**: Storms possible from 14:00: do exposed work in the morning. Rain 2 mm (50 %); concrete 6 h go.
-- **Wednesday 16 December**: Some limits today: check your trade below. Rain 1 mm (45 %); concrete 8 h go.
+- **Monday 14 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (73 %); concrete 3 h go.
+- **Tuesday 15 December**: Some limits today: check your trade below. Rain 2 mm (49 %); concrete 8 h go.
+- **Wednesday 16 December**: Some limits today: check your trade below. Rain 1 mm (42 %); concrete 8 h go.
 - **Thursday 17 December**: Storms possible from 14:00: do exposed work in the morning. Rain 3 mm (57 %); concrete 3 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

@@ -1,6 +1,6 @@
 # Site note · Jeddah
 
-Issued Friday 11 December 2026, 05:36 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 11 December 2026, 06:48 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 11 December
 
