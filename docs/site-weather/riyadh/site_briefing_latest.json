@@ -2,7 +2,7 @@
  "site": "Riyadh",
  "lat": 24.7136,
  "lon": 46.6753,
- "issued": "2026-12-11 06:47",
+ "issued": "2026-12-11 11:43",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -361,7 +361,7 @@
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 13.9,
-    "gust_hook_max": 6.7,
+    "gust_hook_max": 7.4,
     "go_hours": {
      "concrete": 7,
      "asphalt": 7,
@@ -729,7 +729,7 @@
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 16.8,
-    "gust_hook_max": 5.5,
+    "gust_hook_max": 5.3,
     "go_hours": {
      "concrete": 8,
      "asphalt": 8,
@@ -1092,7 +1092,7 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 17.7,
+    "wbgt_peak": 17.6,
     "gust_hook_max": 7.7,
     "go_hours": {
      "labour": 9,
@@ -1114,9 +1114,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-11 h, 16-17 h only",
-     "go_hours": 5,
-     "windows": "07-11 h, 16-17 h",
+     "label": "go 07-11 h only",
+     "go_hours": 4,
+     "windows": "07-11 h",
      "causes": [
       "fast drying"
      ],
@@ -1156,7 +1156,7 @@
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
@@ -1458,10 +1458,10 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 20.8,
-    "gust_hook_max": 9.7,
+    "wbgt_peak": 20.2,
+    "gust_hook_max": 9.1,
     "go_hours": {
-     "concrete": 5,
+     "concrete": 4,
      "labour": 9,
      "asphalt": 9,
      "crane": 9,
@@ -1822,8 +1822,8 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 18.5,
-    "gust_hook_max": 8.9,
+    "wbgt_peak": 19.5,
+    "gust_hook_max": 8.1,
     "go_hours": {
      "labour": 9,
      "concrete": 9,
@@ -2185,8 +2185,8 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 18.2,
-    "gust_hook_max": 11.6,
+    "wbgt_peak": 18.8,
+    "gust_hook_max": 12.5,
     "go_hours": {
      "concrete": 5,
      "labour": 9,
@@ -2201,17 +2201,19 @@
   {
    "date": "2026-12-17",
    "day": "Thursday 17 December",
-   "headline": "Good working day: no weather limits on any trade.",
+   "headline": "Pour concrete 07-12 h; fast drying limits the rest of the day.",
    "rows": [
     {
-     "key": "labour",
-     "trade": "Outdoor labour",
-     "status": "GO",
-     "label": "no limits",
-     "go_hours": 9,
-     "windows": "",
-     "causes": [],
-     "action": "No heat limits; keep water and shade available.",
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "LIMITED",
+     "label": "go 07-12 h, 13-14 h only",
+     "go_hours": 6,
+     "windows": "07-12 h, 13-14 h",
+     "causes": [
+      "fast drying"
+     ],
+     "action": "Curing cover and windbreaks ready.",
      "hours": [
       [
        7,
@@ -2239,27 +2241,27 @@
       ],
       [
        14,
-       0
+       1
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
     {
-     "key": "concrete",
-     "trade": "Concrete pour",
+     "key": "labour",
+     "trade": "Outdoor labour",
      "status": "GO",
      "label": "no limits",
      "go_hours": 9,
-     "windows": "07-12 h, 13-17 h",
+     "windows": "",
      "causes": [],
-     "action": "No weather limits.",
+     "action": "No heat limits; keep water and shade available.",
      "hours": [
       [
        7,
@@ -2546,11 +2548,11 @@
     "rain_chance": 1,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 21.6,
-    "gust_hook_max": 10.8,
+    "wbgt_peak": 19.6,
+    "gust_hook_max": 11.0,
     "go_hours": {
+     "concrete": 6,
      "labour": 9,
-     "concrete": 9,
      "asphalt": 9,
      "crane": 9,
      "height": 9,
