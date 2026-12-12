@@ -2,7 +2,7 @@
  "site": "Beira",
  "lat": -19.8436,
  "lon": 34.8389,
- "issued": "2026-12-12 04:34",
+ "issued": "2026-12-12 05:46",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -330,7 +330,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 0,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.9,
@@ -1024,7 +1024,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 5.8,
-    "rain_chance": 75,
+    "rain_chance": 84,
     "storm": "possible",
     "storm_from": "10",
     "wbgt_peak": 28.7,
@@ -1376,7 +1376,7 @@
    ],
    "facts": {
     "rain_mm": 29.1,
-    "rain_chance": 92,
+    "rain_chance": 95,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.6,
@@ -1395,32 +1395,31 @@
   {
    "date": "2026-12-16",
    "day": "Wednesday 16 December",
-   "headline": "Pour concrete 15-17 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 08-11 h; fast drying limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 15-17 h only",
-     "go_hours": 2,
-     "windows": "15-17 h",
+     "label": "go 08-11 h, 14-17 h only",
+     "go_hours": 6,
+     "windows": "08-11 h, 14-17 h",
      "causes": [
-      "rain",
       "fast drying"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
       [
        8,
-       1
+       0
       ],
       [
        9,
-       1
+       0
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -1432,7 +1431,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -1471,52 +1470,6 @@
       [
        11,
        2
-      ],
-      [
-       12,
-       1
-      ],
-      [
-       14,
-       1
-      ],
-      [
-       15,
-       0
-      ],
-      [
-       16,
-       0
-      ]
-     ]
-    },
-    {
-     "key": "coatings",
-     "trade": "Painting & coatings",
-     "status": "LIMITED",
-     "label": "go 08-09 h, 15-17 h only",
-     "go_hours": 3,
-     "windows": "08-09 h, 15-17 h",
-     "causes": [
-      "rain"
-     ],
-     "action": "Check the surface is 3 \u00b0C above dew point.",
-     "hours": [
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       1
-      ],
-      [
-       10,
-       1
-      ],
-      [
-       11,
-       1
       ],
       [
        12,
@@ -1713,6 +1666,50 @@
        0
       ]
      ]
+    },
+    {
+     "key": "coatings",
+     "trade": "Painting & coatings",
+     "status": "GO",
+     "label": "no limits",
+     "go_hours": 8,
+     "windows": "08-13 h, 14-17 h",
+     "causes": [],
+     "action": "No weather limits.",
+     "hours": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       15,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ]
     }
    ],
    "extras": [
@@ -1720,19 +1717,19 @@
    ],
    "facts": {
     "rain_mm": 1.2,
-    "rain_chance": 69,
+    "rain_chance": 51,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.8,
     "gust_hook_max": 13.1,
     "go_hours": {
-     "concrete": 2,
+     "concrete": 6,
      "asphalt": 2,
-     "coatings": 3,
      "earthworks": 0,
      "labour": 8,
      "crane": 8,
-     "height": 8
+     "height": 8,
+     "coatings": 8
     }
    }
   },
@@ -2061,7 +2058,7 @@
    ],
    "facts": {
     "rain_mm": 0.9,
-    "rain_chance": 43,
+    "rain_chance": 24,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.3,

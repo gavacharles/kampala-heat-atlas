@@ -1,6 +1,6 @@
 # Site note · Maputo
 
-Issued Saturday 12 December 2026, 04:34 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Saturday 12 December 2026, 05:46 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Saturday 12 December
 
@@ -17,15 +17,15 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 29.5 °C · gusts 15 m/s
 
 ## Sunday 13 December
 
-**Storms likely from 16:00: finish lifts, roof and asphalt work before then.**
+**Storms possible from 15:00: do exposed work in the morning.**
 
-Rain 2 mm (chance up to 92 %) · storms likely · WBGT peak 30.9 °C · gusts 17 m/s at hook height
+Rain 2 mm (chance up to 71 %) · storms possible · WBGT peak 30.9 °C · gusts 17 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-10 h only.** Limited by fast drying, rain, storms. Curing cover and windbreaks ready.
-- **Asphalt & surfacing — go 08-11 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
-- **Crane lifts — go 08-13 h only.** Limited by storms, wind. Check the anemometer before each lift.
-- **Work at height — go 08-13 h only.** Limited by wind, storms, rain. Clear roofs and scaffolds before storms.
+- **Asphalt & surfacing — go 08-13 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
+- **Crane lifts — go 08-13 h only.** Limited by wind, storms. Check the anemometer before each lift.
+- **Work at height — go 08-13 h only.** Limited by wind, rain, storms. Clear roofs and scaffolds before storms.
 - **Painting & coatings — go 08-13 h only.** Limited by rain. Check the surface is 3 °C above dew point.
 - **Earthworks — go 08-13 h, 14-16 h only.** Limited by rain. Protect formation and stockpiles.
 - UV index up to 10 (very high): hats with neck cover, long sleeves, sunscreen.
@@ -34,7 +34,7 @@ Rain 2 mm (chance up to 92 %) · storms likely · WBGT peak 30.9 °C · gusts 17
 
 **Pour concrete 12-13 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 48 %) · storms low · WBGT peak 23.4 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 55 %) · storms low · WBGT peak 23.4 °C · gusts 16 m/s at hook height
 
 - **Work at height — STOP.** Limited by wind, rain. Keep off roofs and scaffolds.
 - **Concrete pour — go 12-13 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -45,9 +45,9 @@ Rain 0 mm (chance up to 48 %) · storms low · WBGT peak 23.4 °C · gusts 16 m/
 
 ## Outlook
 
-- **Tuesday 15 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (53 %); concrete 2 h go.
+- **Tuesday 15 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (50 %); concrete 3 h go.
 - **Wednesday 16 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (18 %); concrete 3 h go.
-- **Thursday 17 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (6 %); concrete 3 h go.
+- **Thursday 17 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (12 %); concrete 3 h go.
 - **Friday 18 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (6 %); concrete 4 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

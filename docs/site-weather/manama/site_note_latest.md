@@ -1,22 +1,23 @@
 # Site note · Manama
 
-Issued Saturday 12 December 2026, 05:34 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 12 December 2026, 06:46 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 12 December
 
-**Some limits today: check your trade below.**
+**Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 18.9 °C · gusts 15 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 18.7 °C · gusts 16 m/s at hook height
 
-- **Crane lifts — go 07-08 h, 09-12 h, 13-17 h only.** Limited by wind. Check the anemometer before each lift.
+- **Concrete pour — go 07-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Crane lifts — go 07-12 h, 16-17 h only.** Limited by wind. Check the anemometer before each lift.
 - **Work at height — go with care.** Limited by wind. Work at height with care: watch gusts and the sky.
-- **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Painting & coatings, Earthworks.
+- **No weather limits:** Outdoor labour, Asphalt & surfacing, Painting & coatings, Earthworks.
 
 ## Sunday 13 December
 
 **Good working day: no weather limits on any trade.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.3 °C · gusts 11 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.9 °C · gusts 11 m/s at hook height
 
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
 - Dust: PM2.5 up to 37 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
@@ -25,7 +26,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.3 °C · gusts 11 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.3 °C · gusts 7 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.8 °C · gusts 7 m/s at hook height
 
 - **Painting & coatings — go 10-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -33,8 +34,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.3 °C · gusts 7 m/s 
 
 ## Outlook
 
-- **Tuesday 15 December**: Good working day: no weather limits on any trade. Rain 0 mm (0 %); concrete 9 h go.
-- **Wednesday 16 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 7 h go.
+- **Tuesday 15 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
+- **Wednesday 16 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 - **Thursday 17 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
 - **Friday 18 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (3 %); concrete 4 h go.
 

@@ -2,7 +2,7 @@
  "site": "Cape Town",
  "lat": -33.9249,
  "lon": 18.4241,
- "issued": "2026-12-12 04:34",
+ "issued": "2026-12-12 05:45",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -64,9 +64,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 09-12 h, 13-17 h only",
-     "go_hours": 7,
-     "windows": "09-12 h, 13-17 h",
+     "label": "go 11-12 h, 13-17 h only",
+     "go_hours": 5,
+     "windows": "11-12 h, 13-17 h",
      "causes": [
       "rain"
      ],
@@ -82,11 +82,11 @@
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
-       0
+       1
       ],
       [
        11,
@@ -367,14 +367,14 @@
    ],
    "facts": {
     "rain_mm": 3.4,
-    "rain_chance": 92,
+    "rain_chance": 98,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 20.7,
     "gust_hook_max": 17.9,
     "go_hours": {
      "asphalt": 0,
-     "concrete": 7,
+     "concrete": 5,
      "crane": 5,
      "height": 2,
      "coatings": 3,
@@ -741,7 +741,7 @@
    ],
    "facts": {
     "rain_mm": 1.2,
-    "rain_chance": 53,
+    "rain_chance": 67,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 20.5,
@@ -1855,7 +1855,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 2,
+    "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.3,
@@ -2228,7 +2228,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 14,
+    "rain_chance": 12,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.2,

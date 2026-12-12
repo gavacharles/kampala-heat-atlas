@@ -2,7 +2,7 @@
  "site": "Arusha",
  "lat": -3.3869,
  "lon": 36.683,
- "issued": "2026-12-12 05:34",
+ "issued": "2026-12-12 06:46",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -341,7 +341,7 @@
    ],
    "facts": {
     "rain_mm": 26.2,
-    "rain_chance": 98,
+    "rain_chance": 92,
     "storm": "likely",
     "storm_from": "14",
     "wbgt_peak": 26.0,
@@ -413,9 +413,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
+     "label": "go 08-12 h, 14-17 h only",
+     "go_hours": 7,
+     "windows": "08-12 h, 14-17 h",
      "causes": [
       "rain"
      ],
@@ -443,15 +443,15 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
-       1
+       0
       ]
      ]
     },
@@ -551,9 +551,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 11-12 h, 14-16 h only",
-     "go_hours": 3,
-     "windows": "11-12 h, 14-16 h",
+     "label": "go 11-12 h, 14-17 h only",
+     "go_hours": 4,
+     "windows": "11-12 h, 14-17 h",
      "causes": [
       "humidity or dew",
       "rain"
@@ -590,7 +590,7 @@
       ],
       [
        16,
-       1
+       0
       ]
      ]
     },
@@ -688,17 +688,17 @@
    ],
    "facts": {
     "rain_mm": 4.1,
-    "rain_chance": 57,
+    "rain_chance": 31,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.3,
     "gust_hook_max": 10.2,
     "go_hours": {
      "earthworks": 0,
-     "concrete": 4,
+     "concrete": 7,
      "asphalt": 2,
      "height": 6,
-     "coatings": 3,
+     "coatings": 4,
      "labour": 8,
      "crane": 8
     }
@@ -1037,7 +1037,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 3.4,
-    "rain_chance": 59,
+    "rain_chance": 55,
     "storm": "possible",
     "storm_from": "15",
     "wbgt_peak": 26.4,
@@ -1378,7 +1378,7 @@
    ],
    "facts": {
     "rain_mm": 3.8,
-    "rain_chance": 33,
+    "rain_chance": 26,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.0,
@@ -1723,7 +1723,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 4.4,
-    "rain_chance": 18,
+    "rain_chance": 20,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.7,
@@ -1742,7 +1742,7 @@
   {
    "date": "2026-12-17",
    "day": "Thursday 17 December",
-   "headline": "Storms possible from 14:00: do exposed work in the morning.",
+   "headline": "Storms likely from 15:00: finish lifts, roof and asphalt work before then.",
    "rows": [
     {
      "key": "concrete",
@@ -1876,11 +1876,11 @@
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -2073,9 +2073,9 @@
    "extras": [],
    "facts": {
     "rain_mm": 27.4,
-    "rain_chance": 80,
-    "storm": "possible",
-    "storm_from": "14",
+    "rain_chance": 85,
+    "storm": "likely",
+    "storm_from": "15",
     "wbgt_peak": 24.2,
     "gust_hook_max": 8.5,
     "go_hours": {

@@ -1,12 +1,12 @@
 # Site note · Dakar
 
-Issued Saturday 12 December 2026, 02:35 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Saturday 12 December 2026, 03:46 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Saturday 12 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 21.5 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 21.5 °C · gusts 14 m/s at hook height
 
 - **Work at height — go 10-11 h, 12-13 h, 14-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.
@@ -18,7 +18,7 @@ Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 21.5 °C · gusts 14 m/
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 19.9 °C · gusts 18 m/s at hook height
+Rain 0 mm (chance up to 29 %) · storms low · WBGT peak 19.9 °C · gusts 18 m/s at hook height
 
 - **Work at height — STOP.** Limited by wind. Keep off roofs and scaffolds.
 - **Crane lifts — go 08-09 h only.** Limited by wind. Check the anemometer before each lift.
@@ -30,7 +30,7 @@ Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 19.9 °C · gusts 18 m/
 
 **Pour concrete 08-09 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 22 %) · storms low · WBGT peak 19.1 °C · gusts 17 m/s at hook height
+Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 19.1 °C · gusts 17 m/s at hook height
 
 - **Concrete pour — go 08-09 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 11-12 h, 14-15 h only.** Limited by wind. Check the anemometer before each lift.
@@ -40,7 +40,7 @@ Rain 0 mm (chance up to 22 %) · storms low · WBGT peak 19.1 °C · gusts 17 m/
 
 ## Outlook
 
-- **Tuesday 15 December**: Some limits today: check your trade below. Rain 0 mm (2 %); concrete 0 h go.
+- **Tuesday 15 December**: Some limits today: check your trade below. Rain 0 mm (4 %); concrete 0 h go.
 - **Wednesday 16 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Thursday 17 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Friday 18 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.

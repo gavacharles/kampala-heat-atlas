@@ -2,7 +2,7 @@
  "site": "Dammam",
  "lat": 26.4207,
  "lon": 50.0888,
- "issued": "2026-12-12 05:35",
+ "issued": "2026-12-12 06:46",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -53,6 +53,56 @@
       [
        15,
        0
+      ],
+      [
+       16,
+       0
+      ]
+     ]
+    },
+    {
+     "key": "height",
+     "trade": "Work at height",
+     "status": "LIMITED",
+     "label": "go 07-12 h, 16-17 h only",
+     "go_hours": 6,
+     "windows": "07-12 h, 16-17 h",
+     "causes": [
+      "wind"
+     ],
+     "action": "Clear roofs and scaffolds before storms.",
+     "hours": [
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       13,
+       1
+      ],
+      [
+       14,
+       1
+      ],
+      [
+       15,
+       1
       ],
       [
        16,
@@ -205,54 +255,6 @@
      ]
     },
     {
-     "key": "height",
-     "trade": "Work at height",
-     "status": "GO",
-     "label": "no limits",
-     "go_hours": 9,
-     "windows": "07-12 h, 13-17 h",
-     "causes": [],
-     "action": "No weather limits.",
-     "hours": [
-      [
-       7,
-       0
-      ],
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       10,
-       0
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       13,
-       0
-      ],
-      [
-       14,
-       0
-      ],
-      [
-       15,
-       0
-      ],
-      [
-       16,
-       0
-      ]
-     ]
-    },
-    {
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "GO",
@@ -358,14 +360,14 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 18.0,
-    "gust_hook_max": 12.6,
+    "wbgt_peak": 18.2,
+    "gust_hook_max": 13.7,
     "go_hours": {
      "concrete": 7,
+     "height": 6,
      "labour": 9,
      "asphalt": 9,
      "crane": 9,
-     "height": 9,
      "coatings": 9,
      "earthworks": 9
     }
@@ -721,8 +723,8 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 20.2,
-    "gust_hook_max": 8.7,
+    "wbgt_peak": 20.3,
+    "gust_hook_max": 8.5,
     "go_hours": {
      "labour": 9,
      "concrete": 9,
@@ -1086,8 +1088,8 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 21.4,
-    "gust_hook_max": 7.8,
+    "wbgt_peak": 21.6,
+    "gust_hook_max": 8.5,
     "go_hours": {
      "coatings": 7,
      "labour": 9,
@@ -1102,58 +1104,8 @@
   {
    "date": "2026-12-15",
    "day": "Tuesday 15 December",
-   "headline": "Some limits today: check your trade below.",
+   "headline": "Good working day: no weather limits on any trade.",
    "rows": [
-    {
-     "key": "asphalt",
-     "trade": "Asphalt & surfacing",
-     "status": "LIMITED",
-     "label": "go 13-17 h only",
-     "go_hours": 4,
-     "windows": "13-17 h",
-     "causes": [
-      "rain or wet surface"
-     ],
-     "action": "Never lay or spray on a wet surface.",
-     "hours": [
-      [
-       7,
-       2
-      ],
-      [
-       8,
-       2
-      ],
-      [
-       9,
-       2
-      ],
-      [
-       10,
-       1
-      ],
-      [
-       11,
-       1
-      ],
-      [
-       13,
-       0
-      ],
-      [
-       14,
-       0
-      ],
-      [
-       15,
-       0
-      ],
-      [
-       16,
-       0
-      ]
-     ]
-    },
     {
      "key": "labour",
      "trade": "Outdoor labour",
@@ -1205,6 +1157,54 @@
     {
      "key": "concrete",
      "trade": "Concrete pour",
+     "status": "GO",
+     "label": "no limits",
+     "go_hours": 9,
+     "windows": "07-12 h, 13-17 h",
+     "causes": [],
+     "action": "No weather limits.",
+     "hours": [
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       13,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       15,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ]
+    },
+    {
+     "key": "asphalt",
+     "trade": "Asphalt & surfacing",
      "status": "GO",
      "label": "no limits",
      "go_hours": 9,
@@ -1447,16 +1447,16 @@
     "Dust: PM2.5 up to 52 \u00b5g/m\u00b3; damp down haul roads and cutting work; masks for dusty tasks."
    ],
    "facts": {
-    "rain_mm": 0.3,
+    "rain_mm": 0.0,
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 20.1,
-    "gust_hook_max": 5.8,
+    "wbgt_peak": 20.8,
+    "gust_hook_max": 6.0,
     "go_hours": {
-     "asphalt": 4,
      "labour": 9,
      "concrete": 9,
+     "asphalt": 9,
      "crane": 9,
      "height": 9,
      "coatings": 9,
@@ -1819,8 +1819,8 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 22.7,
-    "gust_hook_max": 11.1,
+    "wbgt_peak": 22.2,
+    "gust_hook_max": 10.1,
     "go_hours": {
      "concrete": 6,
      "coatings": 8,

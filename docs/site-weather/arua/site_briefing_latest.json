@@ -2,21 +2,21 @@
  "site": "Arua",
  "lat": 3.0201,
  "lon": 30.9111,
- "issued": "2026-12-12 05:34",
+ "issued": "2026-12-12 06:46",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
    "date": "2026-12-12",
    "day": "Saturday 12 December",
-   "headline": "Pour concrete 08-09 h; fast drying limits the rest of the day.",
+   "headline": "Pour concrete 08-10 h; fast drying limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-09 h only",
-     "go_hours": 1,
-     "windows": "08-09 h",
+     "label": "go 08-10 h only",
+     "go_hours": 2,
+     "windows": "08-10 h",
      "causes": [
       "fast drying",
       "rain"
@@ -29,7 +29,7 @@
       ],
       [
        9,
-       1
+       0
       ],
       [
        10,
@@ -61,9 +61,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-09 h only",
-     "go_hours": 1,
-     "windows": "08-09 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -75,11 +75,11 @@
       ],
       [
        9,
-       1
+       0
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -154,9 +154,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 08-11 h, 15-17 h only",
-     "go_hours": 5,
-     "windows": "08-11 h, 15-17 h",
+     "label": "go 08-12 h, 15-17 h only",
+     "go_hours": 6,
+     "windows": "08-12 h, 15-17 h",
      "causes": [
       "rain"
      ],
@@ -176,7 +176,7 @@
       ],
       [
        11,
-       1
+       0
       ],
       [
        12,
@@ -337,16 +337,16 @@
    ],
    "facts": {
     "rain_mm": 1.4,
-    "rain_chance": 73,
+    "rain_chance": 49,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.8,
     "gust_hook_max": 13.7,
     "go_hours": {
-     "concrete": 1,
-     "asphalt": 1,
+     "concrete": 2,
+     "asphalt": 3,
      "height": 5,
-     "coatings": 5,
+     "coatings": 6,
      "earthworks": 7,
      "labour": 8,
      "crane": 8
@@ -675,7 +675,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 29,
+    "rain_chance": 24,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.8,
@@ -1013,7 +1013,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 31,
+    "rain_chance": 22,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.3,
@@ -1351,7 +1351,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 10,
+    "rain_chance": 4,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.2,
@@ -1688,7 +1688,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 12,
+    "rain_chance": 6,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.1,
@@ -2025,7 +2025,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 20,
+    "rain_chance": 18,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.9,

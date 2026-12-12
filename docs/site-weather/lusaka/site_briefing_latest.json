@@ -2,7 +2,7 @@
  "site": "Lusaka",
  "lat": -15.3875,
  "lon": 28.3228,
- "issued": "2026-12-12 04:34",
+ "issued": "2026-12-12 05:45",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -326,7 +326,7 @@
    ],
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 18,
+    "rain_chance": 39,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.5,
@@ -345,15 +345,15 @@
   {
    "date": "2026-12-13",
    "day": "Sunday 13 December",
-   "headline": "Storms possible from 14:00: do exposed work in the morning.",
+   "headline": "Storms possible from 15:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-11 h only",
-     "go_hours": 3,
-     "windows": "08-11 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
       "rain",
       "storms",
@@ -375,11 +375,11 @@
       ],
       [
        11,
-       1
+       0
       ],
       [
        12,
-       1
+       0
       ],
       [
        14,
@@ -446,9 +446,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h, 16-17 h only",
-     "go_hours": 6,
-     "windows": "08-13 h, 16-17 h",
+     "label": "go 08-13 h, 14-15 h, 16-17 h only",
+     "go_hours": 7,
+     "windows": "08-13 h, 14-15 h, 16-17 h",
      "causes": [
       "storms"
      ],
@@ -476,7 +476,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -492,9 +492,9 @@
      "key": "height",
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 08-11 h, 12-13 h only",
-     "go_hours": 4,
-     "windows": "08-11 h, 12-13 h",
+     "label": "go 08-11 h, 12-13 h, 14-15 h only",
+     "go_hours": 5,
+     "windows": "08-11 h, 12-13 h, 14-15 h",
      "causes": [
       "rain",
       "storms"
@@ -523,7 +523,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -539,9 +539,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 09-11 h, 12-13 h only",
-     "go_hours": 3,
-     "windows": "09-11 h, 12-13 h",
+     "label": "go 09-11 h, 12-13 h, 14-15 h only",
+     "go_hours": 4,
+     "windows": "09-11 h, 12-13 h, 14-15 h",
      "causes": [
       "rain",
       "humidity or dew"
@@ -570,7 +570,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -676,17 +676,17 @@
    ],
    "facts": {
     "rain_mm": 3.7,
-    "rain_chance": 94,
+    "rain_chance": 88,
     "storm": "possible",
-    "storm_from": "14",
+    "storm_from": "15",
     "wbgt_peak": 26.5,
     "gust_hook_max": 10.2,
     "go_hours": {
-     "concrete": 3,
+     "concrete": 5,
      "asphalt": 3,
-     "crane": 6,
-     "height": 4,
-     "coatings": 3,
+     "crane": 7,
+     "height": 5,
+     "coatings": 4,
      "labour": 8,
      "earthworks": 8
     }
@@ -1028,7 +1028,7 @@
    ],
    "facts": {
     "rain_mm": 14.0,
-    "rain_chance": 96,
+    "rain_chance": 85,
     "storm": "likely",
     "storm_from": "12",
     "wbgt_peak": 25.4,
@@ -1378,7 +1378,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 16.7,
-    "rain_chance": 92,
+    "rain_chance": 96,
     "storm": "likely",
     "storm_from": "15",
     "wbgt_peak": 24.7,
@@ -1726,7 +1726,7 @@
    ],
    "facts": {
     "rain_mm": 21.0,
-    "rain_chance": 90,
+    "rain_chance": 85,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 20.7,
@@ -2073,7 +2073,7 @@
    ],
    "facts": {
     "rain_mm": 9.9,
-    "rain_chance": 84,
+    "rain_chance": 78,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 21.6,

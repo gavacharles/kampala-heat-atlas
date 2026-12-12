@@ -1,6 +1,6 @@
 # Site note · Muscat
 
-Issued Saturday 12 December 2026, 06:34 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 12 December 2026, 07:46 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 12 December
 

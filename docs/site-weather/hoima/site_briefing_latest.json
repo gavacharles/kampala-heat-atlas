@@ -2,7 +2,7 @@
  "site": "Hoima",
  "lat": 1.4331,
  "lon": 31.3524,
- "issued": "2026-12-12 05:34",
+ "issued": "2026-12-12 06:45",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -147,7 +147,7 @@
       ],
       [
        16,
-       2
+       1
       ]
      ]
     },
@@ -340,7 +340,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 9.9,
-    "rain_chance": 88,
+    "rain_chance": 75,
     "storm": "likely",
     "storm_from": "15",
     "wbgt_peak": 26.0,
@@ -687,7 +687,7 @@
    ],
    "facts": {
     "rain_mm": 0.6,
-    "rain_chance": 27,
+    "rain_chance": 45,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.1,
@@ -1026,7 +1026,7 @@
    ],
    "facts": {
     "rain_mm": 0.2,
-    "rain_chance": 27,
+    "rain_chance": 25,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.5,
@@ -1367,7 +1367,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 27,
+    "rain_chance": 14,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.2,
@@ -1725,54 +1725,8 @@
   {
    "date": "2026-12-17",
    "day": "Thursday 17 December",
-   "headline": "Pour concrete 08-13 h; rain limits the rest of the day.",
+   "headline": "Some limits today: check your trade below.",
    "rows": [
-    {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
-     "causes": [
-      "rain"
-     ],
-     "action": "Keep covers ready outside this window.",
-     "hours": [
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       10,
-       0
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       12,
-       0
-      ],
-      [
-       14,
-       1
-      ],
-      [
-       15,
-       1
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
@@ -1869,9 +1823,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 11-13 h only",
-     "go_hours": 2,
-     "windows": "11-13 h",
+     "label": "go 11-13 h, 16-17 h only",
+     "go_hours": 3,
+     "windows": "11-13 h, 16-17 h",
      "causes": [
       "humidity or dew",
       "rain"
@@ -1908,7 +1862,7 @@
       ],
       [
        16,
-       1
+       0
       ]
      ]
     },
@@ -1921,6 +1875,50 @@
      "windows": "",
      "causes": [],
      "action": "No heat limits; keep water and shade available.",
+     "hours": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       15,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ]
+    },
+    {
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "GO",
+     "label": "no limits",
+     "go_hours": 8,
+     "windows": "08-13 h, 14-17 h",
+     "causes": [],
+     "action": "No weather limits.",
      "hours": [
       [
        8,
@@ -2048,17 +2046,17 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.6,
-    "rain_chance": 53,
+    "rain_chance": 49,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.4,
     "gust_hook_max": 7.8,
     "go_hours": {
-     "concrete": 5,
      "asphalt": 5,
      "height": 6,
-     "coatings": 2,
+     "coatings": 3,
      "labour": 8,
+     "concrete": 8,
      "crane": 8,
      "earthworks": 8
     }
