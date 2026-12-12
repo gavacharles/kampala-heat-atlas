@@ -1,6 +1,6 @@
 # Site note · Central Kampala
 
-Issued Saturday 12 December 2026, 05:15 (Africa/Kampala). Site 0.3136, 32.5811. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Saturday 12 December 2026, 05:34 (Africa/Kampala). Site 0.3136, 32.5811. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Saturday 12 December
 
