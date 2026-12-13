@@ -1,6 +1,6 @@
 # Site note · Dodoma
 
-Issued Sunday 13 December 2026, 05:15 (Africa/Dar_es_Salaam). Site -6.1630, 35.7516. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 13 December 2026, 05:35 (Africa/Dar_es_Salaam). Site -6.1630, 35.7516. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 13 December
 

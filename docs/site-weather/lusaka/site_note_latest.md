@@ -1,6 +1,6 @@
 # Site note · Lusaka
 
-Issued Sunday 13 December 2026, 04:15 (Africa/Lusaka). Site -15.3875, 28.3228. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 13 December 2026, 04:35 (Africa/Lusaka). Site -15.3875, 28.3228. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 13 December
 
