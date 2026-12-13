@@ -1,18 +1,18 @@
 # Site note · Cape Town
 
-Issued Sunday 13 December 2026, 04:35 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 13 December 2026, 05:47 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 13 December
 
-**Pour concrete 07-10 h; fast drying limits the rest of the day.**
+**Pour concrete 08-10 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 67 %) · storms low · WBGT peak 20.5 °C · gusts 24 m/s at hook height
+Rain 1 mm (chance up to 71 %) · storms low · WBGT peak 20.5 °C · gusts 24 m/s at hook height
 
 - **Work at height — STOP.** Limited by wind. Keep off roofs and scaffolds.
-- **Concrete pour — go 07-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Concrete pour — go 08-10 h only.** Limited by fast drying, rain. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 13-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Crane lifts — go 07-08 h only.** Limited by wind. Check the anemometer before each lift.
-- **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
+- **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Earthworks.
 - UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.
 
@@ -45,8 +45,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.4 °C · gusts 14 m/s
 ## Outlook
 
 - **Wednesday 16 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 6 h go.
-- **Thursday 17 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (22 %); concrete 5 h go.
-- **Friday 18 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (8 %); concrete 3 h go.
+- **Thursday 17 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (14 %); concrete 5 h go.
+- **Friday 18 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (14 %); concrete 3 h go.
 - **Saturday 19 December**: Some limits today: check your trade below. Rain 1 mm (15 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

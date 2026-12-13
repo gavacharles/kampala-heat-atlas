@@ -1,17 +1,17 @@
 # Site note · Dakar
 
-Issued Sunday 13 December 2026, 02:35 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 13 December 2026, 03:47 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 13 December
 
 **Pour concrete 11-13 h; rain limits the rest of the day.**
 
-Rain 2 mm (chance up to 56 %) · storms low · WBGT peak 18.3 °C · gusts 14 m/s at hook height
+Rain 2 mm (chance up to 66 %) · storms low · WBGT peak 18.3 °C · gusts 14 m/s at hook height
 
-- **Concrete pour — go 09-10 h, 11-13 h, 14-16 h only.** Limited by rain, fast drying. Curing cover and windbreaks ready.
-- **Asphalt & surfacing — go 08-09 h, 14-15 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
+- **Concrete pour — go 11-13 h, 14-15 h only.** Limited by rain, fast drying. Curing cover and windbreaks ready.
+- **Asphalt & surfacing — go 14-15 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Work at height — go 08-10 h, 11-13 h, 14-15 h only.** Limited by rain. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 08-10 h, 11-13 h, 14-15 h only.** Limited by rain. Check the surface is 3 °C above dew point.
+- **Painting & coatings — go 08-09 h, 11-13 h, 14-15 h only.** Limited by rain. Check the surface is 3 °C above dew point.
 - **Earthworks — go 08-10 h, 11-13 h, 14-15 h only.** Limited by rain. Protect formation and stockpiles.
 - **No weather limits:** Outdoor labour, Crane lifts.
 - Dust: PM2.5 up to 63 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
@@ -21,7 +21,7 @@ Rain 2 mm (chance up to 56 %) · storms low · WBGT peak 18.3 °C · gusts 14 m/
 
 **Some limits today: check your trade below.**
 
-Rain 5 mm (chance up to 43 %) · storms low · WBGT peak 21.5 °C · gusts 14 m/s at hook height
+Rain 5 mm (chance up to 67 %) · storms low · WBGT peak 21.5 °C · gusts 14 m/s at hook height
 
 - **Asphalt & surfacing — go 10-13 h, 14-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Painting & coatings — go 12-13 h, 14-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -32,7 +32,7 @@ Rain 5 mm (chance up to 43 %) · storms low · WBGT peak 21.5 °C · gusts 14 m/
 
 **Pour concrete 08-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 22.3 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 12 %) · storms low · WBGT peak 22.3 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 08-10 h only.** Limited by wind. Clear roofs and scaffolds before storms.

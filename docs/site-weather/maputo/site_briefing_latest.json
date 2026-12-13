@@ -2,13 +2,13 @@
  "site": "Maputo",
  "lat": -25.9692,
  "lon": 32.5732,
- "issued": "2026-12-13 04:35",
+ "issued": "2026-12-13 05:48",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
    "date": "2026-12-13",
    "day": "Sunday 13 December",
-   "headline": "Storms possible from 16:00: do exposed work in the morning.",
+   "headline": "Storms possible from 15:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "labour",
@@ -155,12 +155,12 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-16 h only",
-     "go_hours": 7,
-     "windows": "08-13 h, 14-16 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
-      "wind",
-      "storms"
+      "storms",
+      "wind"
      ],
      "action": "Check the anemometer before each lift.",
      "hours": [
@@ -190,7 +190,7 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -344,16 +344,16 @@
    ],
    "facts": {
     "rain_mm": 0.9,
-    "rain_chance": 59,
+    "rain_chance": 67,
     "storm": "possible",
-    "storm_from": "16",
+    "storm_from": "15",
     "wbgt_peak": 29.6,
     "gust_hook_max": 16.6,
     "go_hours": {
      "labour": 3,
      "concrete": 3,
      "asphalt": 5,
-     "crane": 7,
+     "crane": 6,
      "height": 6,
      "coatings": 6,
      "earthworks": 7
@@ -683,7 +683,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.4,
-    "rain_chance": 67,
+    "rain_chance": 41,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.8,
@@ -1367,7 +1367,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 10,
+    "rain_chance": 18,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.8,

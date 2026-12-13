@@ -2,13 +2,13 @@
  "site": "Cape Town",
  "lat": -33.9249,
  "lon": 18.4241,
- "issued": "2026-12-13 04:35",
+ "issued": "2026-12-13 05:47",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
    "date": "2026-12-13",
    "day": "Sunday 13 December",
-   "headline": "Pour concrete 07-10 h; fast drying limits the rest of the day.",
+   "headline": "Pour concrete 08-10 h; fast drying limits the rest of the day.",
    "rows": [
     {
      "key": "height",
@@ -64,17 +64,18 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-10 h only",
-     "go_hours": 3,
-     "windows": "07-10 h",
+     "label": "go 08-10 h only",
+     "go_hours": 2,
+     "windows": "08-10 h",
      "causes": [
-      "fast drying"
+      "fast drying",
+      "rain"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
       [
        7,
-       0
+       1
       ],
       [
        8,
@@ -218,7 +219,8 @@
      "go_hours": 8,
      "windows": "08-12 h, 13-17 h",
      "causes": [
-      "humidity or dew"
+      "humidity or dew",
+      "rain"
      ],
      "action": "Check the surface is 3 \u00b0C above dew point.",
      "hours": [
@@ -362,14 +364,14 @@
    ],
    "facts": {
     "rain_mm": 0.8,
-    "rain_chance": 67,
+    "rain_chance": 71,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 20.5,
     "gust_hook_max": 24.2,
     "go_hours": {
      "height": 0,
-     "concrete": 3,
+     "concrete": 2,
      "asphalt": 4,
      "crane": 1,
      "coatings": 8,
@@ -1847,7 +1849,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 22,
+    "rain_chance": 14,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.4,
@@ -2220,7 +2222,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 8,
+    "rain_chance": 14,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.3,
