@@ -1,53 +1,49 @@
 # Site note · Mbarara
 
-Issued Saturday 12 December 2026, 06:45 (Africa/Kampala). Site -0.6072, 30.6545. Working hours 08:00-17:00, lunch break excluded (8 h).
-
-## Saturday 12 December
-
-**Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
-
-Rain 3 mm (chance up to 100 %) · storms likely · WBGT peak 23.7 °C · gusts 15 m/s at hook height
-
-- **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
-- **Asphalt & surfacing — go 08-12 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
-- **Crane lifts — go 08-13 h only.** Limited by storms, wind. Check the anemometer before each lift.
-- **Work at height — go 08-13 h only.** Limited by storms, wind, rain. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 10-13 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
-- **Earthworks — go 08-13 h, 15-17 h only.** Limited by rain. Protect formation and stockpiles.
-- **No weather limits:** Outdoor labour.
-- UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.
+Issued Sunday 13 December 2026, 05:15 (Africa/Kampala). Site -0.6072, 30.6545. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 13 December
 
-**Pour concrete 08-13 h; fast drying limits the rest of the day.**
+**Some limits today: check your trade below.**
 
-Rain 1 mm (chance up to 11 %) · storms low · WBGT peak 24.6 °C · gusts 10 m/s at hook height
+Rain 1 mm (chance up to 41 %) · storms low · WBGT peak 25.5 °C · gusts 9 m/s at hook height
 
-- **Concrete pour — go 08-13 h, 14-15 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-12 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
-- **Work at height — go 08-12 h, 15-17 h only.** Limited by rain. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 10-12 h, 15-17 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
-- **No weather limits:** Outdoor labour, Crane lifts, Earthworks.
+- **Work at height — go 08-13 h, 16-17 h only.** Limited by rain. Clear roofs and scaffolds before storms.
+- **Painting & coatings — go 10-13 h, 16-17 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
+- **Earthworks — go 08-13 h, 16-17 h only.** Limited by rain. Protect formation and stockpiles.
+- **No weather limits:** Outdoor labour, Concrete pour, Crane lifts.
 - UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.
 
 ## Monday 14 December
 
-**Pour concrete 08-13 h; fast drying limits the rest of the day.**
+**Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 22 %) · storms low · WBGT peak 25.3 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 27 %) · storms low · WBGT peak 25.1 °C · gusts 8 m/s at hook height
 
-- **Concrete pour — go 08-13 h, 14-15 h only.** Limited by fast drying. Curing cover and windbreaks ready.
-- **Asphalt & surfacing — go 08-12 h, 16-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
-- **Painting & coatings — go 10-13 h, 14-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
+- **Painting & coatings — go 11-13 h, 14-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
+- **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
+- UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.
+- Dust: PM2.5 up to 42 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
+
+## Tuesday 15 December
+
+**Pour concrete 08-12 h; fast drying limits the rest of the day.**
+
+Rain 0 mm (chance up to 43 %) · storms low · WBGT peak 25.6 °C · gusts 10 m/s at hook height
+
+- **Concrete pour — go 08-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Asphalt & surfacing — go 08-13 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
+- **Painting & coatings — go 09-13 h, 14-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Crane lifts, Work at height, Earthworks.
 - UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.
-- Dust: PM2.5 up to 40 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
+- Dust: PM2.5 up to 39 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
 
 ## Outlook
 
-- **Tuesday 15 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 1 mm (34 %); concrete 5 h go.
-- **Wednesday 16 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (57 %); concrete 4 h go.
-- **Thursday 17 December**: Pour concrete 08-12 h; rain limits the rest of the day. Rain 4 mm (73 %); concrete 4 h go.
-- **Friday 18 December**: Some limits today: check your trade below. Rain 1 mm (67 %); concrete 0 h go.
+- **Wednesday 16 December**: Storms possible from 15:00: do exposed work in the morning. Rain 2 mm (61 %); concrete 5 h go.
+- **Thursday 17 December**: Pour concrete 08-13 h; rain limits the rest of the day. Rain 4 mm (68 %); concrete 5 h go.
+- **Friday 18 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (55 %); concrete 2 h go.
+- **Saturday 19 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (57 %); concrete 4 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
