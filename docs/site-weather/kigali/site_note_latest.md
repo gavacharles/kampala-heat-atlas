@@ -1,6 +1,6 @@
 # Site note · Kigali
 
-Issued Monday 14 December 2026, 04:19 (Africa/Kigali). Site -1.9441, 30.0619. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 14 December 2026, 04:36 (Africa/Kigali). Site -1.9441, 30.0619. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 14 December
 
