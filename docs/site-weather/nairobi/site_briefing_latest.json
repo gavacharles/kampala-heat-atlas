@@ -2,7 +2,7 @@
  "site": "Nairobi",
  "lat": -1.2864,
  "lon": 36.8172,
- "issued": "2026-12-14 05:36",
+ "issued": "2026-12-14 06:50",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -326,7 +326,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 11,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.0,
@@ -665,7 +665,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 8,
+    "rain_chance": 4,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.2,
@@ -1008,7 +1008,7 @@
    ],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 15,
+    "rain_chance": 28,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.3,
@@ -1064,11 +1064,11 @@
       ],
       [
        14,
-       2
+       1
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
@@ -1110,7 +1110,7 @@
       ],
       [
        14,
-       2
+       1
       ],
       [
        15,
@@ -1355,7 +1355,7 @@
    ],
    "facts": {
     "rain_mm": 4.7,
-    "rain_chance": 86,
+    "rain_chance": 74,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.5,
@@ -1374,7 +1374,7 @@
   {
    "date": "2026-12-18",
    "day": "Friday 18 December",
-   "headline": "Storms possible from 12:00: do exposed work in the morning.",
+   "headline": "Storms possible from 14:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "asphalt",
@@ -1474,9 +1474,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "label": "go 08-12 h only",
+     "go_hours": 4,
+     "windows": "08-12 h",
      "causes": [
       "rain",
       "storms",
@@ -1494,15 +1494,15 @@
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
-       1
+       0
       ],
       [
        12,
-       2
+       1
       ],
       [
        14,
@@ -1522,9 +1522,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
       "storms"
      ],
@@ -1548,7 +1548,7 @@
       ],
       [
        12,
-       1
+       0
       ],
       [
        14,
@@ -1572,8 +1572,8 @@
      "go_hours": 2,
      "windows": "08-10 h",
      "causes": [
-      "storms",
       "rain",
+      "storms",
       "wind"
      ],
      "action": "Clear roofs and scaffolds before storms.",
@@ -1709,16 +1709,16 @@
    ],
    "facts": {
     "rain_mm": 3.7,
-    "rain_chance": 84,
+    "rain_chance": 83,
     "storm": "possible",
-    "storm_from": "12",
+    "storm_from": "14",
     "wbgt_peak": 23.7,
     "gust_hook_max": 13.7,
     "go_hours": {
      "asphalt": 0,
      "coatings": 0,
-     "concrete": 2,
-     "crane": 4,
+     "concrete": 4,
+     "crane": 5,
      "height": 2,
      "earthworks": 0,
      "labour": 8
@@ -1745,7 +1745,7 @@
      "hours": [
       [
        8,
-       1
+       2
       ],
       [
        9,
@@ -2061,7 +2061,7 @@
    ],
    "facts": {
     "rain_mm": 4.3,
-    "rain_chance": 92,
+    "rain_chance": 90,
     "storm": "possible",
     "storm_from": "11",
     "wbgt_peak": 23.6,

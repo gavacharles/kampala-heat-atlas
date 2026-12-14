@@ -1,12 +1,12 @@
 # Site note · Kuwait City
 
-Issued Monday 14 December 2026, 05:36 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 14 December 2026, 06:50 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 14 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 28 %) · storms low · WBGT peak 19.6 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 48 %) · storms low · WBGT peak 19.6 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — go 07-09 h, 14-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -29,7 +29,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.6 °C · gusts 8 m/s 
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 17.8 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 5 %) · storms low · WBGT peak 17.8 °C · gusts 10 m/s at hook height
 
 - **Painting & coatings — go 11-12 h, 13-16 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -38,7 +38,7 @@ Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 17.8 °C · gusts 10 m/
 
 ## Outlook
 
-- **Thursday 17 December**: Some limits today: check your trade below. Rain 0 mm (3 %); concrete 9 h go.
+- **Thursday 17 December**: Some limits today: check your trade below. Rain 0 mm (8 %); concrete 9 h go.
 - **Friday 18 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 - **Saturday 19 December**: Good working day: no weather limits on any trade. Rain 0 mm (0 %); concrete 9 h go.
 - **Sunday 20 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.

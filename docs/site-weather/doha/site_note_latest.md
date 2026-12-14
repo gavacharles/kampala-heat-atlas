@@ -1,6 +1,6 @@
 # Site note · Doha
 
-Issued Monday 14 December 2026, 05:36 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 14 December 2026, 06:50 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 14 December
 
@@ -36,7 +36,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.3 °C · gusts 8 m/s 
 
 ## Outlook
 
-- **Thursday 17 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (5 %); concrete 5 h go.
+- **Thursday 17 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (3 %); concrete 5 h go.
 - **Friday 18 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (15 %); concrete 6 h go.
 - **Saturday 19 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
 - **Sunday 20 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.

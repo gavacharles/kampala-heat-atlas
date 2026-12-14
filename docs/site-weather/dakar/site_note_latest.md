@@ -1,16 +1,16 @@
 # Site note · Dakar
 
-Issued Monday 14 December 2026, 02:36 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 14 December 2026, 03:50 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 14 December
 
-**Pour concrete 14-17 h; rain limits the rest of the day.**
+**Pour concrete 15-17 h; rain limits the rest of the day.**
 
-Rain 9 mm (chance up to 89 %) · storms low · WBGT peak 20.1 °C · gusts 14 m/s at hook height
+Rain 9 mm (chance up to 83 %) · storms low · WBGT peak 20.1 °C · gusts 14 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface. No dry window: do not lay or spray.
 - **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 9 mm in 24 h.
-- **Concrete pour — go 14-17 h only.** Limited by rain. Keep covers ready outside this window.
+- **Concrete pour — go 15-17 h only.** Limited by rain. Keep covers ready outside this window.
 - **Work at height — go 11-12 h only.** Limited by rain, wind. Clear roofs and scaffolds before storms.
 - **Painting & coatings — go 16-17 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Crane lifts.
@@ -19,7 +19,7 @@ Rain 9 mm (chance up to 89 %) · storms low · WBGT peak 20.1 °C · gusts 14 m/
 
 **Pour concrete 08-13 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 33 %) · storms low · WBGT peak 22.8 °C · gusts 15 m/s at hook height
+Rain 1 mm (chance up to 35 %) · storms low · WBGT peak 22.8 °C · gusts 15 m/s at hook height
 
 - **Concrete pour — go 08-13 h, 14-15 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 08-12 h, 14-17 h only.** Limited by wind. Check the anemometer before each lift.

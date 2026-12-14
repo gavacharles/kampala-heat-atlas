@@ -1,12 +1,12 @@
 # Site note · Dammam
 
-Issued Monday 14 December 2026, 05:36 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 14 December 2026, 06:50 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 14 December
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 20.7 °C · gusts 9 m/s at hook height
+Rain 0 mm (chance up to 5 %) · storms low · WBGT peak 20.7 °C · gusts 9 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -39,8 +39,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.5 °C · gusts 10 m/s
 
 ## Outlook
 
-- **Thursday 17 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (3 %); concrete 6 h go.
-- **Friday 18 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (3 %); concrete 5 h go.
+- **Thursday 17 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (8 %); concrete 6 h go.
+- **Friday 18 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (6 %); concrete 5 h go.
 - **Saturday 19 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
 - **Sunday 20 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 8 h go.
 

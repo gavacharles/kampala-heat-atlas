@@ -2,7 +2,7 @@
  "site": "Gaborone",
  "lat": -24.6282,
  "lon": 25.9231,
- "issued": "2026-12-14 04:36",
+ "issued": "2026-12-14 05:50",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -60,11 +60,12 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-09 h, 16-17 h only",
-     "go_hours": 2,
-     "windows": "08-09 h, 16-17 h",
+     "label": "go 08-09 h only",
+     "go_hours": 1,
+     "windows": "08-09 h",
      "causes": [
-      "fast drying"
+      "fast drying",
+      "rain"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -98,7 +99,7 @@
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
@@ -106,9 +107,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-10 h, 16-17 h only",
-     "go_hours": 3,
-     "windows": "08-10 h, 16-17 h",
+     "label": "go 08-10 h only",
+     "go_hours": 2,
+     "windows": "08-10 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -144,7 +145,7 @@
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
@@ -243,12 +244,14 @@
     {
      "key": "coatings",
      "trade": "Painting & coatings",
-     "status": "GO",
-     "label": "no limits",
-     "go_hours": 8,
-     "windows": "08-13 h, 14-17 h",
-     "causes": [],
-     "action": "No weather limits.",
+     "status": "LIMITED",
+     "label": "go 08-13 h, 14-16 h only",
+     "go_hours": 7,
+     "windows": "08-13 h, 14-16 h",
+     "causes": [
+      "rain"
+     ],
+     "action": "Check the surface is 3 \u00b0C above dew point.",
      "hours": [
       [
        8,
@@ -280,7 +283,7 @@
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
@@ -334,18 +337,18 @@
    ],
    "facts": {
     "rain_mm": 1.6,
-    "rain_chance": 45,
+    "rain_chance": 69,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.5,
     "gust_hook_max": 23.9,
     "go_hours": {
      "labour": 7,
-     "concrete": 2,
-     "asphalt": 3,
+     "concrete": 1,
+     "asphalt": 2,
      "crane": 5,
      "height": 4,
-     "coatings": 8,
+     "coatings": 7,
      "earthworks": 8
     }
    }
@@ -679,7 +682,7 @@
    ],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 6,
+    "rain_chance": 8,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.4,
@@ -1016,7 +1019,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 0,
+    "rain_chance": 4,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.8,
@@ -1353,7 +1356,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 6,
+    "rain_chance": 10,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.2,
@@ -1692,7 +1695,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 7,
+    "rain_chance": 4,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.9,
