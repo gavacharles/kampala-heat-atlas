@@ -1,12 +1,12 @@
 # Site note · Lagos
 
-Issued Tuesday 15 December 2026, 03:36 (Africa/Lagos). Site 6.5244, 3.3792. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 15 December 2026, 04:47 (Africa/Lagos). Site 6.5244, 3.3792. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 15 December
 
 **Heat stress: stop moderate work in the sun 12-13 h.**
 
-Rain 0 mm (chance up to 43 %) · storms low · WBGT peak 32.1 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 32.1 °C · gusts 10 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Crane lifts — go 10-13 h, 14-17 h only.** Limited by poor visibility. Check the anemometer before each lift.
@@ -20,7 +20,7 @@ Rain 0 mm (chance up to 43 %) · storms low · WBGT peak 32.1 °C · gusts 10 m/
 
 **Storms possible from 15:00: do exposed work in the morning.**
 
-Rain 0 mm (chance up to 65 %) · storms possible · WBGT peak 31.5 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 73 %) · storms possible · WBGT peak 31.5 °C · gusts 12 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-13 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -36,7 +36,7 @@ Rain 0 mm (chance up to 65 %) · storms possible · WBGT peak 31.5 °C · gusts 
 
 **Heat stress: stop moderate work in the sun 12-13 h.**
 
-Rain 0 mm (chance up to 71 %) · storms possible · WBGT peak 31.0 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 73 %) · storms possible · WBGT peak 31.0 °C · gusts 10 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-13 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -50,9 +50,9 @@ Rain 0 mm (chance up to 71 %) · storms possible · WBGT peak 31.0 °C · gusts 
 
 ## Outlook
 
-- **Friday 18 December**: Some limits today: check your trade below. Rain 0 mm (29 %); concrete 8 h go.
-- **Saturday 19 December**: Some limits today: check your trade below. Rain 0 mm (4 %); concrete 8 h go.
-- **Sunday 20 December**: Some limits today: check your trade below. Rain 0 mm (15 %); concrete 8 h go.
+- **Friday 18 December**: Storms possible from 16:00: do exposed work in the morning. Rain 0 mm (51 %); concrete 5 h go.
+- **Saturday 19 December**: Some limits today: check your trade below. Rain 0 mm (8 %); concrete 8 h go.
+- **Sunday 20 December**: Some limits today: check your trade below. Rain 0 mm (25 %); concrete 8 h go.
 - **Monday 21 December**: Some limits today: check your trade below. Rain 0 mm (37 %); concrete 8 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

@@ -1,12 +1,12 @@
 # Site note · Dakar
 
-Issued Tuesday 15 December 2026, 02:36 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 15 December 2026, 03:48 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 15 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 29 %) · storms low · WBGT peak 23.2 °C · gusts 15 m/s at hook height
+Rain 0 mm (chance up to 37 %) · storms low · WBGT peak 23.2 °C · gusts 15 m/s at hook height
 
 - **Work at height — go 08-12 h only.** Limited by wind. Clear roofs and scaffolds before storms.
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.

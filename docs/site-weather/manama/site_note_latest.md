@@ -1,6 +1,6 @@
 # Site note · Manama
 
-Issued Tuesday 15 December 2026, 05:36 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 15 December 2026, 06:48 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 15 December
 
@@ -29,7 +29,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.8 °C · gusts 8 m/s 
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 9 %) · storms low · WBGT peak 23.5 °C · gusts 15 m/s at hook height
+Rain 0 mm (chance up to 21 %) · storms low · WBGT peak 23.5 °C · gusts 15 m/s at hook height
 
 - **Painting & coatings — go 10-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -38,7 +38,7 @@ Rain 0 mm (chance up to 9 %) · storms low · WBGT peak 23.5 °C · gusts 15 m/s
 
 ## Outlook
 
-- **Friday 18 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 1 mm (24 %); concrete 4 h go.
+- **Friday 18 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 1 mm (30 %); concrete 4 h go.
 - **Saturday 19 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 4 h go.
 - **Sunday 20 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 - **Monday 21 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.

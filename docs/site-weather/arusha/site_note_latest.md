@@ -1,12 +1,12 @@
 # Site note · Arusha
 
-Issued Tuesday 15 December 2026, 05:36 (Africa/Dar_es_Salaam). Site -3.3869, 36.6830. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 15 December 2026, 06:47 (Africa/Dar_es_Salaam). Site -3.3869, 36.6830. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 15 December
 
 **Pour concrete 08-13 h; rain limits the rest of the day.**
 
-Rain 7 mm (chance up to 69 %) · storms low · WBGT peak 26.4 °C · gusts 9 m/s at hook height
+Rain 7 mm (chance up to 62 %) · storms low · WBGT peak 26.4 °C · gusts 9 m/s at hook height
 
 - **Concrete pour — go 08-13 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-13 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -20,7 +20,7 @@ Rain 7 mm (chance up to 69 %) · storms low · WBGT peak 26.4 °C · gusts 9 m/s
 
 **Pour concrete 08-12 h; rain limits the rest of the day.**
 
-Rain 2 mm (chance up to 31 %) · storms low · WBGT peak 25.4 °C · gusts 10 m/s at hook height
+Rain 2 mm (chance up to 41 %) · storms low · WBGT peak 25.4 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 08-12 h, 14-17 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-11 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -31,9 +31,9 @@ Rain 2 mm (chance up to 31 %) · storms low · WBGT peak 25.4 °C · gusts 10 m/
 
 ## Thursday 17 December
 
-**Storms possible from 16:00: do exposed work in the morning.**
+**Storms likely from 16:00: finish lifts, roof and asphalt work before then.**
 
-Rain 23 mm (chance up to 71 %) · storms possible · WBGT peak 24.8 °C · gusts 10 m/s at hook height
+Rain 23 mm (chance up to 87 %) · storms likely · WBGT peak 24.8 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Work at height — STOP.** Limited by rain, storms. Keep off roofs and scaffolds.
@@ -46,9 +46,9 @@ Rain 23 mm (chance up to 71 %) · storms possible · WBGT peak 24.8 °C · gusts
 
 ## Outlook
 
-- **Friday 18 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 12 mm (84 %); concrete 0 h go.
-- **Saturday 19 December**: Storms possible from 15:00: do exposed work in the morning. Rain 3 mm (70 %); concrete 5 h go.
-- **Sunday 20 December**: Pour concrete 08-13 h; rain limits the rest of the day. Rain 1 mm (53 %); concrete 5 h go.
+- **Friday 18 December**: Storms likely from 15:00: finish lifts, roof and asphalt work before then. Rain 12 mm (83 %); concrete 0 h go.
+- **Saturday 19 December**: Storms possible from 14:00: do exposed work in the morning. Rain 3 mm (81 %); concrete 4 h go.
+- **Sunday 20 December**: Pour concrete 08-13 h; rain limits the rest of the day. Rain 1 mm (58 %); concrete 5 h go.
 - **Monday 21 December**: Some limits today: check your trade below. Rain 2 mm (53 %); concrete 8 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

@@ -1,6 +1,6 @@
 # Site note · Arua
 
-Issued Tuesday 15 December 2026, 05:36 (Africa/Kampala). Site 3.0201, 30.9111. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 15 December 2026, 06:48 (Africa/Kampala). Site 3.0201, 30.9111. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 15 December
 
@@ -28,7 +28,7 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 25.1 °C · gusts 11 m/s
 
 **Pour concrete 08-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 25.6 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 25.6 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -39,7 +39,7 @@ Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 25.6 °C · gusts 10 m/s
 
 - **Friday 18 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 1 h go.
 - **Saturday 19 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 2 mm (37 %); concrete 3 h go.
-- **Sunday 20 December**: Storms possible from 16:00: do exposed work in the morning. Rain 9 mm (73 %); concrete 5 h go.
+- **Sunday 20 December**: Storms possible from 12:00: do exposed work in the morning. Rain 9 mm (72 %); concrete 2 h go.
 - **Monday 21 December**: Pour concrete 08-10 h; rain limits the rest of the day. Rain 3 mm (78 %); concrete 2 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
