@@ -1,6 +1,6 @@
 # Site note · Accra
 
-Issued Wednesday 16 December 2026, 02:20 (Africa/Accra). Site 5.6037, -0.1870. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Wednesday 16 December 2026, 02:28 (Africa/Accra). Site 5.6037, -0.1870. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Wednesday 16 December
 
