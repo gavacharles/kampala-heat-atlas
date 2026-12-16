@@ -1,52 +1,54 @@
 # Site note · Lusaka
 
-Issued Tuesday 15 December 2026, 05:47 (Africa/Lusaka). Site -15.3875, 28.3228. Working hours 08:00-17:00, lunch break excluded (8 h).
-
-## Tuesday 15 December
-
-**Wet day (14 mm): no concrete or asphalt window.**
-
-Rain 14 mm (chance up to 96 %) · storms possible · WBGT peak 22.7 °C · gusts 11 m/s at hook height
-
-- **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
-- **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
-- **Painting & coatings — STOP.** Limited by humidity or dew, rain. Too humid or wet for painting and coatings.
-- **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 14 mm in 24 h.
-- **Crane lifts — go 08-13 h, 15-17 h only.** Limited by storms. Check the anemometer before each lift.
-- **Work at height — go 08-11 h only.** Limited by rain, storms. Clear roofs and scaffolds before storms.
-- **No weather limits:** Outdoor labour.
+Issued Wednesday 16 December 2026, 04:15 (Africa/Lusaka). Site -15.3875, 28.3228. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Wednesday 16 December
 
-**Wet day (14 mm): no concrete or asphalt window.**
+**Wet day (26 mm): no concrete or asphalt window.**
 
-Rain 14 mm (chance up to 80 %) · storms low · WBGT peak 20.7 °C · gusts 14 m/s at hook height
+Rain 26 mm (chance up to 84 %) · storms low · WBGT peak 22.1 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface. No dry window: do not lay or spray.
-- **Work at height — STOP.** Limited by rain, wind. Keep off roofs and scaffolds.
+- **Work at height — STOP.** Limited by rain. Keep off roofs and scaffolds.
 - **Painting & coatings — STOP.** Limited by humidity or dew, rain. Too humid or wet for painting and coatings.
-- **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 22 mm in 24 h.
+- **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 36 mm in 24 h.
 - **No weather limits:** Outdoor labour, Crane lifts.
 
 ## Thursday 17 December
 
-**Wet day (24 mm): no concrete or asphalt window.**
+**Wet day (3 mm): no concrete or asphalt window.**
 
-Rain 24 mm (chance up to 80 %) · storms low · WBGT peak 21.5 °C · gusts 10 m/s at hook height
+Rain 3 mm (chance up to 65 %) · storms possible · WBGT peak 24.6 °C · gusts 12 m/s at hook height
 
-- **Concrete pour — STOP.** Limited by rain. No pour window: postpone, or pour under cover.
-- **Asphalt & surfacing — STOP.** Limited by rain or wet surface. No dry window: do not lay or spray.
-- **Painting & coatings — STOP.** Limited by humidity or dew, rain. Too humid or wet for painting and coatings.
-- **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 27 mm in 24 h.
-- **Work at height — go 16-17 h only.** Limited by rain. Clear roofs and scaffolds before storms.
-- **No weather limits:** Outdoor labour, Crane lifts.
+- **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
+- **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
+- **Painting & coatings — STOP.** Limited by rain, humidity or dew. Too humid or wet for painting and coatings.
+- **Crane lifts — go 08-10 h, 15-17 h only.** Limited by storms. Check the anemometer before each lift.
+- **Work at height — go 08-10 h only.** Limited by rain, storms. Clear roofs and scaffolds before storms.
+- **Earthworks — go 14-16 h only.** Limited by wet ground, rain. Protect formation and stockpiles. Ground wet after 12 mm in 24 h.
+- **No weather limits:** Outdoor labour.
+
+## Friday 18 December
+
+**Storms possible from 14:00: do exposed work in the morning.**
+
+Rain 2 mm (chance up to 80 %) · storms possible · WBGT peak 26.1 °C · gusts 10 m/s at hook height
+
+- **Painting & coatings — STOP.** Limited by rain, humidity or dew. Too humid or wet for painting and coatings.
+- **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
+- **Asphalt & surfacing — go 08-10 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
+- **Crane lifts — go 08-13 h only.** Limited by storms. Check the anemometer before each lift.
+- **Work at height — go 08-11 h only.** Limited by rain, storms. Clear roofs and scaffolds before storms.
+- **Earthworks — go 08-13 h, 14-15 h, 16-17 h only.** Limited by rain. Protect formation and stockpiles.
+- **No weather limits:** Outdoor labour.
+- UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.
 
 ## Outlook
 
-- **Friday 18 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 11 mm (88 %); concrete 2 h go.
-- **Saturday 19 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 15 mm (86 %); concrete 3 h go.
-- **Sunday 20 December**: Storms possible from 14:00: do exposed work in the morning. Rain 2 mm (72 %); concrete 3 h go.
-- **Monday 21 December**: Pour concrete 08-13 h; rain limits the rest of the day. Rain 5 mm (63 %); concrete 6 h go.
+- **Saturday 19 December**: Storms possible from 14:00: do exposed work in the morning. Rain 10 mm (55 %); concrete 4 h go.
+- **Sunday 20 December**: Storms possible from 16:00: do exposed work in the morning. Rain 2 mm (54 %); concrete 5 h go.
+- **Monday 21 December**: Pour concrete 08-13 h; rain limits the rest of the day. Rain 2 mm (52 %); concrete 6 h go.
+- **Tuesday 22 December**: Storms possible from 15:00: do exposed work in the morning. Rain 6 mm (80 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
