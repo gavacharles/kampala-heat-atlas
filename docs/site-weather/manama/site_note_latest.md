@@ -1,6 +1,6 @@
 # Site note · Manama
 
-Issued Wednesday 16 December 2026, 05:15 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 16 December 2026, 05:20 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 16 December
 
