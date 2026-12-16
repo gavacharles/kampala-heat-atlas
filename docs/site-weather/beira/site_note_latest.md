@@ -1,15 +1,15 @@
 # Site note · Beira
 
-Issued Wednesday 16 December 2026, 04:28 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Wednesday 16 December 2026, 05:43 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Wednesday 16 December
 
-**Pour concrete 08-09 h; rain limits the rest of the day.**
+**Wet day (3 mm): no concrete or asphalt window.**
 
-Rain 3 mm (chance up to 51 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/s at hook height
+Rain 3 mm (chance up to 71 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/s at hook height
 
+- **Concrete pour — STOP.** Limited by rain, fast drying. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface. No dry window: do not lay or spray.
-- **Concrete pour — go 08-09 h only.** Limited by rain, fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 15-17 h only.** Limited by wind, rain. Clear roofs and scaffolds before storms.
 - **Painting & coatings — go 15-17 h only.** Limited by rain, humidity or dew. Check the surface is 3 °C above dew point.
 - **Earthworks — go 11-13 h, 15-17 h only.** Limited by rain. Protect formation and stockpiles.
@@ -20,7 +20,7 @@ Rain 3 mm (chance up to 51 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/
 
 **Pour concrete 08-13 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 8 %) · storms low · WBGT peak 27.8 °C · gusts 10 m/s at hook height
+Rain 1 mm (chance up to 2 %) · storms low · WBGT peak 27.8 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 08-13 h, 14-16 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 16-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -45,8 +45,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 29.7 °C · gusts 13 m/s
 ## Outlook
 
 - **Saturday 19 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
-- **Sunday 20 December**: Heat stress: stop moderate work in the sun 11-13 h. Rain 0 mm (2 %); concrete 6 h go.
-- **Monday 21 December**: Heat stress: stop moderate work in the sun 10-13 h. Rain 0 mm (4 %); concrete 5 h go.
+- **Sunday 20 December**: Heat stress: stop moderate work in the sun 11-13 h. Rain 0 mm (0 %); concrete 6 h go.
+- **Monday 21 December**: Heat stress: stop moderate work in the sun 10-13 h. Rain 0 mm (7 %); concrete 5 h go.
 - **Tuesday 22 December**: Heat stress: stop moderate work in the sun 08-13 h. Rain 1 mm (27 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

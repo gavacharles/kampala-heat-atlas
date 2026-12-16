@@ -1,6 +1,6 @@
 # Site note · Jeddah
 
-Issued Wednesday 16 December 2026, 05:29 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 16 December 2026, 06:43 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 16 December
 
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.1 °C · gusts 11 m/s
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 41 %) · storms low · WBGT peak 21.5 °C · gusts 16 m/s at hook height
+Rain 1 mm (chance up to 12 %) · storms low · WBGT peak 21.5 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 07-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-12 h, 13-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -43,8 +43,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.9 °C · gusts 18 m/s
 ## Outlook
 
 - **Saturday 19 December**: Pour concrete 13-14 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 1 h go.
-- **Sunday 20 December**: Pour concrete 10-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
-- **Monday 21 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 6 h go.
+- **Sunday 20 December**: Pour concrete 10-12 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 2 h go.
+- **Monday 21 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 6 h go.
 - **Tuesday 22 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

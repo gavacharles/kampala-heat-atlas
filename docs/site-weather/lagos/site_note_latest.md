@@ -1,12 +1,12 @@
 # Site note · Lagos
 
-Issued Wednesday 16 December 2026, 03:28 (Africa/Lagos). Site 6.5244, 3.3792. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Wednesday 16 December 2026, 04:42 (Africa/Lagos). Site 6.5244, 3.3792. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Wednesday 16 December
 
 **Storms likely from 15:00: finish lifts, roof and asphalt work before then.**
 
-Rain 2 mm (chance up to 82 %) · storms likely · WBGT peak 31.6 °C · gusts 10 m/s at hook height
+Rain 2 mm (chance up to 78 %) · storms likely · WBGT peak 31.6 °C · gusts 10 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -20,9 +20,9 @@ Rain 2 mm (chance up to 82 %) · storms likely · WBGT peak 31.6 °C · gusts 10
 
 ## Thursday 17 December
 
-**Heat stress: stop moderate work in the sun 12-13 h.**
+**Storms likely from 15:00: finish lifts, roof and asphalt work before then.**
 
-Rain 1 mm (chance up to 84 %) · storms possible · WBGT peak 31.2 °C · gusts 10 m/s at hook height
+Rain 1 mm (chance up to 90 %) · storms likely · WBGT peak 31.2 °C · gusts 10 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-13 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -38,7 +38,7 @@ Rain 1 mm (chance up to 84 %) · storms possible · WBGT peak 31.2 °C · gusts 
 
 **Heat stress: stop moderate work in the sun 11-13 h.**
 
-Rain 0 mm (chance up to 35 %) · storms low · WBGT peak 31.2 °C · gusts 11 m/s at hook height
+Rain 0 mm (chance up to 47 %) · storms low · WBGT peak 31.2 °C · gusts 11 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Painting & coatings — go 11-13 h, 14-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -49,8 +49,8 @@ Rain 0 mm (chance up to 35 %) · storms low · WBGT peak 31.2 °C · gusts 11 m/
 ## Outlook
 
 - **Saturday 19 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 8 h go.
-- **Sunday 20 December**: Some limits today: check your trade below. Rain 0 mm (24 %); concrete 8 h go.
-- **Monday 21 December**: Heat stress: stop moderate work in the sun 12-13 h. Rain 0 mm (57 %); concrete 7 h go.
+- **Sunday 20 December**: Some limits today: check your trade below. Rain 0 mm (18 %); concrete 8 h go.
+- **Monday 21 December**: Heat stress: stop moderate work in the sun 12-13 h. Rain 0 mm (75 %); concrete 5 h go.
 - **Tuesday 22 December**: Heat stress: stop moderate work in the sun 12-13 h. Rain 0 mm (22 %); concrete 8 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
