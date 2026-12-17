@@ -1,12 +1,12 @@
 # Site note · Maputo
 
-Issued Thursday 17 December 2026, 04:30 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 17 December 2026, 05:43 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 17 December
 
 **Pour concrete 08-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 28.6 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 28.6 °C · gusts 14 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-11 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -18,7 +18,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 28.6 °C · gusts 14 m/s
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 28.8 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 28.8 °C · gusts 14 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-12 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -40,9 +40,9 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 31.3 °C · gusts 14 m/s
 
 ## Outlook
 
-- **Sunday 20 December**: Heat stress: stop moderate work in the sun 09-13 h. Rain 0 mm (41 %); concrete 4 h go.
-- **Monday 21 December**: Some limits today: check your trade below. Rain 18 mm (56 %); concrete 0 h go.
-- **Tuesday 22 December**: Some limits today: check your trade below. Rain 6 mm (50 %); concrete 8 h go.
+- **Sunday 20 December**: Heat stress: stop moderate work in the sun 09-13 h. Rain 0 mm (47 %); concrete 4 h go.
+- **Monday 21 December**: Some limits today: check your trade below. Rain 18 mm (50 %); concrete 0 h go.
+- **Tuesday 22 December**: Some limits today: check your trade below. Rain 6 mm (43 %); concrete 8 h go.
 - **Wednesday 23 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 0 mm (47 %); concrete 6 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

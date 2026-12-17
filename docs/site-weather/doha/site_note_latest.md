@@ -1,6 +1,6 @@
 # Site note · Doha
 
-Issued Thursday 17 December 2026, 05:30 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 17 December 2026, 06:42 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 17 December
 
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.1 °C · gusts 10 m/s
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 33 %) · storms low · WBGT peak 19.1 °C · gusts 18 m/s at hook height
+Rain 0 mm (chance up to 50 %) · storms low · WBGT peak 19.1 °C · gusts 18 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 15-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-12 h, 13-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.

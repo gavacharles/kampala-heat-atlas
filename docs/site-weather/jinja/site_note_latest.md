@@ -1,12 +1,12 @@
 # Site note · Jinja
 
-Issued Thursday 17 December 2026, 05:30 (Africa/Kampala). Site 0.4244, 33.2042. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 17 December 2026, 06:43 (Africa/Kampala). Site 0.4244, 33.2042. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 17 December
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 2 mm (chance up to 80 %) · storms possible · WBGT peak 24.9 °C · gusts 11 m/s at hook height
+Rain 2 mm (chance up to 85 %) · storms possible · WBGT peak 24.9 °C · gusts 11 m/s at hook height
 
 - **Concrete pour — go 08-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 09-11 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -19,13 +19,13 @@ Rain 2 mm (chance up to 80 %) · storms possible · WBGT peak 24.9 °C · gusts 
 
 ## Friday 18 December
 
-**Storms possible from 09:00: do exposed work in the morning.**
+**Wet day (10 mm): no concrete or asphalt window.**
 
-Rain 10 mm (chance up to 92 %) · storms possible · WBGT peak 25.4 °C · gusts 11 m/s at hook height
+Rain 10 mm (chance up to 84 %) · storms possible · WBGT peak 25.4 °C · gusts 11 m/s at hook height
 
+- **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Painting & coatings — STOP.** Limited by humidity or dew, rain. Too humid or wet for painting and coatings.
-- **Concrete pour — go 11-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Crane lifts — go 08-09 h, 11-13 h only.** Limited by storms. Check the anemometer before each lift.
 - **Work at height — go 08-09 h, 11-13 h only.** Limited by storms. Clear roofs and scaffolds before storms.
 - **Earthworks — go with care.** Limited by wet ground. Ground soft: protect formation and stockpiles. Ground wet after 9 mm in 24 h.
@@ -37,7 +37,7 @@ Rain 10 mm (chance up to 92 %) · storms possible · WBGT peak 25.4 °C · gusts
 
 **Wet day (8 mm): no concrete or asphalt window.**
 
-Rain 8 mm (chance up to 67 %) · storms possible · WBGT peak 25.5 °C · gusts 10 m/s at hook height
+Rain 8 mm (chance up to 69 %) · storms possible · WBGT peak 25.5 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -50,9 +50,9 @@ Rain 8 mm (chance up to 67 %) · storms possible · WBGT peak 25.5 °C · gusts 
 
 ## Outlook
 
-- **Sunday 20 December**: Some limits today: check your trade below. Rain 1 mm (49 %); concrete 8 h go.
-- **Monday 21 December**: Some limits today: check your trade below. Rain 3 mm (49 %); concrete 8 h go.
-- **Tuesday 22 December**: Storms possible from 12:00: do exposed work in the morning. Rain 6 mm (58 %); concrete 2 h go.
+- **Sunday 20 December**: Some limits today: check your trade below. Rain 1 mm (46 %); concrete 8 h go.
+- **Monday 21 December**: Some limits today: check your trade below. Rain 3 mm (45 %); concrete 8 h go.
+- **Tuesday 22 December**: Storms possible from 11:00: do exposed work in the morning. Rain 6 mm (68 %); concrete 1 h go.
 - **Wednesday 23 December**: Wet day (6 mm): no concrete or asphalt window. Rain 6 mm (79 %); concrete 0 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

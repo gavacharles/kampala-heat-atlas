@@ -1,12 +1,12 @@
 # Site note · Accra
 
-Issued Thursday 17 December 2026, 02:30 (Africa/Accra). Site 5.6037, -0.1870. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 17 December 2026, 03:42 (Africa/Accra). Site 5.6037, -0.1870. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 17 December
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 1 mm (chance up to 88 %) · storms possible · WBGT peak 30.1 °C · gusts 12 m/s at hook height
+Rain 1 mm (chance up to 98 %) · storms possible · WBGT peak 30.1 °C · gusts 12 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by rain, fast drying, storms. Curing cover and windbreaks ready.
@@ -21,7 +21,7 @@ Rain 1 mm (chance up to 88 %) · storms possible · WBGT peak 30.1 °C · gusts 
 
 **Heat stress: stop moderate work in the sun 11-12 h.**
 
-Rain 1 mm (chance up to 88 %) · storms possible · WBGT peak 31.2 °C · gusts 12 m/s at hook height
+Rain 1 mm (chance up to 82 %) · storms possible · WBGT peak 31.2 °C · gusts 12 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms, fast drying. Curing cover and windbreaks ready.
@@ -36,7 +36,7 @@ Rain 1 mm (chance up to 88 %) · storms possible · WBGT peak 31.2 °C · gusts 
 
 **Heat stress: stop moderate work in the sun 11-12 h.**
 
-Rain 0 mm (chance up to 12 %) · storms low · WBGT peak 31.5 °C · gusts 13 m/s at hook height
+Rain 0 mm (chance up to 35 %) · storms low · WBGT peak 31.5 °C · gusts 13 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -48,9 +48,9 @@ Rain 0 mm (chance up to 12 %) · storms low · WBGT peak 31.5 °C · gusts 13 m/
 
 ## Outlook
 
-- **Sunday 20 December**: Storms possible from 15:00: do exposed work in the morning. Rain 1 mm (59 %); concrete 4 h go.
-- **Monday 21 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (49 %); concrete 5 h go.
-- **Tuesday 22 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 1 mm (24 %); concrete 6 h go.
+- **Sunday 20 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (73 %); concrete 4 h go.
+- **Monday 21 December**: Storms possible from 15:00: do exposed work in the morning. Rain 0 mm (65 %); concrete 4 h go.
+- **Tuesday 22 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 1 mm (18 %); concrete 6 h go.
 - **Wednesday 23 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 3 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

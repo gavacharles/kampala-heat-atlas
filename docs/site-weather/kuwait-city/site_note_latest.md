@@ -1,6 +1,6 @@
 # Site note · Kuwait City
 
-Issued Thursday 17 December 2026, 05:30 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 17 December 2026, 06:43 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 17 December
 
@@ -28,7 +28,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 16.1 °C · gusts 11 m/s
 
 **Pour concrete 08-12 h; cold limits the rest of the day.**
 
-Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 13.1 °C · gusts 13 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 13.1 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 08-12 h, 13-17 h only.** Limited by cold. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-12 h, 13-17 h only.** Limited by cold. Never lay or spray on a wet surface.

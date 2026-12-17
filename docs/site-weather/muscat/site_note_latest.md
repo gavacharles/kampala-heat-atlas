@@ -1,6 +1,6 @@
 # Site note · Muscat
 
-Issued Thursday 17 December 2026, 06:30 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 17 December 2026, 07:43 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 17 December
 
@@ -34,7 +34,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.9 °C · gusts 11 m/s
 ## Outlook
 
 - **Sunday 20 December**: Pour concrete 07-08 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 1 h go.
-- **Monday 21 December**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 4 h go.
+- **Monday 21 December**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 4 h go.
 - **Tuesday 22 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 6 h go.
 - **Wednesday 23 December**: Good working day: no weather limits on any trade. Rain 0 mm (0 %); concrete 9 h go.
 

@@ -1,12 +1,12 @@
 # Site note · Dammam
 
-Issued Thursday 17 December 2026, 05:30 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 17 December 2026, 06:43 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 17 December
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 35 %) · storms low · WBGT peak 23.0 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 28 %) · storms low · WBGT peak 23.0 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 07-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -18,7 +18,7 @@ Rain 0 mm (chance up to 35 %) · storms low · WBGT peak 23.0 °C · gusts 10 m/
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 28 %) · storms low · WBGT peak 18.8 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 30 %) · storms low · WBGT peak 18.8 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 07-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.

@@ -1,6 +1,6 @@
 # Site note · Dubai
 
-Issued Thursday 17 December 2026, 06:30 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 17 December 2026, 07:42 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 17 December
 
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.5 °C · gusts 8 m/s 
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 23 %) · storms low · WBGT peak 23.5 °C · gusts 11 m/s at hook height
+Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 23.5 °C · gusts 11 m/s at hook height
 
 - **Concrete pour — go 07-10 h, 13-15 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
