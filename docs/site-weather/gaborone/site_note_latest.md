@@ -1,6 +1,6 @@
 # Site note · Gaborone
 
-Issued Friday 18 December 2026, 04:29 (Africa/Gaborone). Site -24.6282, 25.9231. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 18 December 2026, 05:43 (Africa/Gaborone). Site -24.6282, 25.9231. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 18 December
 
@@ -27,7 +27,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 28.3 °C · gusts 13 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 32 %) · storms low · WBGT peak 28.7 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 28.7 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by fast drying. No pour window: postpone, or pour under cover.
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-13 h, 14-15 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
@@ -37,9 +37,9 @@ Rain 0 mm (chance up to 32 %) · storms low · WBGT peak 28.7 °C · gusts 14 m/
 
 ## Outlook
 
-- **Monday 21 December**: Some limits today: check your trade below. Rain 0 mm (18 %); concrete 0 h go.
-- **Tuesday 22 December**: Some limits today: check your trade below. Rain 0 mm (16 %); concrete 0 h go.
-- **Wednesday 23 December**: Some limits today: check your trade below. Rain 0 mm (39 %); concrete 0 h go.
+- **Monday 21 December**: Some limits today: check your trade below. Rain 0 mm (14 %); concrete 0 h go.
+- **Tuesday 22 December**: Some limits today: check your trade below. Rain 0 mm (12 %); concrete 0 h go.
+- **Wednesday 23 December**: Some limits today: check your trade below. Rain 0 mm (35 %); concrete 0 h go.
 - **Thursday 24 December**: Some limits today: check your trade below. Rain 1 mm (51 %); concrete 0 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

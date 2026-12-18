@@ -1,6 +1,6 @@
 # Site note · Jeddah
 
-Issued Friday 18 December 2026, 05:29 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 18 December 2026, 06:43 (Asia/Riyadh). Site 21.4858, 39.1925. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 18 December
 
@@ -32,7 +32,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 25.3 °C · gusts 16 m/s
 
 **Pour concrete 09-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 7 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 09-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -41,7 +41,7 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/s
 
 ## Outlook
 
-- **Monday 21 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 5 h go.
+- **Monday 21 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 5 h go.
 - **Tuesday 22 December**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 4 h go.
 - **Wednesday 23 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 6 h go.
 - **Thursday 24 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 8 h go.

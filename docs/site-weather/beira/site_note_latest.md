@@ -1,6 +1,6 @@
 # Site note · Beira
 
-Issued Friday 18 December 2026, 04:29 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 18 December 2026, 05:43 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 18 December
 
