@@ -2,7 +2,7 @@
  "site": "Dammam",
  "lat": 26.4207,
  "lon": 50.0888,
- "issued": "2026-12-18 06:43",
+ "issued": "2026-12-18 08:13",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -358,8 +358,8 @@
     "rain_chance": 13,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 18.8,
-    "gust_hook_max": 11.3,
+    "wbgt_peak": 18.7,
+    "gust_hook_max": 11.5,
     "go_hours": {
      "concrete": 5,
      "labour": 9,
@@ -423,6 +423,56 @@
       [
        16,
        1
+      ]
+     ]
+    },
+    {
+     "key": "crane",
+     "trade": "Crane lifts",
+     "status": "LIMITED",
+     "label": "go 07-12 h, 15-17 h only",
+     "go_hours": 7,
+     "windows": "07-12 h, 15-17 h",
+     "causes": [
+      "wind"
+     ],
+     "action": "Check the anemometer before each lift.",
+     "hours": [
+      [
+       7,
+       0
+      ],
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       13,
+       1
+      ],
+      [
+       14,
+       1
+      ],
+      [
+       15,
+       0
+      ],
+      [
+       16,
+       0
       ]
      ]
     },
@@ -527,54 +577,6 @@
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
-     "status": "GO",
-     "label": "no limits",
-     "go_hours": 9,
-     "windows": "07-12 h, 13-17 h",
-     "causes": [],
-     "action": "No weather limits.",
-     "hours": [
-      [
-       7,
-       0
-      ],
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       10,
-       0
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       13,
-       0
-      ],
-      [
-       14,
-       0
-      ],
-      [
-       15,
-       0
-      ],
-      [
-       16,
-       0
-      ]
-     ]
-    },
-    {
-     "key": "crane",
-     "trade": "Crane lifts",
      "status": "GO",
      "label": "no limits",
      "go_hours": 9,
@@ -727,13 +729,13 @@
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 14.6,
-    "gust_hook_max": 15.0,
+    "gust_hook_max": 15.4,
     "go_hours": {
      "concrete": 4,
+     "crane": 7,
      "height": 4,
      "labour": 9,
      "asphalt": 9,
-     "crane": 9,
      "coatings": 9,
      "earthworks": 9
     }
@@ -849,9 +851,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 07-12 h, 15-17 h only",
-     "go_hours": 7,
-     "windows": "07-12 h, 15-17 h",
+     "label": "go 07-12 h, 16-17 h only",
+     "go_hours": 6,
+     "windows": "07-12 h, 16-17 h",
      "causes": [
       "wind"
      ],
@@ -887,7 +889,7 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -899,9 +901,9 @@
      "key": "height",
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 07-11 h only",
-     "go_hours": 4,
-     "windows": "07-11 h",
+     "label": "go 07-12 h only",
+     "go_hours": 5,
+     "windows": "07-12 h",
      "causes": [
       "wind"
      ],
@@ -925,7 +927,7 @@
       ],
       [
        11,
-       1
+       0
       ],
       [
        13,
@@ -1099,13 +1101,13 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 17.1,
-    "gust_hook_max": 16.0,
+    "wbgt_peak": 17.0,
+    "gust_hook_max": 15.9,
     "go_hours": {
      "concrete": 7,
      "asphalt": 8,
-     "crane": 7,
-     "height": 4,
+     "crane": 6,
+     "height": 5,
      "labour": 9,
      "coatings": 9,
      "earthworks": 9
@@ -1464,7 +1466,7 @@
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 17.1,
-    "gust_hook_max": 11.6,
+    "gust_hook_max": 12.1,
     "go_hours": {
      "labour": 9,
      "concrete": 9,
@@ -1827,8 +1829,8 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 15.5,
-    "gust_hook_max": 11.2,
+    "wbgt_peak": 15.6,
+    "gust_hook_max": 11.7,
     "go_hours": {
      "labour": 9,
      "concrete": 9,

@@ -1,6 +1,6 @@
 # Site note · Cape Town
 
-Issued Friday 18 December 2026, 05:42 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 18 December 2026, 07:12 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 18 December
 

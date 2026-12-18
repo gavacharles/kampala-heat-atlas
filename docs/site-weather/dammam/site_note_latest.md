@@ -1,12 +1,12 @@
 # Site note · Dammam
 
-Issued Friday 18 December 2026, 06:43 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 18 December 2026, 08:13 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 18 December
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 18.8 °C · gusts 11 m/s at hook height
+Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 18.7 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 07-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -20,8 +20,9 @@ Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 18.8 °C · gusts 11 m/
 Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 14.6 °C · gusts 15 m/s at hook height
 
 - **Concrete pour — go 07-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Crane lifts — go 07-12 h, 15-17 h only.** Limited by wind. Check the anemometer before each lift.
 - **Work at height — go 07-11 h only.** Limited by wind. Clear roofs and scaffolds before storms.
-- **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Painting & coatings, Earthworks.
+- **No weather limits:** Outdoor labour, Asphalt & surfacing, Painting & coatings, Earthworks.
 - Dust: PM2.5 up to 101 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
 - Dust storm risk (dust up to 632 µg/m³): goggles and masks, secure sheeting and loose materials, stop lifts if the operator loses sight of the load.
 
@@ -29,12 +30,12 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 14.6 °C · gusts 15 m/s
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 17.1 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 17.0 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 08-12 h, 14-17 h only.** Limited by fast drying, cold. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-12 h, 13-17 h only.** Limited by cold. Never lay or spray on a wet surface.
-- **Crane lifts — go 07-12 h, 15-17 h only.** Limited by wind. Check the anemometer before each lift.
-- **Work at height — go 07-11 h only.** Limited by wind. Clear roofs and scaffolds before storms.
+- **Crane lifts — go 07-12 h, 16-17 h only.** Limited by wind. Check the anemometer before each lift.
+- **Work at height — go 07-12 h only.** Limited by wind. Clear roofs and scaffolds before storms.
 - **No weather limits:** Outdoor labour, Painting & coatings, Earthworks.
 - Dust: PM2.5 up to 127 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
 - Dust storm risk (dust up to 539 µg/m³): goggles and masks, secure sheeting and loose materials, stop lifts if the operator loses sight of the load.
