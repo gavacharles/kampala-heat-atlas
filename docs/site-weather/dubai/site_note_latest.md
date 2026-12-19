@@ -1,12 +1,12 @@
 # Site note · Dubai
 
-Issued Saturday 19 December 2026, 06:55 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 19 December 2026, 07:42 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 19 December
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 20.9 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.9 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 07-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -16,7 +16,7 @@ Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 20.9 °C · gusts 14 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 19.0 °C · gusts 17 m/s at hook height
+Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 19.0 °C · gusts 17 m/s at hook height
 
 - **Work at height — go 11-12 h, 13-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.
