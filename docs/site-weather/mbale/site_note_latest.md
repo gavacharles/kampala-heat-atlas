@@ -1,6 +1,6 @@
 # Site note · Mbale
 
-Issued Saturday 19 December 2026, 05:28 (Africa/Kampala). Site 1.0821, 34.1750. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Saturday 19 December 2026, 05:55 (Africa/Kampala). Site 1.0821, 34.1750. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Saturday 19 December
 

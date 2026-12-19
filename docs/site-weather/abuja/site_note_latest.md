@@ -1,6 +1,6 @@
 # Site note · Abuja
 
-Issued Saturday 19 December 2026, 03:28 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Saturday 19 December 2026, 03:55 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Saturday 19 December
 
