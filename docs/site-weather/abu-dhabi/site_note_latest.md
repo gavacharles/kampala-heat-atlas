@@ -1,6 +1,6 @@
 # Site note · Abu Dhabi
 
-Issued Sunday 20 December 2026, 06:28 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 20 December 2026, 07:42 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 20 December
 
@@ -33,9 +33,9 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 18.8 °C · gusts 12 m/s
 
 ## Outlook
 
-- **Wednesday 23 December**: Some limits today: check your trade below. Rain 0 mm (2 %); concrete 9 h go.
-- **Thursday 24 December**: Some limits today: check your trade below. Rain 0 mm (4 %); concrete 9 h go.
-- **Friday 25 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
+- **Wednesday 23 December**: Some limits today: check your trade below. Rain 0 mm (4 %); concrete 9 h go.
+- **Thursday 24 December**: Some limits today: check your trade below. Rain 0 mm (6 %); concrete 9 h go.
+- **Friday 25 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 5 h go.
 - **Saturday 26 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 8 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

@@ -1,12 +1,12 @@
 # Site note · Gulu
 
-Issued Sunday 20 December 2026, 05:28 (Africa/Kampala). Site 2.7724, 32.2881. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 20 December 2026, 06:43 (Africa/Kampala). Site 2.7724, 32.2881. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 20 December
 
 **Pour concrete 08-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 37 %) · storms low · WBGT peak 26.9 °C · gusts 15 m/s at hook height
+Rain 0 mm (chance up to 39 %) · storms low · WBGT peak 26.9 °C · gusts 15 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 08-11 h, 14-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 37 %) · storms low · WBGT peak 26.9 °C · gusts 15 m/
 
 **Pour concrete 08-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.7 °C · gusts 13 m/s at hook height
+Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 26.7 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 08-12 h, 14-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.
@@ -28,7 +28,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.7 °C · gusts 13 m/s
 
 **Pour concrete 08-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 29 %) · storms low · WBGT peak 26.7 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 22 %) · storms low · WBGT peak 26.7 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -37,9 +37,9 @@ Rain 0 mm (chance up to 29 %) · storms low · WBGT peak 26.7 °C · gusts 10 m/
 
 ## Outlook
 
-- **Wednesday 23 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (20 %); concrete 2 h go.
-- **Thursday 24 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (16 %); concrete 3 h go.
-- **Friday 25 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (14 %); concrete 3 h go.
+- **Wednesday 23 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (18 %); concrete 2 h go.
+- **Thursday 24 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (12 %); concrete 3 h go.
+- **Friday 25 December**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (8 %); concrete 3 h go.
 - **Saturday 26 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 1 mm (33 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

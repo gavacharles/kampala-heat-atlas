@@ -1,12 +1,12 @@
 # Site note · Muscat
 
-Issued Sunday 20 December 2026, 06:28 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 20 December 2026, 07:43 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 20 December
 
 **Pour concrete 07-08 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 21.2 °C · gusts 19 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 21.2 °C · gusts 19 m/s at hook height
 
 - **Work at height — STOP.** Limited by wind. Keep off roofs and scaffolds.
 - **Concrete pour — go 07-08 h only.** Limited by fast drying. Curing cover and windbreaks ready.
