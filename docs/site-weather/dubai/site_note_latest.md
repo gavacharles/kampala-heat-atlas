@@ -1,14 +1,14 @@
 # Site note · Dubai
 
-Issued Sunday 20 December 2026, 07:42 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 20 December 2026, 16:49 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 20 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 18.8 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 18.9 °C · gusts 15 m/s at hook height
 
-- **Work at height — go 13-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.
+- **Work at height — go 11-12 h, 13-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Painting & coatings, Earthworks.
 
@@ -16,7 +16,7 @@ Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 18.8 °C · gusts 16 m/s
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.5 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.7 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 13-16 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -28,7 +28,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.5 °C · gusts 10 m/s
 
 Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.9 °C · gusts 10 m/s at hook height
 
-- **Concrete pour — go 07-12 h, 13-14 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Concrete pour — go 07-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
 
 ## Outlook

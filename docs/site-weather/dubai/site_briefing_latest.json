@@ -2,7 +2,7 @@
  "site": "Dubai",
  "lat": 25.2048,
  "lon": 55.2708,
- "issued": "2026-12-20 07:42",
+ "issued": "2026-12-20 16:49",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -14,9 +14,9 @@
      "key": "height",
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 13-17 h only",
-     "go_hours": 4,
-     "windows": "13-17 h",
+     "label": "go 11-12 h, 13-17 h only",
+     "go_hours": 5,
+     "windows": "11-12 h, 13-17 h",
      "causes": [
       "wind"
      ],
@@ -40,7 +40,7 @@
       ],
       [
        11,
-       1
+       0
       ],
       [
        13,
@@ -357,10 +357,10 @@
     "rain_chance": 8,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 18.8,
-    "gust_hook_max": 15.8,
+    "wbgt_peak": 18.9,
+    "gust_hook_max": 15.4,
     "go_hours": {
-     "height": 4,
+     "height": 5,
      "concrete": 0,
      "labour": 9,
      "asphalt": 9,
@@ -722,8 +722,8 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 20.5,
-    "gust_hook_max": 9.8,
+    "wbgt_peak": 20.7,
+    "gust_hook_max": 9.6,
     "go_hours": {
      "concrete": 8,
      "labour": 9,
@@ -744,9 +744,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-12 h, 13-14 h only",
-     "go_hours": 6,
-     "windows": "07-12 h, 13-14 h",
+     "label": "go 07-12 h only",
+     "go_hours": 5,
+     "windows": "07-12 h",
      "causes": [
       "fast drying"
      ],
@@ -774,7 +774,7 @@
       ],
       [
        13,
-       0
+       1
       ],
       [
        14,
@@ -1086,9 +1086,9 @@
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 19.9,
-    "gust_hook_max": 9.5,
+    "gust_hook_max": 10.1,
     "go_hours": {
-     "concrete": 6,
+     "concrete": 5,
      "labour": 9,
      "asphalt": 9,
      "crane": 9,
@@ -1441,15 +1441,15 @@
     }
    ],
    "extras": [
-    "Dust: PM2.5 up to 41 \u00b5g/m\u00b3; damp down haul roads and cutting work; masks for dusty tasks."
+    "Dust: PM2.5 up to 47 \u00b5g/m\u00b3; damp down haul roads and cutting work; masks for dusty tasks."
    ],
    "facts": {
     "rain_mm": 0.0,
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 20.4,
-    "gust_hook_max": 6.8,
+    "wbgt_peak": 20.6,
+    "gust_hook_max": 5.8,
     "go_hours": {
      "labour": 9,
      "concrete": 9,
@@ -1804,15 +1804,15 @@
     }
    ],
    "extras": [
-    "Dust: PM2.5 up to 65 \u00b5g/m\u00b3; damp down haul roads and cutting work; masks for dusty tasks."
+    "Dust: PM2.5 up to 64 \u00b5g/m\u00b3; damp down haul roads and cutting work; masks for dusty tasks."
    ],
    "facts": {
     "rain_mm": 0.0,
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 22.6,
-    "gust_hook_max": 5.3,
+    "wbgt_peak": 20.1,
+    "gust_hook_max": 4.7,
     "go_hours": {
      "labour": 9,
      "concrete": 9,
@@ -1893,7 +1893,7 @@
      "hours": [
       [
        7,
-       1
+       2
       ],
       [
        8,
@@ -2176,8 +2176,8 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 19.6,
-    "gust_hook_max": 11.9,
+    "wbgt_peak": 20.3,
+    "gust_hook_max": 11.2,
     "go_hours": {
      "concrete": 6,
      "coatings": 8,
@@ -2537,8 +2537,8 @@
     "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
-    "wbgt_peak": 19.6,
-    "gust_hook_max": 8.4,
+    "wbgt_peak": 19.9,
+    "gust_hook_max": 9.1,
     "go_hours": {
      "labour": 9,
      "concrete": 9,
