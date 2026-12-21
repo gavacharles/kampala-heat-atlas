@@ -2,7 +2,7 @@
  "site": "Beira",
  "lat": -19.8436,
  "lon": 34.8389,
- "issued": "2026-12-21 04:31",
+ "issued": "2026-12-21 05:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -1014,7 +1014,7 @@
    ],
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 31,
+    "rain_chance": 20,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 31.1,
@@ -1033,7 +1033,7 @@
   {
    "date": "2026-12-24",
    "day": "Thursday 24 December",
-   "headline": "Storms likely from 09:00: finish lifts, roof and asphalt work before then.",
+   "headline": "Storms likely from 10:00: finish lifts, roof and asphalt work before then.",
    "rows": [
     {
      "key": "concrete",
@@ -1079,7 +1079,7 @@
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -1149,7 +1149,7 @@
       ],
       [
        9,
-       2
+       1
       ],
       [
        10,
@@ -1368,9 +1368,9 @@
    "extras": [],
    "facts": {
     "rain_mm": 17.8,
-    "rain_chance": 92,
+    "rain_chance": 100,
     "storm": "likely",
-    "storm_from": "09",
+    "storm_from": "10",
     "wbgt_peak": 28.4,
     "gust_hook_max": 20.0,
     "go_hours": {
@@ -1387,8 +1387,55 @@
   {
    "date": "2026-12-25",
    "day": "Friday 25 December",
-   "headline": "Some limits today: check your trade below.",
+   "headline": "Wet day (20 mm): no concrete or asphalt window.",
    "rows": [
+    {
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "STOP",
+     "label": "STOP",
+     "go_hours": 0,
+     "windows": "",
+     "causes": [
+      "rain",
+      "fast drying"
+     ],
+     "action": "No pour window: postpone, or pour under cover.",
+     "hours": [
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       14,
+       2
+      ],
+      [
+       15,
+       2
+      ],
+      [
+       16,
+       1
+      ]
+     ]
+    },
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
@@ -1428,7 +1475,7 @@
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
@@ -1624,53 +1671,6 @@
      ]
     },
     {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "CAUTION",
-     "label": "go with care",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "rain",
-      "fast drying"
-     ],
-     "action": "Pour with care: covers and curing ready.",
-     "hours": [
-      [
-       8,
-       1
-      ],
-      [
-       9,
-       1
-      ],
-      [
-       10,
-       1
-      ],
-      [
-       11,
-       1
-      ],
-      [
-       12,
-       1
-      ],
-      [
-       14,
-       1
-      ],
-      [
-       15,
-       1
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
-    {
      "key": "labour",
      "trade": "Outdoor labour",
      "status": "GO",
@@ -1718,18 +1718,18 @@
    "extras": [],
    "facts": {
     "rain_mm": 20.4,
-    "rain_chance": 98,
+    "rain_chance": 100,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.1,
     "gust_hook_max": 20.7,
     "go_hours": {
+     "concrete": 0,
      "asphalt": 0,
      "crane": 0,
      "height": 0,
      "coatings": 0,
      "earthworks": 0,
-     "concrete": 0,
      "labour": 8
     }
    }
@@ -2057,7 +2057,7 @@
    ],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 29,
+    "rain_chance": 45,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.6,

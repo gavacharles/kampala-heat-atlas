@@ -1,12 +1,12 @@
 # Site note · Cape Town
 
-Issued Monday 21 December 2026, 04:31 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 21 December 2026, 05:42 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 21 December
 
 **Some limits today: check your trade below.**
 
-Rain 1 mm (chance up to 55 %) · storms low · WBGT peak 23.2 °C · gusts 13 m/s at hook height
+Rain 1 mm (chance up to 47 %) · storms low · WBGT peak 23.2 °C · gusts 13 m/s at hook height
 
 - **Asphalt & surfacing — go 10-12 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Crane lifts — go 07-12 h, 14-16 h only.** Limited by poor visibility. Check the anemometer before each lift.
@@ -21,13 +21,13 @@ Rain 1 mm (chance up to 55 %) · storms low · WBGT peak 23.2 °C · gusts 13 m/
 
 **Wet day (1 mm): no concrete or asphalt window.**
 
-Rain 1 mm (chance up to 98 %) · storms low · WBGT peak 21.1 °C · gusts 26 m/s at hook height
+Rain 1 mm (chance up to 99 %) · storms low · WBGT peak 21.1 °C · gusts 26 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, fast drying. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface. No dry window: do not lay or spray.
 - **Crane lifts — go 07-10 h only.** Limited by wind. Check the anemometer before each lift.
 - **Work at height — go 07-09 h only.** Limited by wind, rain. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 15-17 h only.** Limited by rain, humidity or dew. Check the surface is 3 °C above dew point.
+- **Painting & coatings — go 16-17 h only.** Limited by rain, humidity or dew. Check the surface is 3 °C above dew point.
 - **Earthworks — go 07-12 h, 14-17 h only.** Limited by rain. Protect formation and stockpiles.
 - **No weather limits:** Outdoor labour.
 
@@ -35,7 +35,7 @@ Rain 1 mm (chance up to 98 %) · storms low · WBGT peak 21.1 °C · gusts 26 m/
 
 **Pour concrete 07-09 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 7 %) · storms low · WBGT peak 18.3 °C · gusts 33 m/s at hook height
+Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 18.3 °C · gusts 33 m/s at hook height
 
 - **Crane lifts — STOP.** Limited by wind. No safe lift window: leave the crane in free slew.
 - **Work at height — STOP.** Limited by wind. Keep off roofs and scaffolds.

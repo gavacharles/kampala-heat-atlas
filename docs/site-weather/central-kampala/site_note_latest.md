@@ -1,15 +1,15 @@
 # Site note · Central Kampala
 
-Issued Monday 21 December 2026, 05:31 (Africa/Kampala). Site 0.3136, 32.5811. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 21 December 2026, 06:42 (Africa/Kampala). Site 0.3136, 32.5811. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 21 December
 
 **Pour concrete 10-13 h; rain limits the rest of the day.**
 
-Rain 8 mm (chance up to 57 %) · storms low · WBGT peak 26.7 °C · gusts 10 m/s at hook height
+Rain 8 mm (chance up to 80 %) · storms low · WBGT peak 26.7 °C · gusts 10 m/s at hook height
 
-- **Concrete pour — go 10-13 h, 14-15 h only.** Limited by rain. Keep covers ready outside this window.
-- **Asphalt & surfacing — go 11-13 h, 14-15 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
+- **Concrete pour — go 10-13 h, 14-17 h only.** Limited by rain. Keep covers ready outside this window.
+- **Asphalt & surfacing — go 11-13 h, 14-16 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Painting & coatings — go 11-13 h, 14-17 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
 - **Earthworks — go with care.** Limited by wet ground. Ground soft: protect formation and stockpiles. Ground wet after 10 mm in 24 h.
 - **No weather limits:** Outdoor labour, Crane lifts, Work at height.
@@ -19,7 +19,7 @@ Rain 8 mm (chance up to 57 %) · storms low · WBGT peak 26.7 °C · gusts 10 m/
 
 **Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
 
-Rain 6 mm (chance up to 84 %) · storms likely · WBGT peak 26.6 °C · gusts 10 m/s at hook height
+Rain 6 mm (chance up to 94 %) · storms likely · WBGT peak 26.6 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 08-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 09-11 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -35,7 +35,7 @@ Rain 6 mm (chance up to 84 %) · storms likely · WBGT peak 26.6 °C · gusts 10
 
 **Wet day (1 mm): no concrete or asphalt window.**
 
-Rain 1 mm (chance up to 69 %) · storms possible · WBGT peak 26.0 °C · gusts 11 m/s at hook height
+Rain 1 mm (chance up to 61 %) · storms possible · WBGT peak 26.0 °C · gusts 11 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -48,8 +48,8 @@ Rain 1 mm (chance up to 69 %) · storms possible · WBGT peak 26.0 °C · gusts 
 
 ## Outlook
 
-- **Thursday 24 December**: Storms possible from 11:00: do exposed work in the morning. Rain 12 mm (63 %); concrete 2 h go.
-- **Friday 25 December**: Storms possible from 12:00: do exposed work in the morning. Rain 1 mm (61 %); concrete 2 h go.
+- **Thursday 24 December**: Storms possible from 14:00: do exposed work in the morning. Rain 12 mm (65 %); concrete 3 h go.
+- **Friday 25 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (67 %); concrete 3 h go.
 - **Saturday 26 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 5 mm (86 %); concrete 1 h go.
 - **Sunday 27 December**: Wet day (17 mm): no concrete or asphalt window. Rain 17 mm (89 %); concrete 0 h go.
 
