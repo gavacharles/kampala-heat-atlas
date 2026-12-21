@@ -1,6 +1,6 @@
 # Site note · Mbarara
 
-Issued Monday 21 December 2026, 05:21 (Africa/Kampala). Site -0.6072, 30.6545. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 21 December 2026, 05:31 (Africa/Kampala). Site -0.6072, 30.6545. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 21 December
 

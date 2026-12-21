@@ -2,7 +2,7 @@
  "site": "Nairobi",
  "lat": -1.2864,
  "lon": 36.8172,
- "issued": "2026-12-21 05:21",
+ "issued": "2026-12-21 05:31",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -406,9 +406,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-11 h only",
-     "go_hours": 3,
-     "windows": "08-11 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -877,11 +877,11 @@
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -900,7 +900,7 @@
      "hours": [
       [
        8,
-       1
+       2
       ],
       [
        9,
@@ -928,7 +928,7 @@
       ],
       [
        16,
-       0
+       2
       ]
      ]
     },
@@ -1050,19 +1050,19 @@
     {
      "key": "concrete",
      "trade": "Concrete pour",
-     "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "status": "STOP",
+     "label": "STOP",
+     "go_hours": 0,
+     "windows": "",
      "causes": [
-      "fast drying",
-      "rain"
+      "rain",
+      "fast drying"
      ],
-     "action": "Curing cover and windbreaks ready.",
+     "action": "No pour window: postpone, or pour under cover.",
      "hours": [
       [
        8,
-       0
+       1
       ],
       [
        9,
