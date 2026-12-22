@@ -1,6 +1,6 @@
 # Site note · Abu Dhabi
 
-Issued Tuesday 22 December 2026, 06:34 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 22 December 2026, 07:43 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 22 December
 
@@ -15,7 +15,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.0 °C · gusts 12 m/s
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 20.5 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.5 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 14-15 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -25,7 +25,7 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 20.5 °C · gusts 12 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 2 mm (chance up to 37 %) · storms low · WBGT peak 21.1 °C · gusts 9 m/s at hook height
+Rain 2 mm (chance up to 40 %) · storms low · WBGT peak 21.1 °C · gusts 9 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface. No dry window: do not lay or spray.
 - **Work at height — go 07-10 h, 11-12 h, 14-17 h only.** Limited by rain. Clear roofs and scaffolds before storms.

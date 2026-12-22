@@ -1,6 +1,6 @@
 # Site note · Mbarara
 
-Issued Tuesday 22 December 2026, 05:34 (Africa/Kampala). Site -0.6072, 30.6545. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 22 December 2026, 06:43 (Africa/Kampala). Site -0.6072, 30.6545. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 22 December
 
@@ -19,14 +19,14 @@ Rain 1 mm (chance up to 49 %) · storms low · WBGT peak 24.1 °C · gusts 11 m/
 
 ## Wednesday 23 December
 
-**Pour concrete 14-17 h; rain limits the rest of the day.**
+**Pour concrete 08-10 h; rain limits the rest of the day.**
 
-Rain 3 mm (chance up to 45 %) · storms low · WBGT peak 24.7 °C · gusts 11 m/s at hook height
+Rain 3 mm (chance up to 52 %) · storms low · WBGT peak 24.7 °C · gusts 11 m/s at hook height
 
-- **Concrete pour — go 08-10 h, 12-13 h, 14-17 h only.** Limited by rain. Keep covers ready outside this window.
-- **Asphalt & surfacing — go 08-10 h, 16-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
+- **Concrete pour — go 08-10 h, 12-13 h only.** Limited by rain. Keep covers ready outside this window.
+- **Asphalt & surfacing — go 08-10 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Work at height — go 08-10 h, 12-13 h, 14-17 h only.** Limited by rain. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 14-17 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
+- **Painting & coatings — go 14-16 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
 - **Earthworks — go 08-10 h, 12-13 h, 14-17 h only.** Limited by rain. Protect formation and stockpiles.
 - **No weather limits:** Outdoor labour, Crane lifts.
 - UV index up to 8 (very high): hats with neck cover, long sleeves, sunscreen.
@@ -34,24 +34,24 @@ Rain 3 mm (chance up to 45 %) · storms low · WBGT peak 24.7 °C · gusts 11 m/
 
 ## Thursday 24 December
 
-**Storms possible from 14:00: do exposed work in the morning.**
+**Storms possible from 15:00: do exposed work in the morning.**
 
-Rain 2 mm (chance up to 61 %) · storms possible · WBGT peak 25.3 °C · gusts 11 m/s at hook height
+Rain 2 mm (chance up to 55 %) · storms possible · WBGT peak 25.3 °C · gusts 11 m/s at hook height
 
-- **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
+- **Concrete pour — go 08-13 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-12 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
-- **Crane lifts — go 08-13 h only.** Limited by storms. Check the anemometer before each lift.
-- **Work at height — go 08-12 h only.** Limited by storms, rain. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 10-12 h only.** Limited by rain, humidity or dew. Check the surface is 3 °C above dew point.
+- **Crane lifts — go 08-13 h, 14-15 h only.** Limited by storms. Check the anemometer before each lift.
+- **Work at height — go 08-12 h, 14-15 h only.** Limited by storms, rain. Clear roofs and scaffolds before storms.
+- **Painting & coatings — go 10-12 h, 14-15 h only.** Limited by rain, humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Earthworks.
 - UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.
 - Dust: PM2.5 up to 53 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
 
 ## Outlook
 
-- **Friday 25 December**: Some limits today: check your trade below. Rain 2 mm (49 %); concrete 8 h go.
-- **Saturday 26 December**: Pour concrete 10-13 h; rain limits the rest of the day. Rain 5 mm (57 %); concrete 5 h go.
-- **Sunday 27 December**: Storms possible from 11:00: do exposed work in the morning. Rain 3 mm (64 %); concrete 0 h go.
+- **Friday 25 December**: Storms possible from 15:00: do exposed work in the morning. Rain 2 mm (61 %); concrete 5 h go.
+- **Saturday 26 December**: Pour concrete 10-13 h; rain limits the rest of the day. Rain 5 mm (53 %); concrete 4 h go.
+- **Sunday 27 December**: Storms possible from 11:00: do exposed work in the morning. Rain 3 mm (56 %); concrete 0 h go.
 - **Monday 28 December**: Wet day (7 mm): no concrete or asphalt window. Rain 7 mm (55 %); concrete 0 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

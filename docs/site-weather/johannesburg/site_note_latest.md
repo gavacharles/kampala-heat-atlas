@@ -1,17 +1,17 @@
 # Site note · Johannesburg
 
-Issued Tuesday 22 December 2026, 04:34 (Africa/Johannesburg). Site -26.2041, 28.0473. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 22 December 2026, 05:43 (Africa/Johannesburg). Site -26.2041, 28.0473. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 22 December
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 24.0 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 52 %) · storms low · WBGT peak 24.0 °C · gusts 14 m/s at hook height
 
-- **Concrete pour — go 07-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Concrete pour — go 07-10 h only.** Limited by fast drying, rain. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 07-12 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Work at height — go 07-10 h, 13-15 h, 16-17 h only.** Limited by wind, rain. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 07-12 h, 13-15 h, 16-17 h only.** Limited by rain. Check the surface is 3 °C above dew point.
+- **Painting & coatings — go 07-12 h, 13-15 h only.** Limited by rain. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Crane lifts, Earthworks.
 - UV index up to 10 (very high): hats with neck cover, long sleeves, sunscreen.
 
@@ -19,7 +19,7 @@ Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 24.0 °C · gusts 14 m/
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 67 %) · storms low · WBGT peak 24.8 °C · gusts 16 m/s at hook height
+Rain 1 mm (chance up to 69 %) · storms low · WBGT peak 24.8 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 07-10 h only.** Limited by fast drying, rain. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 07-12 h, 13-14 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -31,11 +31,11 @@ Rain 1 mm (chance up to 67 %) · storms low · WBGT peak 24.8 °C · gusts 16 m/
 
 ## Thursday 24 December
 
-**Pour concrete 07-10 h; rain limits the rest of the day.**
+**Pour concrete 07-09 h; rain limits the rest of the day.**
 
-Rain 3 mm (chance up to 71 %) · storms low · WBGT peak 16.3 °C · gusts 15 m/s at hook height
+Rain 3 mm (chance up to 61 %) · storms low · WBGT peak 16.3 °C · gusts 15 m/s at hook height
 
-- **Concrete pour — go 07-10 h only.** Limited by rain. Keep covers ready outside this window.
+- **Concrete pour — go 07-09 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-09 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Work at height — go 07-09 h, 15-16 h only.** Limited by wind, rain. Clear roofs and scaffolds before storms.
 - **Painting & coatings — go 07-10 h only.** Limited by rain. Check the surface is 3 °C above dew point.
@@ -44,8 +44,8 @@ Rain 3 mm (chance up to 71 %) · storms low · WBGT peak 16.3 °C · gusts 15 m/
 
 ## Outlook
 
-- **Friday 25 December**: Some limits today: check your trade below. Rain 0 mm (51 %); concrete 9 h go.
-- **Saturday 26 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (22 %); concrete 8 h go.
+- **Friday 25 December**: Some limits today: check your trade below. Rain 0 mm (40 %); concrete 9 h go.
+- **Saturday 26 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (27 %); concrete 8 h go.
 - **Sunday 27 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (45 %); concrete 5 h go.
 - **Monday 28 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 1 mm (53 %); concrete 3 h go.
 

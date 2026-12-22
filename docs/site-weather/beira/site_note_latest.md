@@ -1,12 +1,12 @@
 # Site note · Beira
 
-Issued Tuesday 22 December 2026, 04:34 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 22 December 2026, 05:43 (Africa/Maputo). Site -19.8436, 34.8389. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 22 December
 
 **Heat stress: stop moderate work in the sun 10-11 h.**
 
-Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 31.2 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 31.2 °C · gusts 12 m/s at hook height
 
 - **Outdoor labour — STOP moderate work in sun.** Work/rest cycles 08-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 31.2 °C · gusts 12 m/s
 
 **Heat stress: stop moderate work in the sun 09-13 h.**
 
-Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 32.6 °C · gusts 15 m/s at hook height
+Rain 0 mm (chance up to 20 %) · storms low · WBGT peak 32.6 °C · gusts 15 m/s at hook height
 
 - **Outdoor labour — STOP moderate work in sun.** Work/rest cycles 08-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -29,7 +29,7 @@ Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 32.6 °C · gusts 15 m/
 
 **Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
 
-Rain 17 mm (chance up to 94 %) · storms likely · WBGT peak 28.3 °C · gusts 20 m/s at hook height
+Rain 17 mm (chance up to 98 %) · storms likely · WBGT peak 28.3 °C · gusts 20 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms, fast drying. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms, wind. No dry window: do not lay or spray.
@@ -41,9 +41,9 @@ Rain 17 mm (chance up to 94 %) · storms likely · WBGT peak 28.3 °C · gusts 2
 
 ## Outlook
 
-- **Friday 25 December**: Some limits today: check your trade below. Rain 7 mm (91 %); concrete 0 h go.
-- **Saturday 26 December**: Good working day: no weather limits on any trade. Rain 0 mm (18 %); concrete 8 h go.
-- **Sunday 27 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 0 mm (12 %); concrete 5 h go.
+- **Friday 25 December**: Some limits today: check your trade below. Rain 7 mm (92 %); concrete 0 h go.
+- **Saturday 26 December**: Good working day: no weather limits on any trade. Rain 0 mm (26 %); concrete 8 h go.
+- **Sunday 27 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 0 mm (7 %); concrete 5 h go.
 - **Monday 28 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 0 mm (18 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

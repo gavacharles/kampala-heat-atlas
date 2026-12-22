@@ -1,6 +1,6 @@
 # Site note · Abuja
 
-Issued Tuesday 22 December 2026, 03:34 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 22 December 2026, 04:43 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 22 December
 
@@ -29,7 +29,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 28.1 °C · gusts 9 m/s 
 
 **Pour concrete 08-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 26.5 °C · gusts 9 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.5 °C · gusts 9 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -38,8 +38,8 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 26.5 °C · gusts 9 m/s 
 
 ## Outlook
 
-- **Friday 25 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 0 mm (10 %); concrete 5 h go.
-- **Saturday 26 December**: Some limits today: check your trade below. Rain 0 mm (2 %); concrete 0 h go.
+- **Friday 25 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 0 mm (8 %); concrete 5 h go.
+- **Saturday 26 December**: Some limits today: check your trade below. Rain 0 mm (5 %); concrete 0 h go.
 - **Sunday 27 December**: Pour concrete 09-11 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
 - **Monday 28 December**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 4 h go.
 

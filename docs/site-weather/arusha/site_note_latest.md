@@ -1,12 +1,12 @@
 # Site note · Arusha
 
-Issued Tuesday 22 December 2026, 05:35 (Africa/Dar_es_Salaam). Site -3.3869, 36.6830. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 22 December 2026, 06:43 (Africa/Dar_es_Salaam). Site -3.3869, 36.6830. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 22 December
 
-**Storms possible from 14:00: do exposed work in the morning.**
+**Storms likely from 15:00: finish lifts, roof and asphalt work before then.**
 
-Rain 13 mm (chance up to 67 %) · storms possible · WBGT peak 24.6 °C · gusts 9 m/s at hook height
+Rain 13 mm (chance up to 78 %) · storms likely · WBGT peak 24.6 °C · gusts 9 m/s at hook height
 
 - **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 13 mm in 24 h.
 - **Concrete pour — go 08-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -34,7 +34,7 @@ Rain 14 mm (chance up to 35 %) · storms low · WBGT peak 25.3 °C · gusts 9 m/
 
 **Storms possible from 15:00: do exposed work in the morning.**
 
-Rain 10 mm (chance up to 71 %) · storms possible · WBGT peak 24.3 °C · gusts 10 m/s at hook height
+Rain 10 mm (chance up to 72 %) · storms possible · WBGT peak 24.3 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 13 mm in 24 h.
@@ -47,8 +47,8 @@ Rain 10 mm (chance up to 71 %) · storms possible · WBGT peak 24.3 °C · gusts
 
 ## Outlook
 
-- **Friday 25 December**: Pour concrete 08-10 h; rain limits the rest of the day. Rain 18 mm (81 %); concrete 2 h go.
-- **Saturday 26 December**: Wet day (28 mm): no concrete or asphalt window. Rain 28 mm (81 %); concrete 0 h go.
+- **Friday 25 December**: Pour concrete 08-10 h; rain limits the rest of the day. Rain 18 mm (77 %); concrete 2 h go.
+- **Saturday 26 December**: Wet day (28 mm): no concrete or asphalt window. Rain 28 mm (86 %); concrete 0 h go.
 - **Sunday 27 December**: Pour concrete 08-12 h; rain limits the rest of the day. Rain 9 mm (87 %); concrete 4 h go.
 - **Monday 28 December**: Pour concrete 08-10 h; rain limits the rest of the day. Rain 14 mm (62 %); concrete 2 h go.
 

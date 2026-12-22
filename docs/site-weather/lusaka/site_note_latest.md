@@ -1,12 +1,12 @@
 # Site note · Lusaka
 
-Issued Tuesday 22 December 2026, 04:34 (Africa/Lusaka). Site -15.3875, 28.3228. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 22 December 2026, 05:43 (Africa/Lusaka). Site -15.3875, 28.3228. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 22 December
 
-**Storms likely from 15:00: finish lifts, roof and asphalt work before then.**
+**Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 2 mm (chance up to 100 %) · storms likely · WBGT peak 28.8 °C · gusts 12 m/s at hook height
+Rain 2 mm (chance up to 84 %) · storms possible · WBGT peak 28.8 °C · gusts 12 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 12-13 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -23,7 +23,7 @@ Rain 2 mm (chance up to 100 %) · storms likely · WBGT peak 28.8 °C · gusts 1
 
 Rain 2 mm (chance up to 82 %) · storms possible · WBGT peak 27.4 °C · gusts 13 m/s at hook height
 
-- **Concrete pour — go 08-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
+- **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-11 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
 - **Crane lifts — go 08-13 h only.** Limited by storms. Check the anemometer before each lift.
 - **Work at height — go 08-13 h only.** Limited by storms, rain. Clear roofs and scaffolds before storms.
@@ -35,7 +35,7 @@ Rain 2 mm (chance up to 82 %) · storms possible · WBGT peak 27.4 °C · gusts 
 
 **Storms likely from 16:00: finish lifts, roof and asphalt work before then.**
 
-Rain 16 mm (chance up to 86 %) · storms likely · WBGT peak 27.0 °C · gusts 10 m/s at hook height
+Rain 16 mm (chance up to 94 %) · storms likely · WBGT peak 27.0 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Concrete pour — go 08-10 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -47,9 +47,9 @@ Rain 16 mm (chance up to 86 %) · storms likely · WBGT peak 27.0 °C · gusts 1
 
 ## Outlook
 
-- **Friday 25 December**: Wet day (11 mm): no concrete or asphalt window. Rain 11 mm (77 %); concrete 0 h go.
-- **Saturday 26 December**: Storms possible from 16:00: do exposed work in the morning. Rain 2 mm (63 %); concrete 5 h go.
-- **Sunday 27 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (82 %); concrete 4 h go.
+- **Friday 25 December**: Wet day (11 mm): no concrete or asphalt window. Rain 11 mm (71 %); concrete 0 h go.
+- **Saturday 26 December**: Storms possible from 16:00: do exposed work in the morning. Rain 2 mm (61 %); concrete 5 h go.
+- **Sunday 27 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (84 %); concrete 4 h go.
 - **Monday 28 December**: Storms possible from 16:00: do exposed work in the morning. Rain 2 mm (64 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

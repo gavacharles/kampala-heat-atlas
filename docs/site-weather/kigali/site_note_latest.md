@@ -1,12 +1,12 @@
 # Site note · Kigali
 
-Issued Tuesday 22 December 2026, 04:34 (Africa/Kigali). Site -1.9441, 30.0619. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 22 December 2026, 05:43 (Africa/Kigali). Site -1.9441, 30.0619. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 22 December
 
 **Storms likely from 16:00: finish lifts, roof and asphalt work before then.**
 
-Rain 4 mm (chance up to 77 %) · storms likely · WBGT peak 26.1 °C · gusts 11 m/s at hook height
+Rain 4 mm (chance up to 78 %) · storms likely · WBGT peak 26.1 °C · gusts 11 m/s at hook height
 
 - **Concrete pour — go 07-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-11 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -22,7 +22,7 @@ Rain 4 mm (chance up to 77 %) · storms likely · WBGT peak 26.1 °C · gusts 11
 
 **Storms possible from 13:00: do exposed work in the morning.**
 
-Rain 6 mm (chance up to 88 %) · storms possible · WBGT peak 25.6 °C · gusts 10 m/s at hook height
+Rain 6 mm (chance up to 90 %) · storms possible · WBGT peak 25.6 °C · gusts 10 m/s at hook height
 
 - **Painting & coatings — STOP.** Limited by humidity or dew, rain. Too humid or wet for painting and coatings.
 - **Concrete pour — go 07-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -38,7 +38,7 @@ Rain 6 mm (chance up to 88 %) · storms possible · WBGT peak 25.6 °C · gusts 
 
 **Storms likely from 16:00: finish lifts, roof and asphalt work before then.**
 
-Rain 1 mm (chance up to 90 %) · storms likely · WBGT peak 24.3 °C · gusts 10 m/s at hook height
+Rain 1 mm (chance up to 84 %) · storms likely · WBGT peak 24.3 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 07-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-11 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -52,9 +52,9 @@ Rain 1 mm (chance up to 90 %) · storms likely · WBGT peak 24.3 °C · gusts 10
 
 ## Outlook
 
-- **Friday 25 December**: Storms possible from 14:00: do exposed work in the morning. Rain 9 mm (82 %); concrete 3 h go.
-- **Saturday 26 December**: Storms possible from 13:00: do exposed work in the morning. Rain 6 mm (60 %); concrete 3 h go.
-- **Sunday 27 December**: Storms possible from 13:00: do exposed work in the morning. Rain 4 mm (79 %); concrete 4 h go.
+- **Friday 25 December**: Storms possible from 13:00: do exposed work in the morning. Rain 9 mm (84 %); concrete 2 h go.
+- **Saturday 26 December**: Storms possible from 11:00: do exposed work in the morning. Rain 6 mm (65 %); concrete 2 h go.
+- **Sunday 27 December**: Storms possible from 14:00: do exposed work in the morning. Rain 4 mm (75 %); concrete 5 h go.
 - **Monday 28 December**: Storms possible from 14:00: do exposed work in the morning. Rain 1 mm (77 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
