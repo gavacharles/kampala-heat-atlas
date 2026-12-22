@@ -1,6 +1,6 @@
 # Site note · Central Kampala
 
-Issued Tuesday 22 December 2026, 05:16 (Africa/Kampala). Site 0.3136, 32.5811. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 22 December 2026, 05:30 (Africa/Kampala). Site 0.3136, 32.5811. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 22 December
 
@@ -37,13 +37,13 @@ Rain 12 mm (chance up to 59 %) · storms possible · WBGT peak 25.6 °C · gusts
 
 **Storms possible from 12:00: do exposed work in the morning.**
 
-Rain 2 mm (chance up to 54 %) · storms possible · WBGT peak 25.5 °C · gusts 11 m/s at hook height
+Rain 2 mm (chance up to 54 %) · storms possible · WBGT peak 25.6 °C · gusts 11 m/s at hook height
 
-- **Painting & coatings — STOP.** Limited by humidity or dew, rain. Too humid or wet for painting and coatings.
 - **Concrete pour — go 08-10 h, 15-17 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-10 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
 - **Crane lifts — go 08-12 h, 15-17 h only.** Limited by storms. Check the anemometer before each lift.
 - **Work at height — go 08-12 h, 16-17 h only.** Limited by rain, storms. Clear roofs and scaffolds before storms.
+- **Painting & coatings — go 16-17 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
 - **Earthworks — go 08-12 h, 15-17 h only.** Limited by rain. Protect formation and stockpiles.
 - **No weather limits:** Outdoor labour.
 - UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.

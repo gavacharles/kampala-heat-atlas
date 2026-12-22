@@ -1,6 +1,6 @@
 # Site note · Durban
 
-Issued Tuesday 22 December 2026, 04:16 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 22 December 2026, 04:30 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 22 December
 
@@ -34,10 +34,10 @@ Rain 6 mm (chance up to 78 %) · storms low · WBGT peak 23.3 °C · gusts 24 m/
 
 **Pour concrete 07-09 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 49 %) · storms low · WBGT peak 19.6 °C · gusts 20 m/s at hook height
+Rain 1 mm (chance up to 49 %) · storms low · WBGT peak 19.4 °C · gusts 20 m/s at hook height
 
 - **Work at height — STOP.** Limited by wind, rain. Keep off roofs and scaffolds.
-- **Concrete pour — go 07-09 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Concrete pour — go 07-09 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 07-09 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Painting & coatings — go 07-12 h, 16-17 h only.** Limited by rain. Check the surface is 3 °C above dew point.
 - **Earthworks — go 07-12 h, 16-17 h only.** Limited by rain. Protect formation and stockpiles.
@@ -48,8 +48,8 @@ Rain 1 mm (chance up to 49 %) · storms low · WBGT peak 19.6 °C · gusts 20 m/
 ## Outlook
 
 - **Friday 25 December**: Good working day: no weather limits on any trade. Rain 0 mm (8 %); concrete 9 h go.
-- **Saturday 26 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 7 h go.
-- **Sunday 27 December**: Heat stress: stop moderate work in the sun 09-12 h. Rain 0 mm (11 %); concrete 2 h go.
+- **Saturday 26 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 5 h go.
+- **Sunday 27 December**: Heat stress: stop moderate work in the sun 10-12 h. Rain 0 mm (11 %); concrete 2 h go.
 - **Monday 28 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (15 %); concrete 6 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

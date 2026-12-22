@@ -1,6 +1,6 @@
 # Site note · Nairobi
 
-Issued Tuesday 22 December 2026, 05:16 (Africa/Nairobi). Site -1.2864, 36.8172. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 22 December 2026, 05:30 (Africa/Nairobi). Site -1.2864, 36.8172. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 22 December
 
@@ -30,13 +30,13 @@ Rain 3 mm (chance up to 41 %) · storms low · WBGT peak 23.1 °C · gusts 14 m/
 
 **Pour concrete 08-10 h; rain limits the rest of the day.**
 
-Rain 5 mm (chance up to 84 %) · storms low · WBGT peak 23.0 °C · gusts 15 m/s at hook height
+Rain 5 mm (chance up to 84 %) · storms low · WBGT peak 22.4 °C · gusts 15 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface. No dry window: do not lay or spray.
+- **Painting & coatings — STOP.** Limited by rain, humidity or dew. Too humid or wet for painting and coatings.
 - **Concrete pour — go 08-10 h only.** Limited by rain, fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 08-13 h, 14-16 h only.** Limited by wind. Check the anemometer before each lift.
 - **Work at height — go 08-10 h only.** Limited by rain, wind. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 09-10 h only.** Limited by rain, humidity or dew. Check the surface is 3 °C above dew point.
 - **Earthworks — go 08-10 h only.** Limited by rain, wet ground. Protect formation and stockpiles. Ground wet after 7 mm in 24 h.
 - **No weather limits:** Outdoor labour.
 - UV index up to 9 (very high): hats with neck cover, long sleeves, sunscreen.

@@ -2,7 +2,7 @@
  "site": "Central Kampala",
  "lat": 0.3136,
  "lon": 32.5811,
- "issued": "2026-12-22 05:16",
+ "issued": "2026-12-22 05:30",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -715,53 +715,6 @@
    "headline": "Storms possible from 12:00: do exposed work in the morning.",
    "rows": [
     {
-     "key": "coatings",
-     "trade": "Painting & coatings",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "humidity or dew",
-      "rain"
-     ],
-     "action": "Too humid or wet for painting and coatings.",
-     "hours": [
-      [
-       8,
-       2
-      ],
-      [
-       9,
-       1
-      ],
-      [
-       10,
-       1
-      ],
-      [
-       11,
-       1
-      ],
-      [
-       12,
-       2
-      ],
-      [
-       14,
-       2
-      ],
-      [
-       15,
-       2
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
-    {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
@@ -949,6 +902,53 @@
      ]
     },
     {
+     "key": "coatings",
+     "trade": "Painting & coatings",
+     "status": "LIMITED",
+     "label": "go 16-17 h only",
+     "go_hours": 1,
+     "windows": "16-17 h",
+     "causes": [
+      "humidity or dew",
+      "rain"
+     ],
+     "action": "Check the surface is 3 \u00b0C above dew point.",
+     "hours": [
+      [
+       8,
+       2
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       14,
+       2
+      ],
+      [
+       15,
+       2
+      ],
+      [
+       16,
+       0
+      ]
+     ]
+    },
+    {
      "key": "earthworks",
      "trade": "Earthworks",
      "status": "LIMITED",
@@ -1047,14 +1047,14 @@
     "rain_chance": 54,
     "storm": "possible",
     "storm_from": "12",
-    "wbgt_peak": 25.5,
+    "wbgt_peak": 25.6,
     "gust_hook_max": 10.8,
     "go_hours": {
-     "coatings": 0,
      "concrete": 4,
      "asphalt": 2,
      "crane": 6,
      "height": 5,
+     "coatings": 1,
      "earthworks": 6,
      "labour": 8
     }
@@ -1916,8 +1916,8 @@
      "go_hours": 0,
      "windows": "",
      "causes": [
-      "rain",
-      "humidity or dew"
+      "humidity or dew",
+      "rain"
      ],
      "action": "Too humid or wet for painting and coatings.",
      "hours": [
@@ -2101,7 +2101,7 @@
     "rain_chance": 88,
     "storm": "likely",
     "storm_from": "14",
-    "wbgt_peak": 25.3,
+    "wbgt_peak": 25.4,
     "gust_hook_max": 9.8,
     "go_hours": {
      "concrete": 0,

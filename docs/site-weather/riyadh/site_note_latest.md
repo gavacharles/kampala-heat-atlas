@@ -1,6 +1,6 @@
 # Site note · Riyadh
 
-Issued Tuesday 22 December 2026, 05:15 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 22 December 2026, 05:30 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 22 December
 
@@ -30,7 +30,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 14.6 °C · gusts 9 m/s 
 
 **Pour concrete 13-17 h; cold limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 14.6 °C · gusts 7 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 14.5 °C · gusts 7 m/s at hook height
 
 - **Concrete pour — go 09-12 h, 13-17 h only.** Limited by cold. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 09-12 h, 13-17 h only.** Limited by cold. Never lay or spray on a wet surface.
