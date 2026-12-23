@@ -2,7 +2,7 @@
  "site": "Arusha",
  "lat": -3.3869,
  "lon": 36.683,
- "issued": "2026-12-23 05:34",
+ "issued": "2026-12-23 06:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -335,7 +335,7 @@
    ],
    "facts": {
     "rain_mm": 3.8,
-    "rain_chance": 34,
+    "rain_chance": 31,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.3,
@@ -354,7 +354,7 @@
   {
    "date": "2026-12-24",
    "day": "Thursday 24 December",
-   "headline": "Storms likely from 15:00: finish lifts, roof and asphalt work before then.",
+   "headline": "Storms possible from 15:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "asphalt",
@@ -407,9 +407,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
       "rain",
       "storms"
@@ -434,7 +434,7 @@
       ],
       [
        12,
-       1
+       0
       ],
       [
        14,
@@ -446,7 +446,7 @@
       ],
       [
        16,
-       2
+       1
       ]
      ]
     },
@@ -454,9 +454,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
       "storms"
      ],
@@ -484,11 +484,11 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
@@ -504,8 +504,8 @@
      "go_hours": 5,
      "windows": "08-13 h",
      "causes": [
-      "storms",
-      "rain"
+      "rain",
+      "storms"
      ],
      "action": "Clear roofs and scaffolds before storms.",
      "hours": [
@@ -687,15 +687,15 @@
    ],
    "facts": {
     "rain_mm": 5.1,
-    "rain_chance": 79,
-    "storm": "likely",
+    "rain_chance": 71,
+    "storm": "possible",
     "storm_from": "15",
     "wbgt_peak": 25.2,
     "gust_hook_max": 8.9,
     "go_hours": {
      "asphalt": 0,
-     "concrete": 4,
-     "crane": 5,
+     "concrete": 5,
+     "crane": 6,
      "height": 5,
      "coatings": 2,
      "earthworks": 2,
@@ -1037,7 +1037,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 21.6,
-    "rain_chance": 80,
+    "rain_chance": 86,
     "storm": "likely",
     "storm_from": "15",
     "wbgt_peak": 25.6,
@@ -1056,7 +1056,7 @@
   {
    "date": "2026-12-26",
    "day": "Saturday 26 December",
-   "headline": "Storms possible from 15:00: do exposed work in the morning.",
+   "headline": "Storms likely from 15:00: finish lifts, roof and asphalt work before then.",
    "rows": [
     {
      "key": "asphalt",
@@ -1250,9 +1250,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-15 h only",
-     "go_hours": 6,
-     "windows": "08-13 h, 14-15 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
       "storms"
      ],
@@ -1280,15 +1280,15 @@
       ],
       [
        14,
-       0
+       1
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -1389,8 +1389,8 @@
    ],
    "facts": {
     "rain_mm": 21.3,
-    "rain_chance": 67,
-    "storm": "possible",
+    "rain_chance": 80,
+    "storm": "likely",
     "storm_from": "15",
     "wbgt_peak": 24.4,
     "gust_hook_max": 8.5,
@@ -1399,7 +1399,7 @@
      "coatings": 0,
      "earthworks": 0,
      "concrete": 2,
-     "crane": 6,
+     "crane": 5,
      "height": 1,
      "labour": 8
     }
@@ -1739,7 +1739,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 30.4,
-    "rain_chance": 77,
+    "rain_chance": 82,
     "storm": "likely",
     "storm_from": "15",
     "wbgt_peak": 23.5,
@@ -1758,7 +1758,7 @@
   {
    "date": "2026-12-28",
    "day": "Monday 28 December",
-   "headline": "Storms likely from 16:00: finish lifts, roof and asphalt work before then.",
+   "headline": "Storms likely from 15:00: finish lifts, roof and asphalt work before then.",
    "rows": [
     {
      "key": "asphalt",
@@ -2033,7 +2033,7 @@
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
@@ -2089,9 +2089,9 @@
    "extras": [],
    "facts": {
     "rain_mm": 20.0,
-    "rain_chance": 74,
+    "rain_chance": 71,
     "storm": "likely",
-    "storm_from": "16",
+    "storm_from": "15",
     "wbgt_peak": 24.5,
     "gust_hook_max": 9.7,
     "go_hours": {

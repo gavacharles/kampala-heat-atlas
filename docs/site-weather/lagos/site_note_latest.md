@@ -1,12 +1,12 @@
 # Site note · Lagos
 
-Issued Wednesday 23 December 2026, 03:33 (Africa/Lagos). Site 6.5244, 3.3792. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Wednesday 23 December 2026, 04:42 (Africa/Lagos). Site 6.5244, 3.3792. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Wednesday 23 December
 
 **Storms possible from 15:00: do exposed work in the morning.**
 
-Rain 0 mm (chance up to 73 %) · storms possible · WBGT peak 31.1 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 84 %) · storms possible · WBGT peak 31.1 °C · gusts 12 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-13 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -21,10 +21,10 @@ Rain 0 mm (chance up to 73 %) · storms possible · WBGT peak 31.1 °C · gusts 
 
 **Storms likely from 15:00: finish lifts, roof and asphalt work before then.**
 
-Rain 6 mm (chance up to 86 %) · storms likely · WBGT peak 30.0 °C · gusts 10 m/s at hook height
+Rain 6 mm (chance up to 92 %) · storms likely · WBGT peak 30.0 °C · gusts 10 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
-- **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
+- **Concrete pour — go 08-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-09 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
 - **Crane lifts — go 08-13 h only.** Limited by storms. Check the anemometer before each lift.
 - **Work at height — go 08-13 h only.** Limited by rain, storms. Clear roofs and scaffolds before storms.
@@ -36,7 +36,7 @@ Rain 6 mm (chance up to 86 %) · storms likely · WBGT peak 30.0 °C · gusts 10
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 1 mm (chance up to 86 %) · storms possible · WBGT peak 30.5 °C · gusts 10 m/s at hook height
+Rain 1 mm (chance up to 78 %) · storms possible · WBGT peak 30.5 °C · gusts 10 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 30 min work / 30 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-09 h, 10-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -49,9 +49,9 @@ Rain 1 mm (chance up to 86 %) · storms possible · WBGT peak 30.5 °C · gusts 
 
 ## Outlook
 
-- **Saturday 26 December**: Some limits today: check your trade below. Rain 0 mm (49 %); concrete 8 h go.
-- **Sunday 27 December**: Heat stress: stop moderate work in the sun 12-13 h. Rain 0 mm (57 %); concrete 5 h go.
-- **Monday 28 December**: Some limits today: check your trade below. Rain 1 mm (49 %); concrete 8 h go.
+- **Saturday 26 December**: Storms possible from 15:00: do exposed work in the morning. Rain 0 mm (71 %); concrete 5 h go.
+- **Sunday 27 December**: Heat stress: stop moderate work in the sun 12-13 h. Rain 0 mm (59 %); concrete 5 h go.
+- **Monday 28 December**: Storms possible from 15:00: do exposed work in the morning. Rain 1 mm (55 %); concrete 5 h go.
 - **Tuesday 29 December**: Some limits today: check your trade below. Rain 0 mm (29 %); concrete 8 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

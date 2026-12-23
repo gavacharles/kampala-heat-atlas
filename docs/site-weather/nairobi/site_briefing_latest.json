@@ -2,7 +2,7 @@
  "site": "Nairobi",
  "lat": -1.2864,
  "lon": 36.8172,
- "issued": "2026-12-23 05:33",
+ "issued": "2026-12-23 06:42",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -330,7 +330,7 @@
    ],
    "facts": {
     "rain_mm": 0.4,
-    "rain_chance": 29,
+    "rain_chance": 25,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.7,
@@ -449,9 +449,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-09 h only",
-     "go_hours": 1,
-     "windows": "08-09 h",
+     "label": "go 08-10 h only",
+     "go_hours": 2,
+     "windows": "08-10 h",
      "causes": [
       "rain",
       "fast drying",
@@ -465,11 +465,11 @@
       ],
       [
        9,
-       1
+       0
       ],
       [
        10,
-       2
+       1
       ],
       [
        11,
@@ -684,7 +684,7 @@
    ],
    "facts": {
     "rain_mm": 4.6,
-    "rain_chance": 85,
+    "rain_chance": 98,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 22.6,
@@ -692,7 +692,7 @@
     "go_hours": {
      "asphalt": 0,
      "coatings": 0,
-     "concrete": 1,
+     "concrete": 2,
      "crane": 4,
      "height": 1,
      "earthworks": 4,
@@ -1037,7 +1037,7 @@
    ],
    "facts": {
     "rain_mm": 7.2,
-    "rain_chance": 80,
+    "rain_chance": 86,
     "storm": "likely",
     "storm_from": "14",
     "wbgt_peak": 22.1,
@@ -1056,8 +1056,54 @@
   {
    "date": "2026-12-26",
    "day": "Saturday 26 December",
-   "headline": "Pour concrete 09-10 h; rain limits the rest of the day.",
+   "headline": "Wet day (6 mm): no concrete or asphalt window.",
    "rows": [
+    {
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "STOP",
+     "label": "STOP",
+     "go_hours": 0,
+     "windows": "",
+     "causes": [
+      "rain"
+     ],
+     "action": "No pour window: postpone, or pour under cover.",
+     "hours": [
+      [
+       8,
+       1
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       12,
+       1
+      ],
+      [
+       14,
+       1
+      ],
+      [
+       15,
+       2
+      ],
+      [
+       16,
+       2
+      ]
+     ]
+    },
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
@@ -1144,52 +1190,6 @@
       [
        15,
        1
-      ],
-      [
-       16,
-       2
-      ]
-     ]
-    },
-    {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "LIMITED",
-     "label": "go 09-10 h only",
-     "go_hours": 1,
-     "windows": "09-10 h",
-     "causes": [
-      "rain"
-     ],
-     "action": "Keep covers ready outside this window.",
-     "hours": [
-      [
-       8,
-       1
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       10,
-       2
-      ],
-      [
-       11,
-       1
-      ],
-      [
-       12,
-       1
-      ],
-      [
-       14,
-       1
-      ],
-      [
-       15,
-       2
       ],
       [
        16,
@@ -1388,9 +1388,9 @@
     "wbgt_peak": 22.9,
     "gust_hook_max": 14.3,
     "go_hours": {
+     "concrete": 0,
      "asphalt": 0,
      "coatings": 0,
-     "concrete": 1,
      "height": 5,
      "earthworks": 2,
      "labour": 8,
@@ -1401,7 +1401,7 @@
   {
    "date": "2026-12-27",
    "day": "Sunday 27 December",
-   "headline": "Pour concrete 08-10 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 08-09 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "asphalt",
@@ -1500,9 +1500,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "label": "go 08-09 h only",
+     "go_hours": 1,
+     "windows": "08-09 h",
      "causes": [
       "rain"
      ],
@@ -1514,7 +1514,7 @@
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
@@ -1729,7 +1729,7 @@
    ],
    "facts": {
     "rain_mm": 6.5,
-    "rain_chance": 88,
+    "rain_chance": 82,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.7,
@@ -1737,7 +1737,7 @@
     "go_hours": {
      "asphalt": 0,
      "coatings": 0,
-     "concrete": 2,
+     "concrete": 1,
      "height": 2,
      "earthworks": 3,
      "labour": 8,
@@ -2076,7 +2076,7 @@
    ],
    "facts": {
     "rain_mm": 3.3,
-    "rain_chance": 80,
+    "rain_chance": 78,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 21.9,
@@ -2421,7 +2421,7 @@
    ],
    "facts": {
     "rain_mm": 1.6,
-    "rain_chance": 57,
+    "rain_chance": 58,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 21.5,

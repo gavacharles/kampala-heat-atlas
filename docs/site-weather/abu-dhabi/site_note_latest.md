@@ -1,6 +1,6 @@
 # Site note · Abu Dhabi
 
-Issued Wednesday 23 December 2026, 06:33 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 23 December 2026, 07:42 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 23 December
 
@@ -14,7 +14,7 @@ Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 20.9 °C · gusts 12 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 41 %) · storms low · WBGT peak 21.0 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 22 %) · storms low · WBGT peak 21.0 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — go 10-12 h, 13-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.

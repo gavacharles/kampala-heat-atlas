@@ -1,6 +1,6 @@
 # Site note · Abuja
 
-Issued Wednesday 23 December 2026, 03:33 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Wednesday 23 December 2026, 04:42 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Wednesday 23 December
 
@@ -28,7 +28,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 27.1 °C · gusts 8 m/s 
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 12 %) · storms low · WBGT peak 28.5 °C · gusts 9 m/s at hook height
+Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 28.5 °C · gusts 9 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 12-13 h, 14-16 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
