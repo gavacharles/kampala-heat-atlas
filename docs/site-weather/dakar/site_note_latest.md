@@ -1,6 +1,6 @@
 # Site note · Dakar
 
-Issued Thursday 24 December 2026, 02:30 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 24 December 2026, 03:43 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 24 December
 
@@ -35,7 +35,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.0 °C · gusts 12 m/s
 
 - **Sunday 27 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
 - **Monday 28 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
-- **Tuesday 29 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
+- **Tuesday 29 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 2 h go.
 - **Wednesday 30 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 3 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

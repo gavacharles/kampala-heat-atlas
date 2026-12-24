@@ -1,12 +1,12 @@
 # Site note · Abu Dhabi
 
-Issued Thursday 24 December 2026, 06:30 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 24 December 2026, 07:42 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 24 December
 
 **Pour concrete 13-17 h; rain limits the rest of the day.**
 
-Rain 2 mm (chance up to 59 %) · storms low · WBGT peak 21.7 °C · gusts 11 m/s at hook height
+Rain 2 mm (chance up to 57 %) · storms low · WBGT peak 21.7 °C · gusts 11 m/s at hook height
 
 - **Concrete pour — go 09-12 h, 13-17 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 13-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.

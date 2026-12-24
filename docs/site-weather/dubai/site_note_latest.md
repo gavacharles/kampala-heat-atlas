@@ -1,12 +1,12 @@
 # Site note · Dubai
 
-Issued Thursday 24 December 2026, 06:30 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 24 December 2026, 07:42 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 24 December
 
 **Good working day: no weather limits on any trade.**
 
-Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 21.1 °C · gusts 8 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 21.1 °C · gusts 8 m/s at hook height
 
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
 - Dust: PM2.5 up to 68 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.

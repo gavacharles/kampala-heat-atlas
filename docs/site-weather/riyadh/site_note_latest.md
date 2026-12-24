@@ -1,6 +1,6 @@
 # Site note · Riyadh
 
-Issued Thursday 24 December 2026, 05:30 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 24 December 2026, 06:42 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 24 December
 
@@ -41,7 +41,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 13.5 °C · gusts 9 m/s 
 ## Outlook
 
 - **Sunday 27 December**: Pour concrete 08-12 h; cold limits the rest of the day. Rain 0 mm (0 %); concrete 8 h go.
-- **Monday 28 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 7 h go.
+- **Monday 28 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 7 h go.
 - **Tuesday 29 December**: Good working day: no weather limits on any trade. Rain 0 mm (2 %); concrete 9 h go.
 - **Wednesday 30 December**: Some limits today: check your trade below. Rain 2 mm (10 %); concrete 9 h go.
 
