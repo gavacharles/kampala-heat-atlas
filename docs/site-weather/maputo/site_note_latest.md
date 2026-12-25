@@ -1,12 +1,12 @@
 # Site note · Maputo
 
-Issued Friday 25 December 2026, 04:30 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 25 December 2026, 05:43 (Africa/Maputo). Site -25.9692, 32.5732. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 25 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 24 %) · storms low · WBGT peak 23.8 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 41 %) · storms low · WBGT peak 23.8 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — go 08-13 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **No weather limits:** Outdoor labour, Concrete pour, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -26,7 +26,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 27.7 °C · gusts 12 m/s
 
 **Heat stress: stop moderate work in the sun 14-16 h.**
 
-Rain 0 mm (chance up to 14 %) · storms low · WBGT peak 31.5 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 17 %) · storms low · WBGT peak 31.5 °C · gusts 12 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 11-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-09 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -35,9 +35,9 @@ Rain 0 mm (chance up to 14 %) · storms low · WBGT peak 31.5 °C · gusts 12 m/
 
 ## Outlook
 
-- **Monday 28 December**: Some limits today: check your trade below. Rain 1 mm (16 %); concrete 8 h go.
-- **Tuesday 29 December**: Heat stress: stop moderate work in the sun 14-16 h. Rain 0 mm (4 %); concrete 1 h go.
-- **Wednesday 30 December**: Heat stress: stop moderate work in the sun 09-13 h. Rain 0 mm (4 %); concrete 5 h go.
+- **Monday 28 December**: Some limits today: check your trade below. Rain 1 mm (13 %); concrete 8 h go.
+- **Tuesday 29 December**: Heat stress: stop moderate work in the sun 14-16 h. Rain 0 mm (8 %); concrete 1 h go.
+- **Wednesday 30 December**: Heat stress: stop moderate work in the sun 09-13 h. Rain 0 mm (7 %); concrete 5 h go.
 - **Thursday 31 December**: Heat stress: stop moderate work in the sun 09-13 h. Rain 10 mm (28 %); concrete 0 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

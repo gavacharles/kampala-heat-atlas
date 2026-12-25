@@ -2,7 +2,7 @@
  "site": "Jinja",
  "lat": 0.4244,
  "lon": 33.2042,
- "issued": "2026-12-25 05:29",
+ "issued": "2026-12-25 06:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -334,7 +334,7 @@
    ],
    "facts": {
     "rain_mm": 11.8,
-    "rain_chance": 92,
+    "rain_chance": 99,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.3,
@@ -353,55 +353,8 @@
   {
    "date": "2026-12-26",
    "day": "Saturday 26 December",
-   "headline": "Wet day (3 mm): no concrete or asphalt window.",
+   "headline": "Storms possible from 11:00: do exposed work in the morning.",
    "rows": [
-    {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "rain",
-      "storms"
-     ],
-     "action": "No pour window: postpone, or pour under cover.",
-     "hours": [
-      [
-       8,
-       1
-      ],
-      [
-       9,
-       2
-      ],
-      [
-       10,
-       2
-      ],
-      [
-       11,
-       2
-      ],
-      [
-       12,
-       2
-      ],
-      [
-       14,
-       2
-      ],
-      [
-       15,
-       2
-      ],
-      [
-       16,
-       2
-      ]
-     ]
-    },
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
@@ -425,7 +378,7 @@
       ],
       [
        10,
-       2
+       1
       ],
       [
        11,
@@ -497,12 +450,59 @@
      ]
     },
     {
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "LIMITED",
+     "label": "go 08-09 h only",
+     "go_hours": 1,
+     "windows": "08-09 h",
+     "causes": [
+      "rain",
+      "storms"
+     ],
+     "action": "Keep covers ready outside this window.",
+     "hours": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       14,
+       2
+      ],
+      [
+       15,
+       2
+      ],
+      [
+       16,
+       2
+      ]
+     ]
+    },
+    {
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
       "storms"
      ],
@@ -518,7 +518,7 @@
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -546,9 +546,9 @@
      "key": "height",
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
       "storms",
       "rain"
@@ -565,7 +565,7 @@
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -683,17 +683,17 @@
    "extras": [],
    "facts": {
     "rain_mm": 3.3,
-    "rain_chance": 95,
+    "rain_chance": 88,
     "storm": "possible",
-    "storm_from": "10",
+    "storm_from": "11",
     "wbgt_peak": 25.2,
     "gust_hook_max": 10.6,
     "go_hours": {
-     "concrete": 0,
      "asphalt": 0,
      "coatings": 0,
-     "crane": 2,
-     "height": 2,
+     "concrete": 1,
+     "crane": 3,
+     "height": 3,
      "earthworks": 5,
      "labour": 8
     }
@@ -743,11 +743,11 @@
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
-       2
+       1
       ]
      ]
     },
@@ -790,7 +790,7 @@
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
@@ -1035,7 +1035,7 @@
    ],
    "facts": {
     "rain_mm": 15.4,
-    "rain_chance": 84,
+    "rain_chance": 80,
     "storm": "possible",
     "storm_from": "11",
     "wbgt_peak": 24.9,
@@ -1138,15 +1138,15 @@
       ],
       [
        14,
-       1
+       2
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -1387,7 +1387,7 @@
    ],
    "facts": {
     "rain_mm": 4.5,
-    "rain_chance": 74,
+    "rain_chance": 83,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 25.5,
@@ -1732,7 +1732,7 @@
    ],
    "facts": {
     "rain_mm": 1.2,
-    "rain_chance": 25,
+    "rain_chance": 37,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.8,
@@ -2069,7 +2069,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 16,
+    "rain_chance": 33,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.1,

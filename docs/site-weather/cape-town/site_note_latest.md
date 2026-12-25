@@ -1,6 +1,6 @@
 # Site note · Cape Town
 
-Issued Friday 25 December 2026, 04:29 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 25 December 2026, 05:43 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 25 December
 
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.7 °C · gusts 14 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 21.8 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 21.8 °C · gusts 16 m/s at hook height
 
 - **Crane lifts — go 07-11 h, 13-17 h only.** Limited by wind. Check the anemometer before each lift.
 - **Work at height — go 07-08 h only.** Limited by wind. Clear roofs and scaffolds before storms.
@@ -30,7 +30,7 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 21.8 °C · gusts 16 m/s
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.5 °C · gusts 17 m/s at hook height
+Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 24.5 °C · gusts 17 m/s at hook height
 
 - **Concrete pour — go 07-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 07-09 h, 11-12 h, 13-14 h only.** Limited by wind. Check the anemometer before each lift.
@@ -42,9 +42,9 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 24.5 °C · gusts 17 m/s
 
 ## Outlook
 
-- **Monday 28 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 2 mm (50 %); concrete 4 h go.
+- **Monday 28 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 2 mm (42 %); concrete 4 h go.
 - **Tuesday 29 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 1 mm (41 %); concrete 7 h go.
-- **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (35 %); concrete 9 h go.
+- **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (26 %); concrete 9 h go.
 - **Thursday 31 December**: Some limits today: check your trade below. Rain 1 mm (33 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

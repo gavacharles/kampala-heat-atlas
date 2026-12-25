@@ -1,6 +1,6 @@
 # Site note · Accra
 
-Issued Friday 25 December 2026, 02:29 (Africa/Accra). Site 5.6037, -0.1870. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 25 December 2026, 03:43 (Africa/Accra). Site 5.6037, -0.1870. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 25 December
 
@@ -18,9 +18,9 @@ Rain 2 mm (chance up to 65 %) · storms possible · WBGT peak 30.4 °C · gusts 
 
 ## Saturday 26 December
 
-**Storms possible from 14:00: do exposed work in the morning.**
+**Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
 
-Rain 1 mm (chance up to 88 %) · storms possible · WBGT peak 30.9 °C · gusts 13 m/s at hook height
+Rain 1 mm (chance up to 92 %) · storms likely · WBGT peak 30.9 °C · gusts 13 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -34,7 +34,7 @@ Rain 1 mm (chance up to 88 %) · storms possible · WBGT peak 30.9 °C · gusts 
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 45 %) · storms low · WBGT peak 30.0 °C · gusts 15 m/s at hook height
+Rain 0 mm (chance up to 47 %) · storms low · WBGT peak 30.0 °C · gusts 15 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 10-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -46,9 +46,9 @@ Rain 0 mm (chance up to 45 %) · storms low · WBGT peak 30.0 °C · gusts 15 m/
 
 ## Outlook
 
-- **Monday 28 December**: Storms possible from 15:00: do exposed work in the morning. Rain 1 mm (51 %); concrete 5 h go.
-- **Tuesday 29 December**: Storms possible from 15:00: do exposed work in the morning. Rain 3 mm (61 %); concrete 5 h go.
-- **Wednesday 30 December**: Some limits today: check your trade below. Rain 1 mm (31 %); concrete 8 h go.
+- **Monday 28 December**: Storms possible from 15:00: do exposed work in the morning. Rain 1 mm (56 %); concrete 4 h go.
+- **Tuesday 29 December**: Storms possible from 14:00: do exposed work in the morning. Rain 3 mm (67 %); concrete 4 h go.
+- **Wednesday 30 December**: Some limits today: check your trade below. Rain 1 mm (41 %); concrete 8 h go.
 - **Thursday 31 December**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 1 mm (39 %); concrete 7 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

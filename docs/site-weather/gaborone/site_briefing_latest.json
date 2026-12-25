@@ -2,7 +2,7 @@
  "site": "Gaborone",
  "lat": -24.6282,
  "lon": 25.9231,
- "issued": "2026-12-25 04:30",
+ "issued": "2026-12-25 05:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -330,7 +330,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 5,
+    "rain_chance": 36,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.3,
@@ -1345,7 +1345,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 1.5,
-    "rain_chance": 26,
+    "rain_chance": 51,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.3,
@@ -1690,7 +1690,7 @@
    ],
    "facts": {
     "rain_mm": 17.4,
-    "rain_chance": 27,
+    "rain_chance": 48,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.6,
@@ -1709,7 +1709,7 @@
   {
    "date": "2026-12-30",
    "day": "Wednesday 30 December",
-   "headline": "Some limits today: check your trade below.",
+   "headline": "Pour concrete 08-13 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "labour",
@@ -1746,6 +1746,52 @@
       [
        14,
        1
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       16,
+       1
+      ]
+     ]
+    },
+    {
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "LIMITED",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
+     "causes": [
+      "rain"
+     ],
+     "action": "Keep covers ready outside this window.",
+     "hours": [
+      [
+       8,
+       0
+      ],
+      [
+       9,
+       0
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       11,
+       0
+      ],
+      [
+       12,
+       0
+      ],
+      [
+       14,
+       0
       ],
       [
        15,
@@ -1896,50 +1942,6 @@
      ]
     },
     {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "GO",
-     "label": "no limits",
-     "go_hours": 8,
-     "windows": "08-13 h, 14-17 h",
-     "causes": [],
-     "action": "No weather limits.",
-     "hours": [
-      [
-       8,
-       0
-      ],
-      [
-       9,
-       0
-      ],
-      [
-       10,
-       0
-      ],
-      [
-       11,
-       0
-      ],
-      [
-       12,
-       0
-      ],
-      [
-       14,
-       0
-      ],
-      [
-       15,
-       0
-      ],
-      [
-       16,
-       0
-      ]
-     ]
-    },
-    {
      "key": "crane",
      "trade": "Crane lifts",
      "status": "GO",
@@ -2033,17 +2035,17 @@
    ],
    "facts": {
     "rain_mm": 1.5,
-    "rain_chance": 54,
+    "rain_chance": 51,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 30.7,
     "gust_hook_max": 12.8,
     "go_hours": {
      "labour": 1,
+     "concrete": 6,
      "asphalt": 4,
      "height": 6,
      "coatings": 6,
-     "concrete": 8,
      "crane": 8,
      "earthworks": 8
     }

@@ -2,7 +2,7 @@
  "site": "Dar es Salaam",
  "lat": -6.7924,
  "lon": 39.2083,
- "issued": "2026-12-25 05:29",
+ "issued": "2026-12-25 06:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -201,9 +201,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 16-17 h only",
-     "go_hours": 1,
-     "windows": "16-17 h",
+     "label": "go 15-17 h only",
+     "go_hours": 2,
+     "windows": "15-17 h",
      "causes": [
       "rain",
       "storms"
@@ -236,7 +236,7 @@
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
@@ -248,9 +248,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 11-13 h, 16-17 h only",
-     "go_hours": 3,
-     "windows": "11-13 h, 16-17 h",
+     "label": "go 11-13 h, 15-17 h only",
+     "go_hours": 4,
+     "windows": "11-13 h, 15-17 h",
      "causes": [
       "storms"
      ],
@@ -282,7 +282,7 @@
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
@@ -294,12 +294,12 @@
      "key": "height",
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 16-17 h only",
-     "go_hours": 1,
-     "windows": "16-17 h",
+     "label": "go 15-17 h only",
+     "go_hours": 2,
+     "windows": "15-17 h",
      "causes": [
-      "storms",
-      "rain"
+      "rain",
+      "storms"
      ],
      "action": "Clear roofs and scaffolds before storms.",
      "hours": [
@@ -329,7 +329,7 @@
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
@@ -343,7 +343,7 @@
    ],
    "facts": {
     "rain_mm": 11.6,
-    "rain_chance": 96,
+    "rain_chance": 94,
     "storm": "likely",
     "storm_from": "08",
     "wbgt_peak": 29.1,
@@ -353,9 +353,9 @@
      "coatings": 0,
      "earthworks": 0,
      "labour": 3,
-     "concrete": 1,
-     "crane": 3,
-     "height": 1
+     "concrete": 2,
+     "crane": 4,
+     "height": 2
     }
    }
   },
@@ -403,11 +403,11 @@
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -697,7 +697,7 @@
    ],
    "facts": {
     "rain_mm": 16.4,
-    "rain_chance": 92,
+    "rain_chance": 96,
     "storm": "likely",
     "storm_from": "11",
     "wbgt_peak": 29.5,
@@ -761,7 +761,7 @@
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -1051,7 +1051,7 @@
    ],
    "facts": {
     "rain_mm": 11.7,
-    "rain_chance": 87,
+    "rain_chance": 97,
     "storm": "possible",
     "storm_from": "12",
     "wbgt_peak": 29.4,
@@ -1403,7 +1403,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 9.4,
-    "rain_chance": 85,
+    "rain_chance": 92,
     "storm": "likely",
     "storm_from": "08",
     "wbgt_peak": 29.9,
@@ -1746,7 +1746,7 @@
    ],
    "facts": {
     "rain_mm": 4.0,
-    "rain_chance": 61,
+    "rain_chance": 59,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 29.8,
@@ -2090,7 +2090,7 @@
    ],
    "facts": {
     "rain_mm": 1.5,
-    "rain_chance": 41,
+    "rain_chance": 49,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 30.0,

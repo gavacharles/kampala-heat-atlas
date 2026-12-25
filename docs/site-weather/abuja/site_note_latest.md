@@ -1,12 +1,12 @@
 # Site note · Abuja
 
-Issued Friday 25 December 2026, 03:29 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 25 December 2026, 04:43 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 25 December
 
 **Pour concrete 08-13 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 27 %) · storms low · WBGT peak 29.1 °C · gusts 7 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 29.1 °C · gusts 7 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 12-13 h, 14-17 h: at the peak, 30 min work / 30 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-13 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -18,7 +18,7 @@ Rain 0 mm (chance up to 27 %) · storms low · WBGT peak 29.1 °C · gusts 7 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 28.4 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 28.4 °C · gusts 10 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 14-15 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.
@@ -39,8 +39,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.0 °C · gusts 7 m/s 
 
 ## Outlook
 
-- **Monday 28 December**: Some limits today: check your trade below. Rain 0 mm (1 %); concrete 0 h go.
-- **Tuesday 29 December**: Some limits today: check your trade below. Rain 0 mm (2 %); concrete 0 h go.
+- **Monday 28 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
+- **Tuesday 29 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 
