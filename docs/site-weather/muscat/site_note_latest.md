@@ -1,6 +1,6 @@
 # Site note · Muscat
 
-Issued Saturday 26 December 2026, 06:33 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 26 December 2026, 07:43 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 26 December
 
@@ -34,7 +34,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.2 °C · gusts 11 m/s
 
 - **Tuesday 29 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
 - **Wednesday 30 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 7 h go.
-- **Thursday 31 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
+- **Thursday 31 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 5 h go.
 - **Friday 01 January**: Good working day: no weather limits on any trade. Rain 0 mm (4 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

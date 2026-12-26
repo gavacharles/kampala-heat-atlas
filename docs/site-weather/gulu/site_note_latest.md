@@ -1,6 +1,6 @@
 # Site note · Gulu
 
-Issued Saturday 26 December 2026, 05:33 (Africa/Kampala). Site 2.7724, 32.2881. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Saturday 26 December 2026, 06:43 (Africa/Kampala). Site 2.7724, 32.2881. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Saturday 26 December
 
@@ -29,7 +29,7 @@ Rain 2 mm (chance up to 80 %) · storms low · WBGT peak 27.3 °C · gusts 12 m/
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 2 mm (chance up to 36 %) · storms low · WBGT peak 27.3 °C · gusts 10 m/s at hook height
+Rain 2 mm (chance up to 47 %) · storms low · WBGT peak 27.3 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 08-12 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-12 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -40,9 +40,9 @@ Rain 2 mm (chance up to 36 %) · storms low · WBGT peak 27.3 °C · gusts 10 m/
 
 ## Outlook
 
-- **Tuesday 29 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 2 h go.
+- **Tuesday 29 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (8 %); concrete 2 h go.
 - **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (2 %); concrete 0 h go.
-- **Thursday 31 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (32 %); concrete 1 h go.
+- **Thursday 31 December**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 0 mm (24 %); concrete 1 h go.
 - **Friday 01 January**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 2 mm (44 %); concrete 2 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

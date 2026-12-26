@@ -1,12 +1,12 @@
 # Site note · Abuja
 
-Issued Saturday 26 December 2026, 03:32 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Saturday 26 December 2026, 04:43 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Saturday 26 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 28.2 °C · gusts 9 m/s at hook height
+Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 28.2 °C · gusts 9 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 14-15 h: at the peak, 45 min work / 15 min rest each hour. Water every 20 min, shade for breaks.
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.
@@ -29,7 +29,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.4 °C · gusts 9 m/s 
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 1 %) · storms low · WBGT peak 26.5 °C · gusts 8 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.5 °C · gusts 8 m/s at hook height
 
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -38,7 +38,7 @@ Rain 0 mm (chance up to 1 %) · storms low · WBGT peak 26.5 °C · gusts 8 m/s 
 
 ## Outlook
 
-- **Tuesday 29 December**: Some limits today: check your trade below. Rain 0 mm (2 %); concrete 0 h go.
+- **Tuesday 29 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 - **Friday 01 January**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 4 h go.

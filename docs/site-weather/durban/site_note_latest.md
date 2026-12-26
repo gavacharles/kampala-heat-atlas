@@ -1,6 +1,6 @@
 # Site note · Durban
 
-Issued Saturday 26 December 2026, 04:32 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 26 December 2026, 05:43 (Africa/Johannesburg). Site -29.8587, 31.0218. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 26 December
 
@@ -19,7 +19,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 28.8 °C · gusts 13 m/s
 
 **Pour concrete 07-08 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 25.5 °C · gusts 19 m/s at hook height
+Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 25.5 °C · gusts 19 m/s at hook height
 
 - **Concrete pour — go 07-08 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 07-09 h only.** Limited by wind. Check the anemometer before each lift.
@@ -31,7 +31,7 @@ Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 25.5 °C · gusts 19 m/
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 9 %) · storms low · WBGT peak 25.2 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 25.2 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 07-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 07-12 h only.** Limited by wind. Check the anemometer before each lift.
@@ -40,7 +40,7 @@ Rain 0 mm (chance up to 9 %) · storms low · WBGT peak 25.2 °C · gusts 16 m/s
 
 ## Outlook
 
-- **Tuesday 29 December**: Heat stress: stop moderate work in the sun 10-12 h. Rain 0 mm (2 %); concrete 3 h go.
+- **Tuesday 29 December**: Heat stress: stop moderate work in the sun 10-12 h. Rain 0 mm (8 %); concrete 3 h go.
 - **Wednesday 30 December**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 5 h go.
 - **Thursday 31 December**: Heat stress: stop moderate work in the sun 13-17 h. Rain 4 mm (42 %); concrete 3 h go.
 - **Friday 01 January**: Pour concrete 07-12 h; rain limits the rest of the day. Rain 9 mm (73 %); concrete 6 h go.

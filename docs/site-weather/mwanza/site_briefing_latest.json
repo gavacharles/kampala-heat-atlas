@@ -2,13 +2,13 @@
  "site": "Mwanza",
  "lat": -2.5164,
  "lon": 32.9175,
- "issued": "2026-12-26 05:33",
+ "issued": "2026-12-26 06:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
    "date": "2026-12-26",
    "day": "Saturday 26 December",
-   "headline": "Storms possible from 14:00: do exposed work in the morning.",
+   "headline": "Storms likely from 15:00: finish lifts, roof and asphalt work before then.",
    "rows": [
     {
      "key": "concrete",
@@ -45,7 +45,7 @@
       ],
       [
        14,
-       1
+       2
       ],
       [
        15,
@@ -142,7 +142,7 @@
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
@@ -340,9 +340,9 @@
    ],
    "facts": {
     "rain_mm": 3.4,
-    "rain_chance": 82,
-    "storm": "possible",
-    "storm_from": "14",
+    "rain_chance": 79,
+    "storm": "likely",
+    "storm_from": "15",
     "wbgt_peak": 26.9,
     "gust_hook_max": 9.9,
     "go_hours": {
@@ -359,55 +359,8 @@
   {
    "date": "2026-12-27",
    "day": "Sunday 27 December",
-   "headline": "Storms possible from 14:00: do exposed work in the morning.",
+   "headline": "Storms possible from 15:00: do exposed work in the morning.",
    "rows": [
-    {
-     "key": "coatings",
-     "trade": "Painting & coatings",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "rain",
-      "humidity or dew"
-     ],
-     "action": "Too humid or wet for painting and coatings.",
-     "hours": [
-      [
-       8,
-       2
-      ],
-      [
-       9,
-       2
-      ],
-      [
-       10,
-       2
-      ],
-      [
-       11,
-       2
-      ],
-      [
-       12,
-       2
-      ],
-      [
-       14,
-       1
-      ],
-      [
-       15,
-       1
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
     {
      "key": "earthworks",
      "trade": "Earthworks",
@@ -459,9 +412,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
       "rain",
       "storms"
@@ -486,7 +439,7 @@
       ],
       [
        12,
-       1
+       0
       ],
       [
        14,
@@ -553,9 +506,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
       "storms"
      ],
@@ -583,7 +536,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -599,9 +552,9 @@
      "key": "height",
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 08-10 h only",
-     "go_hours": 2,
-     "windows": "08-10 h",
+     "label": "go 08-10 h, 14-15 h only",
+     "go_hours": 3,
+     "windows": "08-10 h, 14-15 h",
      "causes": [
       "rain",
       "storms"
@@ -630,7 +583,54 @@
       ],
       [
        14,
+       0
+      ],
+      [
+       15,
        1
+      ],
+      [
+       16,
+       1
+      ]
+     ]
+    },
+    {
+     "key": "coatings",
+     "trade": "Painting & coatings",
+     "status": "LIMITED",
+     "label": "go 14-15 h only",
+     "go_hours": 1,
+     "windows": "14-15 h",
+     "causes": [
+      "humidity or dew",
+      "rain"
+     ],
+     "action": "Check the surface is 3 \u00b0C above dew point.",
+     "hours": [
+      [
+       8,
+       2
+      ],
+      [
+       9,
+       2
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       11,
+       2
+      ],
+      [
+       12,
+       2
+      ],
+      [
+       14,
+       0
       ],
       [
        15,
@@ -692,18 +692,18 @@
    ],
    "facts": {
     "rain_mm": 16.4,
-    "rain_chance": 87,
+    "rain_chance": 84,
     "storm": "possible",
-    "storm_from": "14",
+    "storm_from": "15",
     "wbgt_peak": 26.2,
     "gust_hook_max": 11.6,
     "go_hours": {
-     "coatings": 0,
      "earthworks": 0,
-     "concrete": 4,
+     "concrete": 5,
      "asphalt": 2,
-     "crane": 5,
-     "height": 2,
+     "crane": 6,
+     "height": 3,
+     "coatings": 1,
      "labour": 8
     }
    }
@@ -1036,7 +1036,7 @@
    ],
    "facts": {
     "rain_mm": 10.0,
-    "rain_chance": 69,
+    "rain_chance": 61,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.7,
@@ -1375,7 +1375,7 @@
    ],
    "facts": {
     "rain_mm": 5.9,
-    "rain_chance": 63,
+    "rain_chance": 67,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.7,
@@ -1710,7 +1710,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 8,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.8,
@@ -2045,7 +2045,7 @@
    ],
    "facts": {
     "rain_mm": 1.8,
-    "rain_chance": 27,
+    "rain_chance": 29,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.2,

@@ -1,12 +1,12 @@
 # Site note · Dar es Salaam
 
-Issued Saturday 26 December 2026, 05:32 (Africa/Dar_es_Salaam). Site -6.7924, 39.2083. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Saturday 26 December 2026, 06:42 (Africa/Dar_es_Salaam). Site -6.7924, 39.2083. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Saturday 26 December
 
 **Storms likely from 12:00: finish lifts, roof and asphalt work before then.**
 
-Rain 14 mm (chance up to 96 %) · storms likely · WBGT peak 28.4 °C · gusts 9 m/s at hook height
+Rain 14 mm (chance up to 98 %) · storms likely · WBGT peak 28.4 °C · gusts 9 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -21,7 +21,7 @@ Rain 14 mm (chance up to 96 %) · storms likely · WBGT peak 28.4 °C · gusts 9
 
 **Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
 
-Rain 24 mm (chance up to 88 %) · storms likely · WBGT peak 31.4 °C · gusts 10 m/s at hook height
+Rain 24 mm (chance up to 95 %) · storms likely · WBGT peak 31.4 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -36,7 +36,7 @@ Rain 24 mm (chance up to 88 %) · storms likely · WBGT peak 31.4 °C · gusts 1
 
 **Wet day (15 mm): no concrete or asphalt window.**
 
-Rain 15 mm (chance up to 92 %) · storms possible · WBGT peak 29.8 °C · gusts 10 m/s at hook height
+Rain 15 mm (chance up to 85 %) · storms possible · WBGT peak 29.8 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -48,9 +48,9 @@ Rain 15 mm (chance up to 92 %) · storms possible · WBGT peak 29.8 °C · gusts
 
 ## Outlook
 
-- **Tuesday 29 December**: Storms possible from 08:00: do exposed work in the morning. Rain 6 mm (64 %); concrete 3 h go.
+- **Tuesday 29 December**: Storms possible from 08:00: do exposed work in the morning. Rain 6 mm (74 %); concrete 3 h go.
 - **Wednesday 30 December**: Storms possible from 08:00: do exposed work in the morning. Rain 2 mm (63 %); concrete 1 h go.
-- **Thursday 31 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 13 mm (85 %); concrete 0 h go.
+- **Thursday 31 December**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 13 mm (75 %); concrete 0 h go.
 - **Friday 01 January**: Storms likely from 11:00: finish lifts, roof and asphalt work before then. Rain 4 mm (85 %); concrete 0 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

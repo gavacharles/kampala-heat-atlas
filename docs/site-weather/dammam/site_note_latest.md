@@ -1,6 +1,6 @@
 # Site note · Dammam
 
-Issued Saturday 26 December 2026, 05:33 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 26 December 2026, 06:43 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 26 December
 
@@ -41,7 +41,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.9 °C · gusts 10 m/s
 ## Outlook
 
 - **Tuesday 29 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 6 h go.
-- **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (5 %); concrete 9 h go.
+- **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (3 %); concrete 9 h go.
 - **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (11 %); concrete 9 h go.
 - **Friday 01 January**: Pour concrete 07-10 h; rain limits the rest of the day. Rain 4 mm (34 %); concrete 4 h go.
 
