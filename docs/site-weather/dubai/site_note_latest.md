@@ -1,6 +1,6 @@
 # Site note · Dubai
 
-Issued Sunday 27 December 2026, 06:30 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 27 December 2026, 07:42 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 27 December
 
@@ -35,8 +35,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.6 °C · gusts 5 m/s 
 
 ## Outlook
 
-- **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (3 %); concrete 9 h go.
-- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (1 %); concrete 9 h go.
+- **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
+- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (4 %); concrete 9 h go.
 - **Friday 01 January**: Pour concrete 07-12 h; rain limits the rest of the day. Rain 6 mm (24 %); concrete 6 h go.
 - **Saturday 02 January**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 2 mm (37 %); concrete 4 h go.
 

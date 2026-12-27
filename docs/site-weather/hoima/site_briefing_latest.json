@@ -2,13 +2,13 @@
  "site": "Hoima",
  "lat": 1.4331,
  "lon": 31.3524,
- "issued": "2026-12-27 05:30",
+ "issued": "2026-12-27 06:42",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
    "date": "2026-12-27",
    "day": "Sunday 27 December",
-   "headline": "Pour concrete 09-13 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 11-13 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "asphalt",
@@ -107,9 +107,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 09-13 h only",
-     "go_hours": 4,
-     "windows": "09-13 h",
+     "label": "go 11-13 h only",
+     "go_hours": 2,
+     "windows": "11-13 h",
      "causes": [
       "rain"
      ],
@@ -121,11 +121,11 @@
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
-       0
+       1
       ],
       [
        11,
@@ -334,7 +334,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 12.4,
-    "rain_chance": 70,
+    "rain_chance": 79,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.7,
@@ -342,7 +342,7 @@
     "go_hours": {
      "asphalt": 0,
      "earthworks": 0,
-     "concrete": 4,
+     "concrete": 2,
      "height": 7,
      "coatings": 1,
      "labour": 8,
@@ -359,9 +359,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 09-13 h only",
+     "go_hours": 4,
+     "windows": "09-13 h",
      "causes": [
       "rain",
       "storms"
@@ -370,7 +370,7 @@
      "hours": [
       [
        8,
-       0
+       1
       ],
       [
        9,
@@ -680,13 +680,13 @@
    "extras": [],
    "facts": {
     "rain_mm": 2.2,
-    "rain_chance": 73,
+    "rain_chance": 60,
     "storm": "possible",
     "storm_from": "15",
     "wbgt_peak": 27.6,
     "gust_hook_max": 9.7,
     "go_hours": {
-     "concrete": 5,
+     "concrete": 4,
      "asphalt": 1,
      "crane": 6,
      "height": 6,
@@ -737,15 +737,15 @@
       ],
       [
        14,
-       1
+       2
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -1032,7 +1032,7 @@
    ],
    "facts": {
     "rain_mm": 1.1,
-    "rain_chance": 65,
+    "rain_chance": 84,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 27.6,
@@ -1375,7 +1375,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 7,
+    "rain_chance": 14,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.8,
@@ -1716,7 +1716,7 @@
    ],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 30,
+    "rain_chance": 33,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.5,
@@ -2055,7 +2055,7 @@
    ],
    "facts": {
     "rain_mm": 0.6,
-    "rain_chance": 35,
+    "rain_chance": 47,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.5,

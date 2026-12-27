@@ -1,6 +1,6 @@
 # Site note · Riyadh
 
-Issued Sunday 27 December 2026, 05:30 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 27 December 2026, 06:42 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 27 December
 
@@ -27,7 +27,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 17.5 °C · gusts 10 m/s
 
 **Good working day: no weather limits on any trade.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.2 °C · gusts 8 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 20.2 °C · gusts 8 m/s at hook height
 
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
 - Dust: PM2.5 up to 376 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
@@ -35,9 +35,9 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.2 °C · gusts 8 m/s 
 
 ## Outlook
 
-- **Wednesday 30 December**: Good working day: no weather limits on any trade. Rain 0 mm (17 %); concrete 9 h go.
-- **Thursday 31 December**: Good working day: no weather limits on any trade. Rain 0 mm (7 %); concrete 9 h go.
-- **Friday 01 January**: Good working day: no weather limits on any trade. Rain 0 mm (35 %); concrete 9 h go.
+- **Wednesday 30 December**: Good working day: no weather limits on any trade. Rain 0 mm (10 %); concrete 9 h go.
+- **Thursday 31 December**: Good working day: no weather limits on any trade. Rain 0 mm (16 %); concrete 9 h go.
+- **Friday 01 January**: Good working day: no weather limits on any trade. Rain 0 mm (27 %); concrete 9 h go.
 - **Saturday 02 January**: Good working day: no weather limits on any trade. Rain 0 mm (27 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

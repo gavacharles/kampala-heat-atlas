@@ -1,6 +1,6 @@
 # Site note · Manama
 
-Issued Sunday 27 December 2026, 05:30 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Sunday 27 December 2026, 06:43 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Sunday 27 December
 
@@ -16,7 +16,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.5 °C · gusts 6 m/s 
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.9 °C · gusts 8 m/s at hook height
+Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 19.9 °C · gusts 8 m/s at hook height
 
 - **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -25,7 +25,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.9 °C · gusts 8 m/s 
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 18.7 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 18.7 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -33,8 +33,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 18.7 °C · gusts 10 m/s
 
 ## Outlook
 
-- **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (5 %); concrete 9 h go.
-- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (24 %); concrete 9 h go.
+- **Wednesday 30 December**: Some limits today: check your trade below. Rain 0 mm (8 %); concrete 9 h go.
+- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (43 %); concrete 9 h go.
 - **Friday 01 January**: Pour concrete 07-10 h; rain limits the rest of the day. Rain 3 mm (53 %); concrete 3 h go.
 - **Saturday 02 January**: Some limits today: check your trade below. Rain 0 mm (39 %); concrete 9 h go.
 
