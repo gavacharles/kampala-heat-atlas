@@ -1,6 +1,6 @@
 # Site note · Jinja
 
-Issued Sunday 27 December 2026, 05:23 (Africa/Kampala). Site 0.4244, 33.2042. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 27 December 2026, 05:30 (Africa/Kampala). Site 0.4244, 33.2042. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 27 December
 
