@@ -1,6 +1,6 @@
 # Site note · Hoima
 
-Issued Sunday 27 December 2026, 05:15 (Africa/Kampala). Site 1.4331, 31.3524. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Sunday 27 December 2026, 05:22 (Africa/Kampala). Site 1.4331, 31.3524. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Sunday 27 December
 
