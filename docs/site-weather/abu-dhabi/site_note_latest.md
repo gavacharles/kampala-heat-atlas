@@ -1,16 +1,6 @@
 # Site note · Abu Dhabi
 
-Issued Sunday 27 December 2026, 07:42 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
-
-## Sunday 27 December
-
-**Some limits today: check your trade below.**
-
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.2 °C · gusts 10 m/s at hook height
-
-- **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
-- **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
-- Dust: PM2.5 up to 40 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
+Issued Monday 28 December 2026, 06:16 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 28 December
 
@@ -18,24 +8,37 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.2 °C · gusts 10 m/s
 
 Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.9 °C · gusts 8 m/s at hook height
 
-- **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
+- **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
-- Dust: PM2.5 up to 38 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
+- Dust: PM2.5 up to 36 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
 
 ## Tuesday 29 December
 
-**Good working day: no weather limits on any trade.**
+**Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 22.2 °C · gusts 7 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 21.7 °C · gusts 8 m/s at hook height
 
-- **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
-- Dust: PM2.5 up to 45 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
+- **Concrete pour — go 07-12 h, 14-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
+- **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
+- Dust: PM2.5 up to 42 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
+
+## Wednesday 30 December
+
+**Pour concrete 07-12 h; fast drying limits the rest of the day.**
+
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.3 °C · gusts 10 m/s at hook height
+
+- **Concrete pour — go 07-12 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
+- **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
+- Dust: PM2.5 up to 55 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
 
 ## Outlook
 
-- **Wednesday 30 December**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 6 h go.
-- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (2 %); concrete 9 h go.
-- **Friday 01 January**: Some limits today: check your trade below. Rain 0 mm (19 %); concrete 9 h go.
-- **Saturday 02 January**: Some limits today: check your trade below. Rain 2 mm (18 %); concrete 9 h go.
+- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
+- **Friday 01 January**: Some limits today: check your trade below. Rain 0 mm (7 %); concrete 9 h go.
+- **Saturday 02 January**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (13 %); concrete 3 h go.
+- **Sunday 03 January**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (3 %); concrete 8 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
