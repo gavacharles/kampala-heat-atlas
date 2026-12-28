@@ -2,7 +2,7 @@
  "site": "Nairobi",
  "lat": -1.2864,
  "lon": 36.8172,
- "issued": "2026-12-28 05:30",
+ "issued": "2026-12-28 06:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -338,7 +338,7 @@
    ],
    "facts": {
     "rain_mm": 6.2,
-    "rain_chance": 88,
+    "rain_chance": 80,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.2,
@@ -679,7 +679,7 @@
    ],
    "facts": {
     "rain_mm": 0.5,
-    "rain_chance": 39,
+    "rain_chance": 49,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.6,
@@ -1020,7 +1020,7 @@
    ],
    "facts": {
     "rain_mm": 1.5,
-    "rain_chance": 25,
+    "rain_chance": 27,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.7,
@@ -1367,7 +1367,7 @@
    ],
    "facts": {
     "rain_mm": 4.7,
-    "rain_chance": 39,
+    "rain_chance": 41,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.6,
@@ -1386,7 +1386,7 @@
   {
    "date": "2027-01-01",
    "day": "Friday 01 January",
-   "headline": "Pour concrete 08-13 h; fast drying limits the rest of the day.",
+   "headline": "Pour concrete 08-13 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "asphalt",
@@ -1442,8 +1442,8 @@
      "go_hours": 5,
      "windows": "08-13 h",
      "causes": [
-      "fast drying",
-      "rain"
+      "rain",
+      "fast drying"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -1715,7 +1715,7 @@
    ],
    "facts": {
     "rain_mm": 2.1,
-    "rain_chance": 51,
+    "rain_chance": 65,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.7,
@@ -1834,9 +1834,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-09 h only",
-     "go_hours": 1,
-     "windows": "08-09 h",
+     "label": "go 08-11 h only",
+     "go_hours": 3,
+     "windows": "08-11 h",
      "causes": [
       "rain",
       "storms",
@@ -1850,11 +1850,11 @@
       ],
       [
        9,
-       1
+       0
       ],
       [
        10,
-       1
+       0
       ],
       [
        11,
@@ -1874,7 +1874,7 @@
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -2067,7 +2067,7 @@
    ],
    "facts": {
     "rain_mm": 4.6,
-    "rain_chance": 77,
+    "rain_chance": 75,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 23.5,
@@ -2075,7 +2075,7 @@
     "go_hours": {
      "asphalt": 0,
      "coatings": 0,
-     "concrete": 1,
+     "concrete": 3,
      "crane": 5,
      "height": 2,
      "labour": 8,

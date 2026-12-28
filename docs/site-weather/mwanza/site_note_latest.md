@@ -1,12 +1,12 @@
 # Site note · Mwanza
 
-Issued Monday 28 December 2026, 05:31 (Africa/Dar_es_Salaam). Site -2.5164, 32.9175. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 28 December 2026, 06:44 (Africa/Dar_es_Salaam). Site -2.5164, 32.9175. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 28 December
 
 **Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
 
-Rain 16 mm (chance up to 86 %) · storms likely · WBGT peak 26.4 °C · gusts 9 m/s at hook height
+Rain 16 mm (chance up to 82 %) · storms likely · WBGT peak 26.4 °C · gusts 9 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 17 mm in 24 h.
@@ -21,7 +21,7 @@ Rain 16 mm (chance up to 86 %) · storms likely · WBGT peak 26.4 °C · gusts 9
 
 **Some limits today: check your trade below.**
 
-Rain 5 mm (chance up to 27 %) · storms low · WBGT peak 25.7 °C · gusts 8 m/s at hook height
+Rain 5 mm (chance up to 54 %) · storms low · WBGT peak 25.7 °C · gusts 8 m/s at hook height
 
 - **Asphalt & surfacing — go 08-10 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Crane lifts — go 09-13 h, 14-17 h only.** Limited by poor visibility. Check the anemometer before each lift.
@@ -35,7 +35,7 @@ Rain 5 mm (chance up to 27 %) · storms low · WBGT peak 25.7 °C · gusts 8 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 12 %) · storms low · WBGT peak 26.1 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 26.1 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — go 08-13 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Painting & coatings — go 10-13 h, 14-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -44,9 +44,9 @@ Rain 0 mm (chance up to 12 %) · storms low · WBGT peak 26.1 °C · gusts 10 m/
 
 ## Outlook
 
-- **Thursday 31 December**: Some limits today: check your trade below. Rain 1 mm (28 %); concrete 8 h go.
-- **Friday 01 January**: Storms possible from 16:00: do exposed work in the morning. Rain 5 mm (61 %); concrete 5 h go.
-- **Saturday 02 January**: Storms possible from 16:00: do exposed work in the morning. Rain 5 mm (57 %); concrete 5 h go.
+- **Thursday 31 December**: Some limits today: check your trade below. Rain 1 mm (34 %); concrete 8 h go.
+- **Friday 01 January**: Pour concrete 08-13 h; rain limits the rest of the day. Rain 5 mm (55 %); concrete 6 h go.
+- **Saturday 02 January**: Some limits today: check your trade below. Rain 5 mm (59 %); concrete 8 h go.
 - **Sunday 03 January**: Storms likely from 10:00: finish lifts, roof and asphalt work before then. Rain 14 mm (85 %); concrete 0 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

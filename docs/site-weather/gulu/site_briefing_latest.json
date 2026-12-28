@@ -2,21 +2,21 @@
  "site": "Gulu",
  "lat": 2.7724,
  "lon": 32.2881,
- "issued": "2026-12-28 05:30",
+ "issued": "2026-12-28 06:44",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
    "date": "2026-12-28",
    "day": "Monday 28 December",
-   "headline": "Pour concrete 08-11 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 08-10 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-11 h only",
-     "go_hours": 3,
-     "windows": "08-11 h",
+     "label": "go 08-10 h only",
+     "go_hours": 2,
+     "windows": "08-10 h",
      "causes": [
       "rain",
       "fast drying"
@@ -33,7 +33,7 @@
       ],
       [
        10,
-       0
+       1
       ],
       [
        11,
@@ -49,11 +49,11 @@
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -61,9 +61,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-11 h only",
-     "go_hours": 3,
-     "windows": "08-11 h",
+     "label": "go 08-10 h only",
+     "go_hours": 2,
+     "windows": "08-10 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -79,7 +79,7 @@
       ],
       [
        10,
-       0
+       1
       ],
       [
        11,
@@ -334,14 +334,14 @@
    "extras": [],
    "facts": {
     "rain_mm": 1.5,
-    "rain_chance": 71,
+    "rain_chance": 76,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.4,
     "gust_hook_max": 9.0,
     "go_hours": {
-     "concrete": 3,
-     "asphalt": 3,
+     "concrete": 2,
+     "asphalt": 2,
      "height": 5,
      "coatings": 2,
      "earthworks": 7,
@@ -673,7 +673,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 33,
+    "rain_chance": 38,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.1,
@@ -1347,7 +1347,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 0,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.1,
@@ -1684,7 +1684,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 12,
+    "rain_chance": 20,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.3,
@@ -1756,9 +1756,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-16 h only",
-     "go_hours": 7,
-     "windows": "08-13 h, 14-16 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
       "rain or wet surface"
      ],
@@ -1790,7 +1790,7 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -2024,14 +2024,14 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.9,
-    "rain_chance": 59,
+    "rain_chance": 63,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.8,
     "gust_hook_max": 13.3,
     "go_hours": {
      "concrete": 2,
-     "asphalt": 7,
+     "asphalt": 6,
      "height": 6,
      "labour": 8,
      "crane": 8,

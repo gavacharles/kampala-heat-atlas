@@ -2,7 +2,7 @@
  "site": "Doha",
  "lat": 25.2854,
  "lon": 51.531,
- "issued": "2026-12-28 05:30",
+ "issued": "2026-12-28 06:43",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -1453,7 +1453,7 @@
    ],
    "facts": {
     "rain_mm": 1.7,
-    "rain_chance": 42,
+    "rain_chance": 46,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 20.9,
@@ -1472,35 +1472,35 @@
   {
    "date": "2027-01-01",
    "day": "Friday 01 January",
-   "headline": "Pour concrete 13-17 h; rain limits the rest of the day.",
+   "headline": "Some limits today: check your trade below.",
    "rows": [
     {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "LIMITED",
-     "label": "go 13-17 h only",
-     "go_hours": 4,
-     "windows": "13-17 h",
+     "key": "asphalt",
+     "trade": "Asphalt & surfacing",
+     "status": "STOP",
+     "label": "STOP",
+     "go_hours": 0,
+     "windows": "",
      "causes": [
-      "rain"
+      "rain or wet surface"
      ],
-     "action": "Keep covers ready outside this window.",
+     "action": "No dry window: do not lay or spray.",
      "hours": [
       [
        7,
-       1
+       2
       ],
       [
        8,
-       1
+       2
       ],
       [
        9,
-       1
+       2
       ],
       [
        10,
-       1
+       2
       ],
       [
        11,
@@ -1508,33 +1508,34 @@
       ],
       [
        13,
-       0
+       1
       ],
       [
        14,
-       0
+       1
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
     {
-     "key": "asphalt",
-     "trade": "Asphalt & surfacing",
-     "status": "LIMITED",
-     "label": "go 13-17 h only",
-     "go_hours": 4,
-     "windows": "13-17 h",
+     "key": "coatings",
+     "trade": "Painting & coatings",
+     "status": "STOP",
+     "label": "STOP",
+     "go_hours": 0,
+     "windows": "",
      "causes": [
-      "rain or wet surface"
+      "rain",
+      "humidity or dew"
      ],
-     "action": "Never lay or spray on a wet surface.",
+     "action": "Too humid or wet for painting and coatings.",
      "hours": [
       [
        7,
@@ -1550,7 +1551,7 @@
       ],
       [
        10,
-       2
+       1
       ],
       [
        11,
@@ -1558,19 +1559,19 @@
       ],
       [
        13,
-       0
+       1
       ],
       [
        14,
-       0
+       1
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
@@ -1625,29 +1626,28 @@
      ]
     },
     {
-     "key": "coatings",
-     "trade": "Painting & coatings",
-     "status": "LIMITED",
-     "label": "go 13-17 h only",
-     "go_hours": 4,
-     "windows": "13-17 h",
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "CAUTION",
+     "label": "go with care",
+     "go_hours": 0,
+     "windows": "",
      "causes": [
-      "humidity or dew",
       "rain"
      ],
-     "action": "Check the surface is 3 \u00b0C above dew point.",
+     "action": "Pour with care: covers and curing ready.",
      "hours": [
       [
        7,
-       2
+       1
       ],
       [
        8,
-       2
+       1
       ],
       [
        9,
-       2
+       1
       ],
       [
        10,
@@ -1659,19 +1659,19 @@
       ],
       [
        13,
-       0
+       1
       ],
       [
        14,
-       0
+       1
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
-       0
+       1
       ]
      ]
     },
@@ -1828,16 +1828,16 @@
    ],
    "facts": {
     "rain_mm": 7.3,
-    "rain_chance": 53,
+    "rain_chance": 73,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 17.7,
     "gust_hook_max": 11.5,
     "go_hours": {
-     "concrete": 4,
-     "asphalt": 4,
+     "asphalt": 0,
+     "coatings": 0,
      "height": 6,
-     "coatings": 4,
+     "concrete": 0,
      "earthworks": 0,
      "labour": 9,
      "crane": 9
@@ -2195,7 +2195,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 31,
+    "rain_chance": 22,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 16.6,

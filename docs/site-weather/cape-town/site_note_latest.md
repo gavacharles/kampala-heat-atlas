@@ -1,12 +1,12 @@
 # Site note · Cape Town
 
-Issued Monday 28 December 2026, 04:30 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 28 December 2026, 05:43 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 28 December
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 2 mm (chance up to 82 %) · storms low · WBGT peak 21.1 °C · gusts 26 m/s at hook height
+Rain 2 mm (chance up to 78 %) · storms low · WBGT peak 21.1 °C · gusts 26 m/s at hook height
 
 - **Crane lifts — STOP.** Limited by wind. No safe lift window: leave the crane in free slew.
 - **Work at height — STOP.** Limited by wind, rain. Keep off roofs and scaffolds.
@@ -19,7 +19,7 @@ Rain 2 mm (chance up to 82 %) · storms low · WBGT peak 21.1 °C · gusts 26 m/
 
 **Some limits today: check your trade below.**
 
-Rain 1 mm (chance up to 65 %) · storms low · WBGT peak 21.5 °C · gusts 19 m/s at hook height
+Rain 1 mm (chance up to 72 %) · storms low · WBGT peak 21.5 °C · gusts 19 m/s at hook height
 
 - **Crane lifts — go 07-10 h only.** Limited by wind, poor visibility. Check the anemometer before each lift.
 - **Work at height — go 07-09 h only.** Limited by wind, poor visibility. Clear roofs and scaffolds before storms.
@@ -43,8 +43,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 22.8 °C · gusts 13 m/s
 
 ## Outlook
 
-- **Thursday 31 December**: Pour concrete 13-17 h; rain limits the rest of the day. Rain 0 mm (53 %); concrete 6 h go.
-- **Friday 01 January**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (12 %); concrete 3 h go.
+- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (49 %); concrete 9 h go.
+- **Friday 01 January**: Pour concrete 07-10 h; fast drying limits the rest of the day. Rain 0 mm (16 %); concrete 3 h go.
 - **Saturday 02 January**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
 - **Sunday 03 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 0 h go.
 

@@ -1,6 +1,6 @@
 # Site note · Riyadh
 
-Issued Monday 28 December 2026, 05:30 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 28 December 2026, 06:43 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 28 December
 
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 17.5 °C · gusts 12 m/s
 
 **Good working day: no weather limits on any trade.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.5 °C · gusts 8 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 20.5 °C · gusts 8 m/s at hook height
 
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
 - Dust: PM2.5 up to 371 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
@@ -27,7 +27,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.5 °C · gusts 8 m/s 
 
 **Good working day: no weather limits on any trade.**
 
-Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 18.9 °C · gusts 9 m/s at hook height
+Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 18.9 °C · gusts 9 m/s at hook height
 
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
 - Dust: PM2.5 up to 471 µg/m³; damp down haul roads and cutting work; masks for dusty tasks.
@@ -35,9 +35,9 @@ Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 18.9 °C · gusts 9 m/s 
 
 ## Outlook
 
-- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (14 %); concrete 9 h go.
-- **Friday 01 January**: Good working day: no weather limits on any trade. Rain 0 mm (23 %); concrete 9 h go.
-- **Saturday 02 January**: Pour concrete 08-12 h; cold limits the rest of the day. Rain 0 mm (15 %); concrete 8 h go.
+- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (16 %); concrete 9 h go.
+- **Friday 01 January**: Good working day: no weather limits on any trade. Rain 0 mm (20 %); concrete 9 h go.
+- **Saturday 02 January**: Pour concrete 08-12 h; cold limits the rest of the day. Rain 0 mm (6 %); concrete 8 h go.
 - **Sunday 03 January**: Pour concrete 08-12 h; cold limits the rest of the day. Rain 0 mm (15 %); concrete 8 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

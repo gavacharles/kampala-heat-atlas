@@ -1,12 +1,12 @@
 # Site note · Arua
 
-Issued Monday 28 December 2026, 05:30 (Africa/Kampala). Site 3.0201, 30.9111. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Monday 28 December 2026, 06:44 (Africa/Kampala). Site 3.0201, 30.9111. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Monday 28 December
 
 **Storms possible from 16:00: do exposed work in the morning.**
 
-Rain 4 mm (chance up to 82 %) · storms possible · WBGT peak 25.9 °C · gusts 10 m/s at hook height
+Rain 4 mm (chance up to 84 %) · storms possible · WBGT peak 25.9 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Concrete pour — go 08-12 h only.** Limited by rain, fast drying, storms. Curing cover and windbreaks ready.
@@ -20,7 +20,7 @@ Rain 4 mm (chance up to 82 %) · storms possible · WBGT peak 25.9 °C · gusts 
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 1 mm (chance up to 84 %) · storms possible · WBGT peak 26.6 °C · gusts 11 m/s at hook height
+Rain 1 mm (chance up to 63 %) · storms possible · WBGT peak 26.6 °C · gusts 11 m/s at hook height
 
 - **Concrete pour — go 08-11 h only.** Limited by fast drying, rain, storms. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 09-12 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -46,7 +46,7 @@ Rain 0 mm (chance up to 16 %) · storms low · WBGT peak 25.6 °C · gusts 14 m/
 ## Outlook
 
 - **Thursday 31 December**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (8 %); concrete 2 h go.
-- **Friday 01 January**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 1 mm (31 %); concrete 3 h go.
+- **Friday 01 January**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 1 mm (49 %); concrete 3 h go.
 - **Saturday 02 January**: Storms possible from 15:00: do exposed work in the morning. Rain 4 mm (63 %); concrete 2 h go.
 - **Sunday 03 January**: Storms likely from 16:00: finish lifts, roof and asphalt work before then. Rain 13 mm (84 %); concrete 0 h go.
 

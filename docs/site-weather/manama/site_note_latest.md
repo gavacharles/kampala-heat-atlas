@@ -1,6 +1,6 @@
 # Site note · Manama
 
-Issued Monday 28 December 2026, 05:30 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 28 December 2026, 06:44 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 28 December
 
@@ -17,7 +17,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.6 °C · gusts 11 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 5 %) · storms low · WBGT peak 18.7 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 18.7 °C · gusts 10 m/s at hook height
 
 - **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -26,7 +26,7 @@ Rain 0 mm (chance up to 5 %) · storms low · WBGT peak 18.7 °C · gusts 10 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 20.0 °C · gusts 7 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 20.0 °C · gusts 7 m/s at hook height
 
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -34,9 +34,9 @@ Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 20.0 °C · gusts 7 m/s 
 
 ## Outlook
 
-- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (32 %); concrete 9 h go.
-- **Friday 01 January**: Some limits today: check your trade below. Rain 0 mm (38 %); concrete 9 h go.
-- **Saturday 02 January**: Some limits today: check your trade below. Rain 0 mm (19 %); concrete 9 h go.
+- **Thursday 31 December**: Some limits today: check your trade below. Rain 0 mm (41 %); concrete 9 h go.
+- **Friday 01 January**: Some limits today: check your trade below. Rain 0 mm (39 %); concrete 9 h go.
+- **Saturday 02 January**: Some limits today: check your trade below. Rain 0 mm (14 %); concrete 9 h go.
 - **Sunday 03 January**: Good working day: no weather limits on any trade. Rain 0 mm (1 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

@@ -1,6 +1,6 @@
 # Site note · Doha
 
-Issued Monday 28 December 2026, 05:30 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Monday 28 December 2026, 06:43 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Monday 28 December
 
@@ -36,9 +36,9 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 20.8 °C · gusts 10 m/s
 
 ## Outlook
 
-- **Thursday 31 December**: Some limits today: check your trade below. Rain 2 mm (42 %); concrete 9 h go.
-- **Friday 01 January**: Pour concrete 13-17 h; rain limits the rest of the day. Rain 7 mm (53 %); concrete 4 h go.
-- **Saturday 02 January**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (31 %); concrete 5 h go.
+- **Thursday 31 December**: Some limits today: check your trade below. Rain 2 mm (46 %); concrete 9 h go.
+- **Friday 01 January**: Some limits today: check your trade below. Rain 7 mm (73 %); concrete 0 h go.
+- **Saturday 02 January**: Pour concrete 07-11 h; fast drying limits the rest of the day. Rain 0 mm (22 %); concrete 5 h go.
 - **Sunday 03 January**: Some limits today: check your trade below. Rain 0 mm (1 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
