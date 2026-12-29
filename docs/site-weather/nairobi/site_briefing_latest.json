@@ -2,7 +2,7 @@
  "site": "Nairobi",
  "lat": -1.2864,
  "lon": 36.8172,
- "issued": "2026-12-29 05:42",
+ "issued": "2026-12-29 06:53",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -330,7 +330,7 @@
    ],
    "facts": {
     "rain_mm": 0.7,
-    "rain_chance": 18,
+    "rain_chance": 28,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.8,
@@ -673,7 +673,7 @@
    ],
    "facts": {
     "rain_mm": 1.1,
-    "rain_chance": 22,
+    "rain_chance": 42,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 23.2,
@@ -1014,7 +1014,7 @@
    ],
    "facts": {
     "rain_mm": 1.6,
-    "rain_chance": 58,
+    "rain_chance": 51,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 24.0,
@@ -1033,7 +1033,7 @@
   {
    "date": "2027-01-01",
    "day": "Friday 01 January",
-   "headline": "Storms possible from 16:00: do exposed work in the morning.",
+   "headline": "Storms possible from 15:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "asphalt",
@@ -1134,9 +1134,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-16 h only",
-     "go_hours": 7,
-     "windows": "08-13 h, 14-16 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
       "storms"
      ],
@@ -1168,7 +1168,7 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -1180,13 +1180,13 @@
      "key": "height",
      "trade": "Work at height",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-16 h only",
-     "go_hours": 7,
-     "windows": "08-13 h, 14-16 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
+      "storms",
       "wind",
-      "rain",
-      "storms"
+      "rain"
      ],
      "action": "Clear roofs and scaffolds before storms.",
      "hours": [
@@ -1216,7 +1216,7 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -1228,9 +1228,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 10-13 h, 14-16 h only",
-     "go_hours": 5,
-     "windows": "10-13 h, 14-16 h",
+     "label": "go 10-13 h, 14-15 h only",
+     "go_hours": 4,
+     "windows": "10-13 h, 14-15 h",
      "causes": [
       "humidity or dew",
       "rain"
@@ -1263,7 +1263,7 @@
       ],
       [
        15,
-       0
+       1
       ],
       [
        16,
@@ -1365,17 +1365,17 @@
    ],
    "facts": {
     "rain_mm": 3.0,
-    "rain_chance": 76,
+    "rain_chance": 71,
     "storm": "possible",
-    "storm_from": "16",
+    "storm_from": "15",
     "wbgt_peak": 24.2,
     "gust_hook_max": 13.1,
     "go_hours": {
      "asphalt": 0,
      "concrete": 5,
-     "crane": 7,
-     "height": 7,
-     "coatings": 5,
+     "crane": 6,
+     "height": 6,
+     "coatings": 4,
      "labour": 8,
      "earthworks": 8
     }
@@ -1504,7 +1504,7 @@
       ],
       [
        10,
-       1
+       2
       ],
       [
        11,
@@ -1520,11 +1520,11 @@
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
-       1
+       2
       ]
      ]
     },
@@ -1719,7 +1719,7 @@
    ],
    "facts": {
     "rain_mm": 4.9,
-    "rain_chance": 75,
+    "rain_chance": 81,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 23.0,

@@ -2,7 +2,7 @@
  "site": "Durban",
  "lat": -29.8587,
  "lon": 31.0218,
- "issued": "2026-12-29 04:42",
+ "issued": "2026-12-29 05:53",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -358,7 +358,7 @@
    ],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 18,
+    "rain_chance": 38,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 32.7,
@@ -1101,7 +1101,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 24,
+    "rain_chance": 27,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 31.9,
@@ -1499,12 +1499,62 @@
    "headline": "Pour concrete 07-12 h; rain limits the rest of the day.",
    "rows": [
     {
+     "key": "asphalt",
+     "trade": "Asphalt & surfacing",
+     "status": "STOP",
+     "label": "STOP",
+     "go_hours": 0,
+     "windows": "",
+     "causes": [
+      "rain or wet surface"
+     ],
+     "action": "No dry window: do not lay or spray.",
+     "hours": [
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       9,
+       1
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       13,
+       1
+      ],
+      [
+       14,
+       1
+      ],
+      [
+       15,
+       1
+      ],
+      [
+       16,
+       1
+      ]
+     ]
+    },
+    {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-12 h, 13-15 h only",
-     "go_hours": 7,
-     "windows": "07-12 h, 13-15 h",
+     "label": "go 07-12 h only",
+     "go_hours": 5,
+     "windows": "07-12 h",
      "causes": [
       "rain"
      ],
@@ -1532,61 +1582,11 @@
       ],
       [
        13,
-       0
+       1
       ],
       [
        14,
-       0
-      ],
-      [
-       15,
        1
-      ],
-      [
-       16,
-       1
-      ]
-     ]
-    },
-    {
-     "key": "asphalt",
-     "trade": "Asphalt & surfacing",
-     "status": "LIMITED",
-     "label": "go 13-15 h only",
-     "go_hours": 2,
-     "windows": "13-15 h",
-     "causes": [
-      "rain or wet surface"
-     ],
-     "action": "Never lay or spray on a wet surface.",
-     "hours": [
-      [
-       7,
-       2
-      ],
-      [
-       8,
-       2
-      ],
-      [
-       9,
-       1
-      ],
-      [
-       10,
-       1
-      ],
-      [
-       11,
-       1
-      ],
-      [
-       13,
-       0
-      ],
-      [
-       14,
-       0
       ],
       [
        15,
@@ -1606,7 +1606,8 @@
      "go_hours": 5,
      "windows": "09-12 h, 13-15 h",
      "causes": [
-      "humidity or dew"
+      "humidity or dew",
+      "rain"
      ],
      "action": "Check the surface is 3 \u00b0C above dew point.",
      "hours": [
@@ -1846,14 +1847,14 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 70,
+    "rain_chance": 62,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 21.8,
     "gust_hook_max": 10.6,
     "go_hours": {
-     "concrete": 7,
-     "asphalt": 2,
+     "asphalt": 0,
+     "concrete": 5,
      "coatings": 5,
      "earthworks": 0,
      "labour": 9,
@@ -1865,7 +1866,7 @@
   {
    "date": "2027-01-03",
    "day": "Sunday 03 January",
-   "headline": "Pour concrete 07-12 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 07-09 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "asphalt",
@@ -2022,9 +2023,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-12 h only",
-     "go_hours": 5,
-     "windows": "07-12 h",
+     "label": "go 07-09 h only",
+     "go_hours": 2,
+     "windows": "07-09 h",
      "causes": [
       "rain"
      ],
@@ -2040,15 +2041,15 @@
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
-       0
+       1
       ],
       [
        11,
-       0
+       1
       ],
       [
        13,
@@ -2219,7 +2220,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 11.4,
-    "rain_chance": 51,
+    "rain_chance": 52,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.0,
@@ -2228,7 +2229,7 @@
      "asphalt": 0,
      "height": 0,
      "coatings": 0,
-     "concrete": 5,
+     "concrete": 2,
      "earthworks": 3,
      "labour": 9,
      "crane": 9

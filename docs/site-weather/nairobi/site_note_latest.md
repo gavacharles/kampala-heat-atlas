@@ -1,12 +1,12 @@
 # Site note · Nairobi
 
-Issued Tuesday 29 December 2026, 05:42 (Africa/Nairobi). Site -1.2864, 36.8172. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 29 December 2026, 06:53 (Africa/Nairobi). Site -1.2864, 36.8172. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 29 December
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 18 %) · storms low · WBGT peak 22.8 °C · gusts 12 m/s at hook height
+Rain 1 mm (chance up to 28 %) · storms low · WBGT peak 22.8 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 08-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 09-13 h, 14-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -18,7 +18,7 @@ Rain 1 mm (chance up to 18 %) · storms low · WBGT peak 22.8 °C · gusts 12 m/
 
 **Pour concrete 08-13 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 22 %) · storms low · WBGT peak 23.2 °C · gusts 13 m/s at hook height
+Rain 1 mm (chance up to 42 %) · storms low · WBGT peak 23.2 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 08-13 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 12-13 h, 14-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -31,7 +31,7 @@ Rain 1 mm (chance up to 22 %) · storms low · WBGT peak 23.2 °C · gusts 13 m/
 
 **Pour concrete 08-13 h; fast drying limits the rest of the day.**
 
-Rain 2 mm (chance up to 58 %) · storms low · WBGT peak 24.0 °C · gusts 13 m/s at hook height
+Rain 2 mm (chance up to 51 %) · storms low · WBGT peak 24.0 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 08-13 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-09 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -41,8 +41,8 @@ Rain 2 mm (chance up to 58 %) · storms low · WBGT peak 24.0 °C · gusts 13 m/
 
 ## Outlook
 
-- **Friday 01 January**: Storms possible from 16:00: do exposed work in the morning. Rain 3 mm (76 %); concrete 5 h go.
-- **Saturday 02 January**: Storms possible from 14:00: do exposed work in the morning. Rain 5 mm (75 %); concrete 1 h go.
+- **Friday 01 January**: Storms possible from 15:00: do exposed work in the morning. Rain 3 mm (71 %); concrete 5 h go.
+- **Saturday 02 January**: Storms possible from 14:00: do exposed work in the morning. Rain 5 mm (81 %); concrete 1 h go.
 - **Sunday 03 January**: Wet day (9 mm): no concrete or asphalt window. Rain 9 mm (100 %); concrete 0 h go.
 - **Monday 04 January**: Wet day (5 mm): no concrete or asphalt window. Rain 5 mm (91 %); concrete 0 h go.
 

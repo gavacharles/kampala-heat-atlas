@@ -1,12 +1,12 @@
 # Site note · Gulu
 
-Issued Tuesday 29 December 2026, 05:42 (Africa/Kampala). Site 2.7724, 32.2881. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 29 December 2026, 06:53 (Africa/Kampala). Site 2.7724, 32.2881. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 29 December
 
 **Pour concrete 08-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 19 %) · storms low · WBGT peak 27.3 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 33 %) · storms low · WBGT peak 27.3 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go 08-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-11 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -18,7 +18,7 @@ Rain 0 mm (chance up to 19 %) · storms low · WBGT peak 27.3 °C · gusts 10 m/
 
 **Pour concrete 08-09 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 26.2 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 26.2 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 08-09 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -37,8 +37,8 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 27.2 °C · gusts 11 m/s
 ## Outlook
 
 - **Friday 01 January**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (22 %); concrete 2 h go.
-- **Saturday 02 January**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 2 mm (61 %); concrete 2 h go.
-- **Sunday 03 January**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 7 mm (78 %); concrete 1 h go.
+- **Saturday 02 January**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 2 mm (71 %); concrete 2 h go.
+- **Sunday 03 January**: Pour concrete 08-09 h; fast drying limits the rest of the day. Rain 7 mm (63 %); concrete 1 h go.
 - **Monday 04 January**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 1 mm (51 %); concrete 4 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

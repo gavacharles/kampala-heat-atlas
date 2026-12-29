@@ -1,6 +1,6 @@
 # Site note · Dakar
 
-Issued Tuesday 29 December 2026, 02:42 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 29 December 2026, 03:53 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 29 December
 
@@ -39,7 +39,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 21.9 °C · gusts 13 m/s
 ## Outlook
 
 - **Friday 01 January**: Pour concrete 08-10 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
-- **Saturday 02 January**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (4 %); concrete 3 h go.
+- **Saturday 02 January**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (6 %); concrete 3 h go.
 - **Sunday 03 January**: Some limits today: check your trade below. Rain 0 mm (17 %); concrete 0 h go.
 - **Monday 04 January**: Some limits today: check your trade below. Rain 0 mm (18 %); concrete 0 h go.
 

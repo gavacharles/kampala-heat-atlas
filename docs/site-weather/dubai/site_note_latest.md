@@ -1,6 +1,6 @@
 # Site note · Dubai
 
-Issued Tuesday 29 December 2026, 06:42 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 29 December 2026, 07:53 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 29 December
 
@@ -15,7 +15,7 @@ Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 20.6 °C · gusts 6 m/s 
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.1 °C · gusts 5 m/s at hook height
+Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 19.1 °C · gusts 5 m/s at hook height
 
 - **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -25,7 +25,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 19.1 °C · gusts 5 m/s 
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 22.0 °C · gusts 6 m/s at hook height
+Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 22.0 °C · gusts 6 m/s at hook height
 
 - **Painting & coatings — go 10-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -33,8 +33,8 @@ Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 22.0 °C · gusts 6 m/s
 
 ## Outlook
 
-- **Friday 01 January**: Wet day (7 mm): no concrete or asphalt window. Rain 7 mm (77 %); concrete 0 h go.
-- **Saturday 02 January**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 5 mm (71 %); concrete 2 h go.
+- **Friday 01 January**: Pour concrete 11-12 h; rain limits the rest of the day. Rain 7 mm (66 %); concrete 1 h go.
+- **Saturday 02 January**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 5 mm (60 %); concrete 2 h go.
 - **Sunday 03 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 - **Monday 04 January**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 5 h go.
 

@@ -1,12 +1,12 @@
 # Site note · Abuja
 
-Issued Tuesday 29 December 2026, 03:42 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Tuesday 29 December 2026, 04:53 (Africa/Lagos). Site 9.0765, 7.3986. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Tuesday 29 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 27.4 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 27.4 °C · gusts 10 m/s at hook height
 
 - **Concrete pour — go with care.** Limited by fast drying. Pour with care: covers and curing ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.

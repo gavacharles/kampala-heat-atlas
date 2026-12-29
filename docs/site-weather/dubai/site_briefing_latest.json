@@ -2,7 +2,7 @@
  "site": "Dubai",
  "lat": 25.2048,
  "lon": 55.2708,
- "issued": "2026-12-29 06:42",
+ "issued": "2026-12-29 07:53",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -717,7 +717,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 0,
+    "rain_chance": 3,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 19.1,
@@ -1082,7 +1082,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 13,
+    "rain_chance": 10,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.0,
@@ -1101,58 +1101,8 @@
   {
    "date": "2027-01-01",
    "day": "Friday 01 January",
-   "headline": "Wet day (7 mm): no concrete or asphalt window.",
+   "headline": "Pour concrete 11-12 h; rain limits the rest of the day.",
    "rows": [
-    {
-     "key": "concrete",
-     "trade": "Concrete pour",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
-     "causes": [
-      "rain"
-     ],
-     "action": "No pour window: postpone, or pour under cover.",
-     "hours": [
-      [
-       7,
-       2
-      ],
-      [
-       8,
-       2
-      ],
-      [
-       9,
-       2
-      ],
-      [
-       10,
-       2
-      ],
-      [
-       11,
-       1
-      ],
-      [
-       13,
-       1
-      ],
-      [
-       14,
-       2
-      ],
-      [
-       15,
-       2
-      ],
-      [
-       16,
-       2
-      ]
-     ]
-    },
     {
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
@@ -1204,17 +1154,16 @@
      ]
     },
     {
-     "key": "coatings",
-     "trade": "Painting & coatings",
-     "status": "STOP",
-     "label": "STOP",
-     "go_hours": 0,
-     "windows": "",
+     "key": "concrete",
+     "trade": "Concrete pour",
+     "status": "LIMITED",
+     "label": "go 11-12 h only",
+     "go_hours": 1,
+     "windows": "11-12 h",
      "causes": [
-      "rain",
-      "humidity or dew"
+      "rain"
      ],
-     "action": "Too humid or wet for painting and coatings.",
+     "action": "Keep covers ready outside this window.",
      "hours": [
       [
        7,
@@ -1234,7 +1183,7 @@
       ],
       [
        11,
-       1
+       0
       ],
       [
        13,
@@ -1285,6 +1234,57 @@
       [
        11,
        0
+      ],
+      [
+       13,
+       0
+      ],
+      [
+       14,
+       2
+      ],
+      [
+       15,
+       2
+      ],
+      [
+       16,
+       2
+      ]
+     ]
+    },
+    {
+     "key": "coatings",
+     "trade": "Painting & coatings",
+     "status": "LIMITED",
+     "label": "go 13-14 h only",
+     "go_hours": 1,
+     "windows": "13-14 h",
+     "causes": [
+      "humidity or dew",
+      "rain"
+     ],
+     "action": "Check the surface is 3 \u00b0C above dew point.",
+     "hours": [
+      [
+       7,
+       2
+      ],
+      [
+       8,
+       2
+      ],
+      [
+       9,
+       2
+      ],
+      [
+       10,
+       2
+      ],
+      [
+       11,
+       1
       ],
       [
        13,
@@ -1457,16 +1457,16 @@
    ],
    "facts": {
     "rain_mm": 7.1,
-    "rain_chance": 77,
+    "rain_chance": 66,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 19.3,
     "gust_hook_max": 7.5,
     "go_hours": {
-     "concrete": 0,
      "asphalt": 0,
-     "coatings": 0,
+     "concrete": 1,
      "height": 2,
+     "coatings": 1,
      "earthworks": 2,
      "labour": 9,
      "crane": 9
@@ -1833,7 +1833,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 4.6,
-    "rain_chance": 71,
+    "rain_chance": 60,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 18.6,
