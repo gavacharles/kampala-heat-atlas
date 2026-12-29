@@ -1,6 +1,6 @@
 # Site note · Riyadh
 
-Issued Tuesday 29 December 2026, 05:17 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Tuesday 29 December 2026, 05:37 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Tuesday 29 December
 
