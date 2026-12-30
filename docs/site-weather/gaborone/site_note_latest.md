@@ -1,50 +1,50 @@
 # Site note · Gaborone
 
-Issued Tuesday 29 December 2026, 05:53 (Africa/Gaborone). Site -24.6282, 25.9231. Working hours 08:00-17:00, lunch break excluded (8 h).
-
-## Tuesday 29 December
-
-**Storms possible from 11:00: do exposed work in the morning.**
-
-Rain 9 mm (chance up to 88 %) · storms possible · WBGT peak 27.5 °C · gusts 11 m/s at hook height
-
-- **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
-- **Concrete pour — go 14-17 h only.** Limited by rain, storms. Keep covers ready outside this window.
-- **Crane lifts — go 08-11 h, 14-17 h only.** Limited by storms. Check the anemometer before each lift.
-- **Work at height — go 09-11 h, 16-17 h only.** Limited by rain, storms. Clear roofs and scaffolds before storms.
-- **Painting & coatings — go 16-17 h only.** Limited by rain, humidity or dew. Check the surface is 3 °C above dew point.
-- **Earthworks — go with care.** Limited by wet ground, rain. Ground soft: protect formation and stockpiles. Ground wet after 12 mm in 24 h.
-- **No weather limits:** Outdoor labour.
-- UV index up to 8 (very high): hats with neck cover, long sleeves, sunscreen.
+Issued Wednesday 30 December 2026, 04:16 (Africa/Gaborone). Site -24.6282, 25.9231. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Wednesday 30 December
 
-**Pour concrete 08-11 h; fast drying limits the rest of the day.**
+**Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 20 %) · storms low · WBGT peak 30.3 °C · gusts 8 m/s at hook height
+Rain 0 mm (chance up to 25 %) · storms low · WBGT peak 30.0 °C · gusts 7 m/s at hook height
 
-- **Outdoor labour — work/rest needed.** Work/rest cycles 10-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
-- **Concrete pour — go 08-11 h, 14-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
-- **No weather limits:** Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
+- **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 30 min work / 30 min rest. Water every 20 min, shade for breaks.
+- **Asphalt & surfacing — go 08-12 h, 16-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
+- **No weather limits:** Concrete pour, Crane lifts, Work at height, Painting & coatings, Earthworks.
 - UV index up to 10 (very high): hats with neck cover, long sleeves, sunscreen.
 
 ## Thursday 31 December
 
-**Pour concrete 08-10 h; fast drying limits the rest of the day.**
+**Pour concrete 08-11 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 33 %) · storms low · WBGT peak 29.9 °C · gusts 20 m/s at hook height
+Rain 1 mm (chance up to 48 %) · storms low · WBGT peak 30.6 °C · gusts 9 m/s at hook height
 
-- **Outdoor labour — work/rest needed.** Work/rest cycles 11-13 h, 14-17 h: at the peak, 30 min work / 30 min rest. Water every 20 min, shade for breaks.
-- **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
-- **Asphalt & surfacing — go 08-12 h, 16-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
+- **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
+- **Concrete pour — go 08-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
+- **Asphalt & surfacing — go 08-13 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **No weather limits:** Crane lifts, Work at height, Painting & coatings, Earthworks.
+- UV index up to 10 (very high): hats with neck cover, long sleeves, sunscreen.
+
+## Friday 01 January
+
+**Storms possible from 16:00: do exposed work in the morning.**
+
+Rain 4 mm (chance up to 63 %) · storms possible · WBGT peak 30.5 °C · gusts 15 m/s at hook height
+
+- **Outdoor labour — work/rest needed.** Work/rest cycles 10-13 h, 14-16 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
+- **Concrete pour — go 08-12 h only.** Limited by fast drying, rain, storms. Curing cover and windbreaks ready.
+- **Asphalt & surfacing — go 08-13 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
+- **Crane lifts — go 08-13 h, 14-16 h only.** Limited by storms. Check the anemometer before each lift.
+- **Work at height — go 08-13 h, 14-16 h only.** Limited by storms. Clear roofs and scaffolds before storms.
+- **Painting & coatings — go 09-13 h, 14-16 h only.** Limited by humidity or dew, rain. Check the surface is 3 °C above dew point.
+- **No weather limits:** Earthworks.
 - UV index up to 10 (very high): hats with neck cover, long sleeves, sunscreen.
 
 ## Outlook
 
-- **Friday 01 January**: Storms possible from 16:00: do exposed work in the morning. Rain 12 mm (67 %); concrete 4 h go.
-- **Saturday 02 January**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 12 mm (90 %); concrete 2 h go.
-- **Sunday 03 January**: Storms likely from 14:00: finish lifts, roof and asphalt work before then. Rain 13 mm (71 %); concrete 0 h go.
-- **Monday 04 January**: Some limits today: check your trade below. Rain 2 mm (70 %); concrete 0 h go.
+- **Saturday 02 January**: Storms likely from 10:00: finish lifts, roof and asphalt work before then. Rain 11 mm (100 %); concrete 0 h go.
+- **Sunday 03 January**: Wet day (5 mm): no concrete or asphalt window. Rain 5 mm (70 %); concrete 0 h go.
+- **Monday 04 January**: Storms possible from 14:00: do exposed work in the morning. Rain 3 mm (69 %); concrete 1 h go.
+- **Tuesday 05 January**: Some limits today: check your trade below. Rain 1 mm (41 %); concrete 8 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
