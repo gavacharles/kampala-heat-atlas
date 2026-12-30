@@ -1,12 +1,12 @@
 # Site note · Dammam
 
-Issued Wednesday 30 December 2026, 05:30 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 30 December 2026, 06:43 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 30 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 20.3 °C · gusts 9 m/s at hook height
+Rain 0 mm (chance up to 15 %) · storms low · WBGT peak 20.3 °C · gusts 9 m/s at hook height
 
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -16,7 +16,7 @@ Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 20.3 °C · gusts 9 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 19.9 °C · gusts 8 m/s at hook height
+Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 19.9 °C · gusts 8 m/s at hook height
 
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -27,7 +27,7 @@ Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 19.9 °C · gusts 8 m/s
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 8 %) · storms low · WBGT peak 17.6 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 15 %) · storms low · WBGT peak 17.6 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 07-12 h, 15-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.

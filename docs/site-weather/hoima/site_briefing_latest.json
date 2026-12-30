@@ -2,7 +2,7 @@
  "site": "Hoima",
  "lat": 1.4331,
  "lon": 31.3524,
- "issued": "2026-12-30 05:30",
+ "issued": "2026-12-30 06:42",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -334,7 +334,7 @@
    ],
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 16,
+    "rain_chance": 14,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.2,
@@ -675,7 +675,7 @@
    ],
    "facts": {
     "rain_mm": 0.2,
-    "rain_chance": 41,
+    "rain_chance": 35,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 28.4,
@@ -1019,7 +1019,7 @@
    ],
    "facts": {
     "rain_mm": 0.6,
-    "rain_chance": 36,
+    "rain_chance": 27,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.8,
@@ -1370,7 +1370,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 1.9,
-    "rain_chance": 78,
+    "rain_chance": 76,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 28.6,
@@ -1473,7 +1473,7 @@
       ],
       [
        14,
-       2
+       1
       ],
       [
        15,
@@ -1719,7 +1719,7 @@
    ],
    "facts": {
     "rain_mm": 4.2,
-    "rain_chance": 84,
+    "rain_chance": 75,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 25.8,
@@ -1738,15 +1738,15 @@
   {
    "date": "2027-01-04",
    "day": "Monday 04 January",
-   "headline": "Pour concrete 08-12 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 08-13 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
       "rain",
       "fast drying"
@@ -1771,7 +1771,7 @@
       ],
       [
        12,
-       1
+       0
       ],
       [
        14,
@@ -1837,9 +1837,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 11-13 h only",
-     "go_hours": 2,
-     "windows": "11-13 h",
+     "label": "go 11-13 h, 14-15 h only",
+     "go_hours": 3,
+     "windows": "11-13 h, 14-15 h",
      "causes": [
       "humidity or dew",
       "rain"
@@ -1868,7 +1868,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -2062,15 +2062,15 @@
    ],
    "facts": {
     "rain_mm": 1.1,
-    "rain_chance": 65,
+    "rain_chance": 55,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.9,
     "gust_hook_max": 11.1,
     "go_hours": {
-     "concrete": 4,
+     "concrete": 5,
      "asphalt": 2,
-     "coatings": 2,
+     "coatings": 3,
      "labour": 8,
      "crane": 8,
      "height": 8,
@@ -2404,7 +2404,7 @@
    ],
    "facts": {
     "rain_mm": 3.4,
-    "rain_chance": 24,
+    "rain_chance": 25,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.4,

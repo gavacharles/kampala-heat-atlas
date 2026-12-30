@@ -1,12 +1,12 @@
 # Site note · Johannesburg
 
-Issued Wednesday 30 December 2026, 04:30 (Africa/Johannesburg). Site -26.2041, 28.0473. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 30 December 2026, 05:42 (Africa/Johannesburg). Site -26.2041, 28.0473. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 30 December
 
 **Pour concrete 07-11 h; rain limits the rest of the day.**
 
-Rain 6 mm (chance up to 88 %) · storms low · WBGT peak 25.9 °C · gusts 13 m/s at hook height
+Rain 6 mm (chance up to 95 %) · storms low · WBGT peak 25.9 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 07-11 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-11 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -21,7 +21,7 @@ Rain 6 mm (chance up to 88 %) · storms low · WBGT peak 25.9 °C · gusts 13 m/
 
 **Storms possible from 15:00: do exposed work in the morning.**
 
-Rain 0 mm (chance up to 69 %) · storms possible · WBGT peak 25.4 °C · gusts 11 m/s at hook height
+Rain 0 mm (chance up to 78 %) · storms possible · WBGT peak 25.4 °C · gusts 11 m/s at hook height
 
 - **Concrete pour — go 07-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-12 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -37,7 +37,7 @@ Rain 0 mm (chance up to 69 %) · storms possible · WBGT peak 25.4 °C · gusts 
 
 **Storms likely from 16:00: finish lifts, roof and asphalt work before then.**
 
-Rain 6 mm (chance up to 87 %) · storms likely · WBGT peak 24.7 °C · gusts 14 m/s at hook height
+Rain 6 mm (chance up to 90 %) · storms likely · WBGT peak 24.7 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 07-12 h only.** Limited by rain, storms, fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 07-12 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -51,9 +51,9 @@ Rain 6 mm (chance up to 87 %) · storms likely · WBGT peak 24.7 °C · gusts 14
 
 ## Outlook
 
-- **Saturday 02 January**: Storms likely from 09:00: finish lifts, roof and asphalt work before then. Rain 21 mm (98 %); concrete 0 h go.
-- **Sunday 03 January**: Wet day (3 mm): no concrete or asphalt window. Rain 3 mm (82 %); concrete 0 h go.
-- **Monday 04 January**: Storms likely from 13:00: finish lifts, roof and asphalt work before then. Rain 9 mm (87 %); concrete 2 h go.
+- **Saturday 02 January**: Storms likely from 09:00: finish lifts, roof and asphalt work before then. Rain 21 mm (97 %); concrete 0 h go.
+- **Sunday 03 January**: Pour concrete 07-09 h; rain limits the rest of the day. Rain 3 mm (92 %); concrete 2 h go.
+- **Monday 04 January**: Storms likely from 13:00: finish lifts, roof and asphalt work before then. Rain 9 mm (88 %); concrete 1 h go.
 - **Tuesday 05 January**: Storms possible from 16:00: do exposed work in the morning. Rain 7 mm (70 %); concrete 4 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

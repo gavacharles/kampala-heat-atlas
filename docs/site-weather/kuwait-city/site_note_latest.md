@@ -1,12 +1,12 @@
 # Site note · Kuwait City
 
-Issued Wednesday 30 December 2026, 05:30 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 30 December 2026, 06:43 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 30 December
 
 **Pour concrete 07-12 h; rain limits the rest of the day.**
 
-Rain 1 mm (chance up to 18 %) · storms low · WBGT peak 15.6 °C · gusts 7 m/s at hook height
+Rain 1 mm (chance up to 28 %) · storms low · WBGT peak 15.6 °C · gusts 7 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 13-14 h, 16-17 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-12 h, 13-14 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -21,7 +21,7 @@ Rain 1 mm (chance up to 18 %) · storms low · WBGT peak 15.6 °C · gusts 7 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 15 %) · storms low · WBGT peak 17.0 °C · gusts 7 m/s at hook height
+Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 17.0 °C · gusts 7 m/s at hook height
 
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -41,7 +41,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 14.4 °C · gusts 11 m/s
 ## Outlook
 
 - **Saturday 02 January**: Pour concrete 08-12 h; cold limits the rest of the day. Rain 0 mm (0 %); concrete 8 h go.
-- **Sunday 03 January**: Pour concrete 08-12 h; cold limits the rest of the day. Rain 0 mm (0 %); concrete 8 h go.
+- **Sunday 03 January**: Pour concrete 08-12 h; cold limits the rest of the day. Rain 0 mm (1 %); concrete 8 h go.
 - **Monday 04 January**: Pour concrete 07-09 h; rain limits the rest of the day. Rain 4 mm (80 %); concrete 2 h go.
 - **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (64 %); concrete 9 h go.
 

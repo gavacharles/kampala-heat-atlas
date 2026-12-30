@@ -1,12 +1,12 @@
 # Site note · Kigali
 
-Issued Wednesday 30 December 2026, 04:30 (Africa/Kigali). Site -1.9441, 30.0619. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 30 December 2026, 05:42 (Africa/Kigali). Site -1.9441, 30.0619. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 30 December
 
 **Some limits today: check your trade below.**
 
-Rain 0 mm (chance up to 39 %) · storms low · WBGT peak 25.3 °C · gusts 6 m/s at hook height
+Rain 0 mm (chance up to 43 %) · storms low · WBGT peak 25.3 °C · gusts 6 m/s at hook height
 
 - **Asphalt & surfacing — go 07-10 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Crane lifts — go 08-12 h, 13-17 h only.** Limited by poor visibility. Check the anemometer before each lift.
@@ -21,7 +21,7 @@ Rain 0 mm (chance up to 39 %) · storms low · WBGT peak 25.3 °C · gusts 6 m/s
 
 **Some limits today: check your trade below.**
 
-Rain 1 mm (chance up to 43 %) · storms low · WBGT peak 26.2 °C · gusts 7 m/s at hook height
+Rain 1 mm (chance up to 44 %) · storms low · WBGT peak 26.2 °C · gusts 7 m/s at hook height
 
 - **Asphalt & surfacing — go 07-11 h, 16-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Work at height — go 07-11 h, 13-17 h only.** Limited by rain. Clear roofs and scaffolds before storms.
@@ -34,7 +34,7 @@ Rain 1 mm (chance up to 43 %) · storms low · WBGT peak 26.2 °C · gusts 7 m/s
 
 **Storms possible from 16:00: do exposed work in the morning.**
 
-Rain 2 mm (chance up to 73 %) · storms possible · WBGT peak 26.2 °C · gusts 8 m/s at hook height
+Rain 2 mm (chance up to 57 %) · storms possible · WBGT peak 26.2 °C · gusts 8 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 13-14 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-12 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -48,9 +48,9 @@ Rain 2 mm (chance up to 73 %) · storms possible · WBGT peak 26.2 °C · gusts 
 
 ## Outlook
 
-- **Saturday 02 January**: Storms likely from 15:00: finish lifts, roof and asphalt work before then. Rain 2 mm (80 %); concrete 5 h go.
-- **Sunday 03 January**: Wet day (26 mm): no concrete or asphalt window. Rain 26 mm (94 %); concrete 0 h go.
-- **Monday 04 January**: Storms possible from 10:00: do exposed work in the morning. Rain 5 mm (73 %); concrete 0 h go.
+- **Saturday 02 January**: Storms likely from 16:00: finish lifts, roof and asphalt work before then. Rain 2 mm (82 %); concrete 5 h go.
+- **Sunday 03 January**: Wet day (26 mm): no concrete or asphalt window. Rain 26 mm (93 %); concrete 0 h go.
+- **Monday 04 January**: Storms possible from 10:00: do exposed work in the morning. Rain 5 mm (64 %); concrete 0 h go.
 - **Tuesday 05 January**: Storms possible from 16:00: do exposed work in the morning. Rain 3 mm (57 %); concrete 6 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
