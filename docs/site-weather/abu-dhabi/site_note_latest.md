@@ -1,6 +1,6 @@
 # Site note · Abu Dhabi
 
-Issued Wednesday 30 December 2026, 06:26 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Wednesday 30 December 2026, 06:30 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Wednesday 30 December
 
