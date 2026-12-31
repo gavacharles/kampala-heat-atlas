@@ -1,6 +1,6 @@
 # Site note · Abidjan
 
-Issued Thursday 31 December 2026, 02:15 (Africa/Abidjan). Site 5.3600, -4.0083. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 31 December 2026, 02:28 (Africa/Abidjan). Site 5.3600, -4.0083. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 31 December
 
