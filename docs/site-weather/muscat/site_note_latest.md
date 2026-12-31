@@ -1,12 +1,12 @@
 # Site note · Muscat
 
-Issued Thursday 31 December 2026, 06:32 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 31 December 2026, 07:42 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 31 December
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 23.4 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 23.4 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 07-11 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 07-12 h, 13-15 h only.** Limited by wind. Check the anemometer before each lift.
@@ -43,6 +43,6 @@ Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 21.5 °C · gusts 17 m/s
 - **Sunday 03 January**: Good working day: no weather limits on any trade. Rain 0 mm (0 %); concrete 9 h go.
 - **Monday 04 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 - **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (6 %); concrete 9 h go.
-- **Wednesday 06 January**: Good working day: no weather limits on any trade. Rain 0 mm (4 %); concrete 9 h go.
+- **Wednesday 06 January**: Good working day: no weather limits on any trade. Rain 0 mm (3 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

@@ -1,12 +1,12 @@
 # Site note · Abu Dhabi
 
-Issued Thursday 31 December 2026, 06:31 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 31 December 2026, 07:42 (Asia/Dubai). Site 24.4539, 54.3773. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 31 December
 
 **Pour concrete 07-11 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 22 %) · storms low · WBGT peak 22.4 °C · gusts 13 m/s at hook height
+Rain 0 mm (chance up to 13 %) · storms low · WBGT peak 22.4 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 07-11 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 07-12 h, 14-17 h only.** Limited by wind. Clear roofs and scaffolds before storms.
@@ -18,7 +18,7 @@ Rain 0 mm (chance up to 22 %) · storms low · WBGT peak 22.4 °C · gusts 13 m/
 
 **Pour concrete 07-12 h; rain limits the rest of the day.**
 
-Rain 2 mm (chance up to 67 %) · storms low · WBGT peak 20.5 °C · gusts 12 m/s at hook height
+Rain 2 mm (chance up to 87 %) · storms low · WBGT peak 20.5 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 07-12 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-11 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -32,7 +32,7 @@ Rain 2 mm (chance up to 67 %) · storms low · WBGT peak 20.5 °C · gusts 12 m/
 
 **Pour concrete 07-09 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 5 %) · storms low · WBGT peak 18.3 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 7 %) · storms low · WBGT peak 18.3 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 07-09 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 07-09 h only.** Limited by wind. Check the anemometer before each lift.
@@ -42,8 +42,8 @@ Rain 0 mm (chance up to 5 %) · storms low · WBGT peak 18.3 °C · gusts 16 m/s
 ## Outlook
 
 - **Sunday 03 January**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 8 h go.
-- **Monday 04 January**: Some limits today: check your trade below. Rain 0 mm (4 %); concrete 9 h go.
-- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (13 %); concrete 9 h go.
+- **Monday 04 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
+- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (12 %); concrete 9 h go.
 - **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (6 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

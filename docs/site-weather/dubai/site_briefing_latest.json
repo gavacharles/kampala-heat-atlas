@@ -2,7 +2,7 @@
  "site": "Dubai",
  "lat": 25.2048,
  "lon": 55.2708,
- "issued": "2026-12-31 06:31",
+ "issued": "2026-12-31 07:42",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -373,15 +373,15 @@
   {
    "date": "2027-01-01",
    "day": "Friday 01 January",
-   "headline": "Pour concrete 07-11 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 07-12 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-11 h only",
-     "go_hours": 4,
-     "windows": "07-11 h",
+     "label": "go 07-12 h only",
+     "go_hours": 5,
+     "windows": "07-12 h",
      "causes": [
       "rain",
       "fast drying"
@@ -406,7 +406,7 @@
       ],
       [
        11,
-       1
+       0
       ],
       [
        13,
@@ -430,9 +430,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 07-11 h only",
-     "go_hours": 4,
-     "windows": "07-11 h",
+     "label": "go 07-12 h only",
+     "go_hours": 5,
+     "windows": "07-12 h",
      "causes": [
       "rain or wet surface",
       "wind"
@@ -457,7 +457,7 @@
       ],
       [
        11,
-       1
+       0
       ],
       [
        13,
@@ -581,12 +581,12 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 09-12 h only",
-     "go_hours": 3,
-     "windows": "09-12 h",
+     "label": "go 09-12 h, 13-14 h only",
+     "go_hours": 4,
+     "windows": "09-12 h, 13-14 h",
      "causes": [
-      "rain",
-      "humidity or dew"
+      "humidity or dew",
+      "rain"
      ],
      "action": "Check the surface is 3 \u00b0C above dew point.",
      "hours": [
@@ -612,7 +612,7 @@
       ],
       [
        13,
-       1
+       0
       ],
       [
        14,
@@ -730,17 +730,17 @@
    ],
    "facts": {
     "rain_mm": 2.3,
-    "rain_chance": 68,
+    "rain_chance": 73,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 19.7,
     "gust_hook_max": 19.0,
     "go_hours": {
-     "concrete": 4,
-     "asphalt": 4,
+     "concrete": 5,
+     "asphalt": 5,
      "crane": 8,
      "height": 7,
-     "coatings": 3,
+     "coatings": 4,
      "labour": 9,
      "earthworks": 9
     }
@@ -1095,7 +1095,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 36,
+    "rain_chance": 23,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 18.6,
@@ -1825,7 +1825,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 3,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 21.3,
@@ -2190,7 +2190,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 5,
+    "rain_chance": 8,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 21.5,

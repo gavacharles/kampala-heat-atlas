@@ -1,6 +1,6 @@
 # Site note · Kuwait City
 
-Issued Thursday 31 December 2026, 05:32 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 31 December 2026, 06:42 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 31 December
 
@@ -40,8 +40,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 14.8 °C · gusts 9 m/s 
 ## Outlook
 
 - **Sunday 03 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
-- **Monday 04 January**: Pour concrete 07-10 h; rain limits the rest of the day. Rain 9 mm (79 %); concrete 3 h go.
-- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (74 %); concrete 9 h go.
+- **Monday 04 January**: Pour concrete 07-12 h; rain limits the rest of the day. Rain 9 mm (64 %); concrete 5 h go.
+- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (61 %); concrete 9 h go.
 - **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (11 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

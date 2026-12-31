@@ -1,12 +1,12 @@
 # Site note · Lagos
 
-Issued Thursday 31 December 2026, 03:31 (Africa/Lagos). Site 6.5244, 3.3792. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Thursday 31 December 2026, 04:42 (Africa/Lagos). Site 6.5244, 3.3792. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Thursday 31 December
 
 **Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
 
-Rain 6 mm (chance up to 100 %) · storms likely · WBGT peak 29.6 °C · gusts 10 m/s at hook height
+Rain 6 mm (chance up to 98 %) · storms likely · WBGT peak 29.6 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Painting & coatings — STOP.** Limited by rain, humidity or dew. Too humid or wet for painting and coatings.
@@ -21,7 +21,7 @@ Rain 6 mm (chance up to 100 %) · storms likely · WBGT peak 29.6 °C · gusts 1
 
 **Storms possible from 14:00: do exposed work in the morning.**
 
-Rain 3 mm (chance up to 94 %) · storms possible · WBGT peak 30.0 °C · gusts 10 m/s at hook height
+Rain 3 mm (chance up to 80 %) · storms possible · WBGT peak 30.0 °C · gusts 10 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Outdoor labour — work/rest needed.** Work/rest cycles 11-13 h, 14-17 h: at the peak, 30 min work / 30 min rest. Water every 20 min, shade for breaks.
@@ -35,7 +35,7 @@ Rain 3 mm (chance up to 94 %) · storms possible · WBGT peak 30.0 °C · gusts 
 
 **Heat stress: stop moderate work in the sun 12-13 h.**
 
-Rain 0 mm (chance up to 75 %) · storms possible · WBGT peak 32.0 °C · gusts 10 m/s at hook height
+Rain 0 mm (chance up to 65 %) · storms possible · WBGT peak 32.0 °C · gusts 10 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, stop heavy and moderate work in the sun. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms. Keep covers ready outside this window.
@@ -48,9 +48,9 @@ Rain 0 mm (chance up to 75 %) · storms possible · WBGT peak 32.0 °C · gusts 
 
 ## Outlook
 
-- **Sunday 03 January**: Heat stress: stop moderate work in the sun 12-13 h. Rain 1 mm (61 %); concrete 5 h go.
-- **Monday 04 January**: Heat stress: stop moderate work in the sun 12-13 h. Rain 2 mm (67 %); concrete 1 h go.
-- **Tuesday 05 January**: Storms possible from 14:00: do exposed work in the morning. Rain 2 mm (50 %); concrete 5 h go.
+- **Sunday 03 January**: Heat stress: stop moderate work in the sun 12-13 h. Rain 1 mm (57 %); concrete 4 h go.
+- **Monday 04 January**: Heat stress: stop moderate work in the sun 12-13 h. Rain 2 mm (80 %); concrete 1 h go.
+- **Tuesday 05 January**: Storms possible from 14:00: do exposed work in the morning. Rain 2 mm (70 %); concrete 3 h go.
 - **Wednesday 06 January**: Storms possible from 14:00: do exposed work in the morning. Rain 3 mm (72 %); concrete 3 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

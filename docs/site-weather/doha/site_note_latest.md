@@ -1,12 +1,12 @@
 # Site note · Doha
 
-Issued Thursday 31 December 2026, 05:31 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 31 December 2026, 06:42 (Asia/Qatar). Site 25.2854, 51.5310. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 31 December
 
 **Some limits today: check your trade below.**
 
-Rain 1 mm (chance up to 50 %) · storms low · WBGT peak 22.1 °C · gusts 10 m/s at hook height
+Rain 1 mm (chance up to 43 %) · storms low · WBGT peak 22.1 °C · gusts 10 m/s at hook height
 
 - **Painting & coatings — go 09-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
 - **No weather limits:** Outdoor labour, Concrete pour, Asphalt & surfacing, Crane lifts, Work at height, Earthworks.
@@ -16,7 +16,7 @@ Rain 1 mm (chance up to 50 %) · storms low · WBGT peak 22.1 °C · gusts 10 m/
 
 **Pour concrete 11-12 h; rain limits the rest of the day.**
 
-Rain 3 mm (chance up to 70 %) · storms low · WBGT peak 19.8 °C · gusts 16 m/s at hook height
+Rain 3 mm (chance up to 63 %) · storms low · WBGT peak 19.8 °C · gusts 16 m/s at hook height
 
 - **Work at height — STOP.** Limited by wind, rain. Keep off roofs and scaffolds.
 - **Concrete pour — go 11-12 h only.** Limited by rain, fast drying. Curing cover and windbreaks ready.
@@ -43,8 +43,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 16.8 °C · gusts 14 m/s
 ## Outlook
 
 - **Sunday 03 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
-- **Monday 04 January**: Some limits today: check your trade below. Rain 1 mm (30 %); concrete 9 h go.
-- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (33 %); concrete 9 h go.
+- **Monday 04 January**: Some limits today: check your trade below. Rain 1 mm (33 %); concrete 9 h go.
+- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (38 %); concrete 9 h go.
 - **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*
