@@ -1,6 +1,6 @@
 # Site note · Johannesburg
 
-Issued Thursday 31 December 2026, 04:28 (Africa/Johannesburg). Site -26.2041, 28.0473. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Thursday 31 December 2026, 04:31 (Africa/Johannesburg). Site -26.2041, 28.0473. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Thursday 31 December
 
