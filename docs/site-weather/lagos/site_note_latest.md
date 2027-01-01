@@ -1,6 +1,6 @@
 # Site note · Lagos
 
-Issued Friday 01 January 2027, 03:15 (Africa/Lagos). Site 6.5244, 3.3792. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 01 January 2027, 03:27 (Africa/Lagos). Site 6.5244, 3.3792. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 01 January
 
