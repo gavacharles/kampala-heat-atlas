@@ -1,6 +1,6 @@
 # Site note · Dammam
 
-Issued Friday 01 January 2027, 05:31 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 01 January 2027, 06:43 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 01 January
 
@@ -40,8 +40,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 18.4 °C · gusts 8 m/s 
 
 ## Outlook
 
-- **Monday 04 January**: Some limits today: check your trade below. Rain 1 mm (53 %); concrete 9 h go.
-- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (45 %); concrete 9 h go.
+- **Monday 04 January**: Some limits today: check your trade below. Rain 1 mm (52 %); concrete 9 h go.
+- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (51 %); concrete 9 h go.
 - **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 - **Thursday 07 January**: Some limits today: check your trade below. Rain 0 mm (12 %); concrete 9 h go.
 

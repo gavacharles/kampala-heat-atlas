@@ -2,13 +2,13 @@
  "site": "Dubai",
  "lat": 25.2048,
  "lon": 55.2708,
- "issued": "2027-01-01 06:31",
+ "issued": "2027-01-01 07:42",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
    "date": "2027-01-01",
    "day": "Friday 01 January",
-   "headline": "Pour concrete 08-11 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 08-09 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "asphalt",
@@ -64,9 +64,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-11 h only",
-     "go_hours": 3,
-     "windows": "08-11 h",
+     "label": "go 08-09 h only",
+     "go_hours": 1,
+     "windows": "08-09 h",
      "causes": [
       "rain"
      ],
@@ -82,11 +82,11 @@
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
-       0
+       1
       ],
       [
        11,
@@ -367,14 +367,14 @@
    ],
    "facts": {
     "rain_mm": 7.0,
-    "rain_chance": 85,
+    "rain_chance": 95,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 19.2,
     "gust_hook_max": 17.0,
     "go_hours": {
      "asphalt": 0,
-     "concrete": 3,
+     "concrete": 1,
      "crane": 7,
      "height": 3,
      "coatings": 2,
@@ -734,7 +734,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 28,
+    "rain_chance": 30,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 18.8,
@@ -1466,7 +1466,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 1,
+    "rain_chance": 0,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 21.4,
@@ -1836,7 +1836,7 @@
    ],
    "facts": {
     "rain_mm": 0.6,
-    "rain_chance": 8,
+    "rain_chance": 13,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 22.3,

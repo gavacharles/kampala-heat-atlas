@@ -1,12 +1,12 @@
 # Site note · Mbarara
 
-Issued Friday 01 January 2027, 05:31 (Africa/Kampala). Site -0.6072, 30.6545. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 01 January 2027, 06:42 (Africa/Kampala). Site -0.6072, 30.6545. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 01 January
 
 **Pour concrete 08-12 h; rain limits the rest of the day.**
 
-Rain 1 mm (chance up to 84 %) · storms low · WBGT peak 25.2 °C · gusts 7 m/s at hook height
+Rain 1 mm (chance up to 94 %) · storms low · WBGT peak 25.2 °C · gusts 7 m/s at hook height
 
 - **Concrete pour — go 08-12 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-12 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -37,7 +37,7 @@ Rain 2 mm (chance up to 79 %) · storms possible · WBGT peak 25.6 °C · gusts 
 
 **Wet day (25 mm): no concrete or asphalt window.**
 
-Rain 25 mm (chance up to 94 %) · storms possible · WBGT peak 25.0 °C · gusts 8 m/s at hook height
+Rain 25 mm (chance up to 90 %) · storms possible · WBGT peak 25.0 °C · gusts 8 m/s at hook height
 
 - **Concrete pour — STOP.** Limited by rain, storms. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
@@ -52,8 +52,8 @@ Rain 25 mm (chance up to 94 %) · storms possible · WBGT peak 25.0 °C · gusts
 ## Outlook
 
 - **Monday 04 January**: Storms possible from 14:00: do exposed work in the morning. Rain 2 mm (63 %); concrete 0 h go.
-- **Tuesday 05 January**: Some limits today: check your trade below. Rain 1 mm (49 %); concrete 8 h go.
-- **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (33 %); concrete 8 h go.
+- **Tuesday 05 January**: Storms possible from 15:00: do exposed work in the morning. Rain 1 mm (59 %); concrete 5 h go.
+- **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (41 %); concrete 8 h go.
 - **Thursday 07 January**: Some limits today: check your trade below. Rain 1 mm (41 %); concrete 8 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

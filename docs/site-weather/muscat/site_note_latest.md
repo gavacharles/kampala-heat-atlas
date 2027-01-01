@@ -1,12 +1,12 @@
 # Site note · Muscat
 
-Issued Friday 01 January 2027, 06:31 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 01 January 2027, 07:42 (Asia/Muscat). Site 23.5880, 58.3829. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 01 January
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 24.5 °C · gusts 12 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 24.5 °C · gusts 12 m/s at hook height
 
 - **Concrete pour — go 07-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Painting & coatings — go 08-12 h, 13-17 h only.** Limited by humidity or dew. Check the surface is 3 °C above dew point.
@@ -16,7 +16,7 @@ Rain 0 mm (chance up to 3 %) · storms low · WBGT peak 24.5 °C · gusts 12 m/s
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 20.9 °C · gusts 16 m/s at hook height
+Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 20.9 °C · gusts 16 m/s at hook height
 
 - **Concrete pour — go 07-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 07-12 h only.** Limited by wind. Check the anemometer before each lift.

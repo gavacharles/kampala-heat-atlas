@@ -2,7 +2,7 @@
  "site": "Hoima",
  "lat": 1.4331,
  "lon": 31.3524,
- "issued": "2027-01-01 05:31",
+ "issued": "2027-01-01 06:42",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -328,7 +328,7 @@
    ],
    "facts": {
     "rain_mm": 0.1,
-    "rain_chance": 33,
+    "rain_chance": 20,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.9,
@@ -347,15 +347,15 @@
   {
    "date": "2027-01-02",
    "day": "Saturday 02 January",
-   "headline": "Storms possible from 14:00: do exposed work in the morning.",
+   "headline": "Storms possible from 15:00: do exposed work in the morning.",
    "rows": [
     {
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
       "rain",
       "storms"
@@ -380,19 +380,19 @@
       ],
       [
        12,
-       1
+       0
       ],
       [
        14,
-       2
+       1
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
-       2
+       1
       ]
      ]
     },
@@ -400,9 +400,9 @@
      "key": "asphalt",
      "trade": "Asphalt & surfacing",
      "status": "LIMITED",
-     "label": "go 08-12 h only",
-     "go_hours": 4,
-     "windows": "08-12 h",
+     "label": "go 08-13 h only",
+     "go_hours": 5,
+     "windows": "08-13 h",
      "causes": [
       "rain or wet surface",
       "storms"
@@ -427,7 +427,7 @@
       ],
       [
        12,
-       1
+       0
       ],
       [
        14,
@@ -439,7 +439,7 @@
       ],
       [
        16,
-       2
+       1
       ]
      ]
     },
@@ -447,9 +447,9 @@
      "key": "crane",
      "trade": "Crane lifts",
      "status": "LIMITED",
-     "label": "go 08-13 h only",
-     "go_hours": 5,
-     "windows": "08-13 h",
+     "label": "go 08-13 h, 14-15 h only",
+     "go_hours": 6,
+     "windows": "08-13 h, 14-15 h",
      "causes": [
       "storms"
      ],
@@ -477,7 +477,7 @@
       ],
       [
        14,
-       1
+       0
       ],
       [
        15,
@@ -677,15 +677,15 @@
    ],
    "facts": {
     "rain_mm": 0.4,
-    "rain_chance": 75,
+    "rain_chance": 63,
     "storm": "possible",
-    "storm_from": "14",
+    "storm_from": "15",
     "wbgt_peak": 27.4,
     "gust_hook_max": 8.4,
     "go_hours": {
-     "concrete": 4,
-     "asphalt": 4,
-     "crane": 5,
+     "concrete": 5,
+     "asphalt": 5,
+     "crane": 6,
      "height": 5,
      "coatings": 3,
      "labour": 8,
@@ -734,15 +734,15 @@
       ],
       [
        14,
-       2
+       1
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
-       2
+       1
       ]
      ]
     },
@@ -785,7 +785,7 @@
       ],
       [
        15,
-       2
+       1
       ],
       [
        16,
@@ -1024,7 +1024,7 @@
    "extras": [],
    "facts": {
     "rain_mm": 1.6,
-    "rain_chance": 88,
+    "rain_chance": 66,
     "storm": "possible",
     "storm_from": "14",
     "wbgt_peak": 26.5,
@@ -1365,7 +1365,7 @@
    ],
    "facts": {
     "rain_mm": 0.4,
-    "rain_chance": 33,
+    "rain_chance": 29,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.2,
@@ -1702,7 +1702,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 15,
+    "rain_chance": 24,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.2,
@@ -2043,7 +2043,7 @@
    ],
    "facts": {
     "rain_mm": 0.3,
-    "rain_chance": 31,
+    "rain_chance": 29,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 27.7,

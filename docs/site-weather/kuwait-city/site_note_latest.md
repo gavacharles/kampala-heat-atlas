@@ -1,6 +1,6 @@
 # Site note · Kuwait City
 
-Issued Friday 01 January 2027, 05:31 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 01 January 2027, 06:42 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 01 January
 
@@ -40,8 +40,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 15.8 °C · gusts 6 m/s 
 
 ## Outlook
 
-- **Monday 04 January**: Pour concrete 07-12 h; rain limits the rest of the day. Rain 6 mm (71 %); concrete 5 h go.
-- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (40 %); concrete 9 h go.
+- **Monday 04 January**: Pour concrete 07-11 h; rain limits the rest of the day. Rain 6 mm (75 %); concrete 4 h go.
+- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (28 %); concrete 9 h go.
 - **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (9 %); concrete 9 h go.
 - **Thursday 07 January**: Pour concrete 16-17 h; rain limits the rest of the day. Rain 11 mm (26 %); concrete 1 h go.
 

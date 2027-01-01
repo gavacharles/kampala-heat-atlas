@@ -1,12 +1,12 @@
 # Site note · Manama
 
-Issued Friday 01 January 2027, 05:31 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 01 January 2027, 06:43 (Asia/Bahrain). Site 26.2285, 50.5860. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 01 January
 
 **Pour concrete 07-12 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 55 %) · storms low · WBGT peak 18.6 °C · gusts 17 m/s at hook height
+Rain 0 mm (chance up to 60 %) · storms low · WBGT peak 18.6 °C · gusts 17 m/s at hook height
 
 - **Concrete pour — go 07-12 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 09-12 h, 13-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -40,8 +40,8 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 17.9 °C · gusts 10 m/s
 
 ## Outlook
 
-- **Monday 04 January**: Some limits today: check your trade below. Rain 0 mm (45 %); concrete 9 h go.
-- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (43 %); concrete 9 h go.
+- **Monday 04 January**: Some limits today: check your trade below. Rain 0 mm (43 %); concrete 9 h go.
+- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (54 %); concrete 9 h go.
 - **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 - **Thursday 07 January**: Some limits today: check your trade below. Rain 0 mm (7 %); concrete 9 h go.
 

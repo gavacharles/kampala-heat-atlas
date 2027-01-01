@@ -1,12 +1,12 @@
 # Site note · Nairobi
 
-Issued Friday 01 January 2027, 05:30 (Africa/Nairobi). Site -1.2864, 36.8172. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 01 January 2027, 06:42 (Africa/Nairobi). Site -1.2864, 36.8172. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 01 January
 
 **Storms possible from 16:00: do exposed work in the morning.**
 
-Rain 2 mm (chance up to 91 %) · storms possible · WBGT peak 25.0 °C · gusts 13 m/s at hook height
+Rain 2 mm (chance up to 83 %) · storms possible · WBGT peak 25.0 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by rain, fast drying, storms. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 08-10 h only.** Limited by rain or wet surface, storms. Never lay or spray on a wet surface.
@@ -19,12 +19,12 @@ Rain 2 mm (chance up to 91 %) · storms possible · WBGT peak 25.0 °C · gusts 
 
 ## Saturday 02 January
 
-**Storms possible from 11:00: do exposed work in the morning.**
+**Wet day (4 mm): no concrete or asphalt window.**
 
-Rain 4 mm (chance up to 83 %) · storms possible · WBGT peak 23.6 °C · gusts 16 m/s at hook height
+Rain 4 mm (chance up to 85 %) · storms possible · WBGT peak 23.6 °C · gusts 16 m/s at hook height
 
+- **Concrete pour — STOP.** Limited by rain, storms, fast drying. No pour window: postpone, or pour under cover.
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
-- **Concrete pour — go 08-09 h only.** Limited by rain, storms, fast drying. Curing cover and windbreaks ready.
 - **Crane lifts — go 08-11 h only.** Limited by storms, wind. Check the anemometer before each lift.
 - **Work at height — go 08-10 h only.** Limited by wind, storms, rain. Clear roofs and scaffolds before storms.
 - **Painting & coatings — go 09-10 h only.** Limited by rain, humidity or dew. Check the surface is 3 °C above dew point.
@@ -49,9 +49,9 @@ Rain 9 mm (chance up to 100 %) · storms low · WBGT peak 21.2 °C · gusts 18 m
 
 ## Outlook
 
-- **Monday 04 January**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 1 mm (39 %); concrete 5 h go.
-- **Tuesday 05 January**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (19 %); concrete 4 h go.
-- **Wednesday 06 January**: Storms possible from 14:00: do exposed work in the morning. Rain 6 mm (64 %); concrete 3 h go.
+- **Monday 04 January**: Pour concrete 08-09 h; rain limits the rest of the day. Rain 1 mm (50 %); concrete 2 h go.
+- **Tuesday 05 January**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (12 %); concrete 4 h go.
+- **Wednesday 06 January**: Pour concrete 08-13 h; rain limits the rest of the day. Rain 6 mm (63 %); concrete 5 h go.
 - **Thursday 07 January**: Storms possible from 14:00: do exposed work in the morning. Rain 3 mm (62 %); concrete 4 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

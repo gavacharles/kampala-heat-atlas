@@ -1,12 +1,12 @@
 # Site note · Cape Town
 
-Issued Friday 01 January 2027, 04:31 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Friday 01 January 2027, 05:42 (Africa/Johannesburg). Site -33.9249, 18.4241. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Friday 01 January
 
 **Pour concrete 07-10 h; fast drying limits the rest of the day.**
 
-Rain 1 mm (chance up to 16 %) · storms low · WBGT peak 20.6 °C · gusts 29 m/s at hook height
+Rain 1 mm (chance up to 25 %) · storms low · WBGT peak 20.6 °C · gusts 29 m/s at hook height
 
 - **Concrete pour — go 07-10 h only.** Limited by fast drying, rain. Curing cover and windbreaks ready.
 - **Asphalt & surfacing — go 07-08 h, 14-17 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -48,7 +48,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.9 °C · gusts 29 m/s
 ## Outlook
 
 - **Monday 04 January**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
-- **Tuesday 05 January**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
+- **Tuesday 05 January**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 2 h go.
 - **Wednesday 06 January**: Pour concrete 07-09 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 2 h go.
 - **Thursday 07 January**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 5 h go.
 
