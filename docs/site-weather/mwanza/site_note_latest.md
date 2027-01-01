@@ -1,6 +1,6 @@
 # Site note · Mwanza
 
-Issued Friday 01 January 2027, 05:28 (Africa/Dar_es_Salaam). Site -2.5164, 32.9175. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 01 January 2027, 05:31 (Africa/Dar_es_Salaam). Site -2.5164, 32.9175. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 01 January
 

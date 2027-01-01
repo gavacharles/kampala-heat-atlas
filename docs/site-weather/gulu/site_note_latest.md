@@ -1,6 +1,6 @@
 # Site note · Gulu
 
-Issued Friday 01 January 2027, 05:28 (Africa/Kampala). Site 2.7724, 32.2881. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Friday 01 January 2027, 05:31 (Africa/Kampala). Site 2.7724, 32.2881. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Friday 01 January
 
