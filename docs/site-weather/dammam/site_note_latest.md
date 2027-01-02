@@ -1,6 +1,6 @@
 # Site note · Dammam
 
-Issued Saturday 02 January 2027, 05:30 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 02 January 2027, 06:43 (Asia/Riyadh). Site 26.4207, 50.0888. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 02 January
 
@@ -27,7 +27,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 17.5 °C · gusts 9 m/s 
 
 **Pour concrete 07-12 h; rain limits the rest of the day.**
 
-Rain 4 mm (chance up to 52 %) · storms low · WBGT peak 17.8 °C · gusts 6 m/s at hook height
+Rain 4 mm (chance up to 39 %) · storms low · WBGT peak 17.8 °C · gusts 6 m/s at hook height
 
 - **Concrete pour — go 07-12 h, 13-15 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-12 h, 13-15 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
@@ -39,7 +39,7 @@ Rain 4 mm (chance up to 52 %) · storms low · WBGT peak 17.8 °C · gusts 6 m/s
 
 ## Outlook
 
-- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (62 %); concrete 9 h go.
+- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (38 %); concrete 9 h go.
 - **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 - **Thursday 07 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
 - **Friday 08 January**: Pour concrete 07-11 h; rain limits the rest of the day. Rain 6 mm (69 %); concrete 4 h go.

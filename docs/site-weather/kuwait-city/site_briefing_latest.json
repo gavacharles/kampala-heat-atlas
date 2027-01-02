@@ -2,7 +2,7 @@
  "site": "Kuwait City",
  "lat": 29.3759,
  "lon": 47.9774,
- "issued": "2027-01-02 05:30",
+ "issued": "2027-01-02 06:43",
  "working": "07:00-17:00, lunch excluded (9 h)",
  "days": [
   {
@@ -743,7 +743,7 @@
   {
    "date": "2027-01-04",
    "day": "Monday 04 January",
-   "headline": "Pour concrete 07-10 h; rain limits the rest of the day.",
+   "headline": "Pour concrete 07-08 h; rain limits the rest of the day.",
    "rows": [
     {
      "key": "coatings",
@@ -800,9 +800,9 @@
      "key": "concrete",
      "trade": "Concrete pour",
      "status": "LIMITED",
-     "label": "go 07-10 h only",
-     "go_hours": 3,
-     "windows": "07-10 h",
+     "label": "go 07-08 h only",
+     "go_hours": 1,
+     "windows": "07-08 h",
      "causes": [
       "rain"
      ],
@@ -814,11 +814,11 @@
       ],
       [
        8,
-       0
+       1
       ],
       [
        9,
-       0
+       1
       ],
       [
        10,
@@ -1098,14 +1098,14 @@
    ],
    "facts": {
     "rain_mm": 3.9,
-    "rain_chance": 88,
+    "rain_chance": 90,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 12.7,
     "gust_hook_max": 7.4,
     "go_hours": {
      "coatings": 0,
-     "concrete": 3,
+     "concrete": 1,
      "asphalt": 1,
      "height": 3,
      "earthworks": 4,
@@ -1463,7 +1463,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 18,
+    "rain_chance": 3,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 17.3,
@@ -1832,7 +1832,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 3,
+    "rain_chance": 4,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 18.9,

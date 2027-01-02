@@ -1,6 +1,6 @@
 # Site note · Kuwait City
 
-Issued Saturday 02 January 2027, 05:30 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 02 January 2027, 06:43 (Asia/Kuwait). Site 29.3759, 47.9774. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 02 January
 
@@ -27,12 +27,12 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 15.8 °C · gusts 6 m/s 
 
 ## Monday 04 January
 
-**Pour concrete 07-10 h; rain limits the rest of the day.**
+**Pour concrete 07-08 h; rain limits the rest of the day.**
 
-Rain 4 mm (chance up to 88 %) · storms low · WBGT peak 12.7 °C · gusts 7 m/s at hook height
+Rain 4 mm (chance up to 90 %) · storms low · WBGT peak 12.7 °C · gusts 7 m/s at hook height
 
 - **Painting & coatings — STOP.** Limited by humidity or dew, rain. Too humid or wet for painting and coatings.
-- **Concrete pour — go 07-10 h only.** Limited by rain. Keep covers ready outside this window.
+- **Concrete pour — go 07-08 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-08 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Work at height — go 07-09 h, 14-15 h only.** Limited by rain. Clear roofs and scaffolds before storms.
 - **Earthworks — go 07-10 h, 14-15 h only.** Limited by rain. Protect formation and stockpiles.
@@ -41,8 +41,8 @@ Rain 4 mm (chance up to 88 %) · storms low · WBGT peak 12.7 °C · gusts 7 m/s
 
 ## Outlook
 
-- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (18 %); concrete 9 h go.
-- **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (3 %); concrete 9 h go.
+- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (3 %); concrete 9 h go.
+- **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (4 %); concrete 9 h go.
 - **Thursday 07 January**: Pour concrete 07-12 h; rain limits the rest of the day. Rain 16 mm (44 %); concrete 8 h go.
 - **Friday 08 January**: Pour concrete 13-17 h; rain limits the rest of the day. Rain 1 mm (55 %); concrete 4 h go.
 

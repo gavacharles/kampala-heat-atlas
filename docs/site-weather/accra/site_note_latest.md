@@ -1,12 +1,12 @@
 # Site note · Accra
 
-Issued Saturday 02 January 2027, 02:29 (Africa/Accra). Site 5.6037, -0.1870. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Saturday 02 January 2027, 03:42 (Africa/Accra). Site 5.6037, -0.1870. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Saturday 02 January
 
 **Storms likely from 15:00: finish lifts, roof and asphalt work before then.**
 
-Rain 6 mm (chance up to 91 %) · storms likely · WBGT peak 30.5 °C · gusts 13 m/s at hook height
+Rain 6 mm (chance up to 84 %) · storms likely · WBGT peak 30.5 °C · gusts 13 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-12 h only.** Limited by rain, storms, fast drying. Curing cover and windbreaks ready.
@@ -20,7 +20,7 @@ Rain 6 mm (chance up to 91 %) · storms likely · WBGT peak 30.5 °C · gusts 13
 
 **Pour concrete 08-13 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 35 %) · storms low · WBGT peak 30.7 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 18 %) · storms low · WBGT peak 30.7 °C · gusts 14 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-13 h, 16-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -35,7 +35,7 @@ Rain 0 mm (chance up to 35 %) · storms low · WBGT peak 30.7 °C · gusts 14 m/
 
 **Pour concrete 08-13 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 27 %) · storms low · WBGT peak 30.6 °C · gusts 13 m/s at hook height
+Rain 0 mm (chance up to 25 %) · storms low · WBGT peak 30.6 °C · gusts 13 m/s at hook height
 
 - **Outdoor labour — work/rest needed.** Work/rest cycles 09-13 h, 14-17 h: at the peak, 15 min work / 45 min rest. Water every 20 min, shade for breaks.
 - **Concrete pour — go 08-13 h, 15-17 h only.** Limited by fast drying. Curing cover and windbreaks ready.
@@ -47,8 +47,8 @@ Rain 0 mm (chance up to 27 %) · storms low · WBGT peak 30.6 °C · gusts 13 m/
 
 ## Outlook
 
-- **Tuesday 05 January**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 1 mm (39 %); concrete 7 h go.
-- **Wednesday 06 January**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 1 mm (27 %); concrete 6 h go.
+- **Tuesday 05 January**: Storms possible from 15:00: do exposed work in the morning. Rain 1 mm (53 %); concrete 6 h go.
+- **Wednesday 06 January**: Pour concrete 08-13 h; fast drying limits the rest of the day. Rain 1 mm (45 %); concrete 6 h go.
 - **Thursday 07 January**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (20 %); concrete 5 h go.
 - **Friday 08 January**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (12 %); concrete 5 h go.
 

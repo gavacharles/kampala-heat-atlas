@@ -1,6 +1,6 @@
 # Site note · Johannesburg
 
-Issued Saturday 02 January 2027, 04:29 (Africa/Johannesburg). Site -26.2041, 28.0473. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 02 January 2027, 05:42 (Africa/Johannesburg). Site -26.2041, 28.0473. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 02 January
 
@@ -18,14 +18,14 @@ Rain 20 mm (chance up to 100 %) · storms likely · WBGT peak 23.3 °C · gusts 
 
 ## Sunday 03 January
 
-**Storms likely from 14:00: finish lifts, roof and asphalt work before then.**
+**Storms possible from 13:00: do exposed work in the morning.**
 
-Rain 6 mm (chance up to 89 %) · storms likely · WBGT peak 23.5 °C · gusts 12 m/s at hook height
+Rain 6 mm (chance up to 88 %) · storms possible · WBGT peak 23.5 °C · gusts 12 m/s at hook height
 
 - **Asphalt & surfacing — STOP.** Limited by rain or wet surface, storms. No dry window: do not lay or spray.
 - **Painting & coatings — STOP.** Limited by humidity or dew, rain. Too humid or wet for painting and coatings.
 - **Earthworks — STOP.** Limited by wet ground, rain. Ground too wet: protect formation, keep plant off soft ground. Ground wet after 19 mm in 24 h.
-- **Concrete pour — go 07-09 h only.** Limited by rain, storms. Keep covers ready outside this window.
+- **Concrete pour — go 07-11 h only.** Limited by rain, storms. Keep covers ready outside this window.
 - **Crane lifts — go 08-12 h only.** Limited by storms, poor visibility. Check the anemometer before each lift.
 - **Work at height — go 08-10 h only.** Limited by rain, storms, poor visibility. Clear roofs and scaffolds before storms.
 - **No weather limits:** Outdoor labour.
@@ -48,9 +48,9 @@ Rain 10 mm (chance up to 100 %) · storms possible · WBGT peak 22.7 °C · gust
 
 ## Outlook
 
-- **Tuesday 05 January**: Storms possible from 11:00: do exposed work in the morning. Rain 3 mm (76 %); concrete 2 h go.
+- **Tuesday 05 January**: Storms possible from 13:00: do exposed work in the morning. Rain 3 mm (78 %); concrete 3 h go.
 - **Wednesday 06 January**: Storms likely from 15:00: finish lifts, roof and asphalt work before then. Rain 3 mm (81 %); concrete 4 h go.
-- **Thursday 07 January**: Storms possible from 13:00: do exposed work in the morning. Rain 5 mm (79 %); concrete 4 h go.
+- **Thursday 07 January**: Storms possible from 13:00: do exposed work in the morning. Rain 5 mm (69 %); concrete 4 h go.
 - **Friday 08 January**: Storms possible from 15:00: do exposed work in the morning. Rain 2 mm (71 %); concrete 5 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

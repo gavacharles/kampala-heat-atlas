@@ -2,7 +2,7 @@
  "site": "Arua",
  "lat": 3.0201,
  "lon": 30.9111,
- "issued": "2027-01-02 05:30",
+ "issued": "2027-01-02 06:43",
  "working": "08:00-17:00, lunch excluded (8 h)",
  "days": [
   {
@@ -46,11 +46,11 @@
       ],
       [
        14,
-       1
+       2
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
@@ -97,7 +97,7 @@
       ],
       [
        15,
-       1
+       2
       ],
       [
        16,
@@ -203,9 +203,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 08-12 h, 14-15 h only",
-     "go_hours": 5,
-     "windows": "08-12 h, 14-15 h",
+     "label": "go 08-12 h only",
+     "go_hours": 4,
+     "windows": "08-12 h",
      "causes": [
       "rain"
      ],
@@ -233,7 +233,7 @@
       ],
       [
        14,
-       0
+       1
       ],
       [
        15,
@@ -339,7 +339,7 @@
    ],
    "facts": {
     "rain_mm": 1.2,
-    "rain_chance": 61,
+    "rain_chance": 75,
     "storm": "possible",
     "storm_from": "15",
     "wbgt_peak": 26.8,
@@ -349,7 +349,7 @@
      "asphalt": 4,
      "crane": 6,
      "height": 5,
-     "coatings": 5,
+     "coatings": 4,
      "labour": 8,
      "earthworks": 8
     }
@@ -358,7 +358,7 @@
   {
    "date": "2027-01-03",
    "day": "Sunday 03 January",
-   "headline": "Storms possible from 15:00: do exposed work in the morning.",
+   "headline": "Pour concrete 08-09 h; fast drying limits the rest of the day.",
    "rows": [
     {
      "key": "concrete",
@@ -369,8 +369,7 @@
      "windows": "08-09 h",
      "causes": [
       "fast drying",
-      "rain",
-      "storms"
+      "rain"
      ],
      "action": "Curing cover and windbreaks ready.",
      "hours": [
@@ -417,8 +416,7 @@
      "windows": "08-11 h",
      "causes": [
       "rain or wet surface",
-      "wind",
-      "storms"
+      "wind"
      ],
      "action": "Never lay or spray on a wet surface.",
      "hours": [
@@ -464,8 +462,7 @@
      "go_hours": 2,
      "windows": "08-10 h",
      "causes": [
-      "wind",
-      "storms"
+      "wind"
      ],
      "action": "Check the anemometer before each lift.",
      "hours": [
@@ -511,8 +508,7 @@
      "go_hours": 2,
      "windows": "08-10 h",
      "causes": [
-      "wind",
-      "storms"
+      "wind"
      ],
      "action": "Clear roofs and scaffolds before storms.",
      "hours": [
@@ -554,9 +550,9 @@
      "key": "coatings",
      "trade": "Painting & coatings",
      "status": "LIMITED",
-     "label": "go 08-13 h, 14-15 h only",
-     "go_hours": 6,
-     "windows": "08-13 h, 14-15 h",
+     "label": "go 08-13 h, 14-16 h only",
+     "go_hours": 7,
+     "windows": "08-13 h, 14-16 h",
      "causes": [
       "rain"
      ],
@@ -588,7 +584,7 @@
       ],
       [
        15,
-       1
+       0
       ],
       [
        16,
@@ -690,9 +686,9 @@
    ],
    "facts": {
     "rain_mm": 1.7,
-    "rain_chance": 57,
-    "storm": "possible",
-    "storm_from": "15",
+    "rain_chance": 73,
+    "storm": "low",
+    "storm_from": "",
     "wbgt_peak": 26.1,
     "gust_hook_max": 20.1,
     "go_hours": {
@@ -700,7 +696,7 @@
      "asphalt": 3,
      "crane": 2,
      "height": 2,
-     "coatings": 6,
+     "coatings": 7,
      "labour": 8,
      "earthworks": 8
     }
@@ -1033,7 +1029,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 10,
+    "rain_chance": 16,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.8,
@@ -1370,7 +1366,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 0,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.2,
@@ -1707,7 +1703,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 4,
+    "rain_chance": 2,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 25.8,
@@ -2044,7 +2040,7 @@
    ],
    "facts": {
     "rain_mm": 0.0,
-    "rain_chance": 24,
+    "rain_chance": 10,
     "storm": "low",
     "storm_from": "",
     "wbgt_peak": 26.6,

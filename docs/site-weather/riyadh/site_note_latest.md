@@ -1,12 +1,12 @@
 # Site note · Riyadh
 
-Issued Saturday 02 January 2027, 05:29 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 02 January 2027, 06:42 (Asia/Riyadh). Site 24.7136, 46.6753. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 02 January
 
 **Pour concrete 13-17 h; cold limits the rest of the day.**
 
-Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 14.4 °C · gusts 7 m/s at hook height
+Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 14.4 °C · gusts 7 m/s at hook height
 
 - **Concrete pour — go 09-12 h, 13-17 h only.** Limited by cold. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 09-12 h, 13-17 h only.** Limited by cold. Never lay or spray on a wet surface.
@@ -18,7 +18,7 @@ Rain 0 mm (chance up to 2 %) · storms low · WBGT peak 14.4 °C · gusts 7 m/s 
 
 **Pour concrete 08-12 h; cold limits the rest of the day.**
 
-Rain 0 mm (chance up to 20 %) · storms low · WBGT peak 14.0 °C · gusts 8 m/s at hook height
+Rain 0 mm (chance up to 10 %) · storms low · WBGT peak 14.0 °C · gusts 8 m/s at hook height
 
 - **Concrete pour — go 08-12 h, 13-17 h only.** Limited by cold. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 08-10 h, 14-17 h only.** Limited by rain or wet surface, cold. Never lay or spray on a wet surface.
@@ -30,9 +30,9 @@ Rain 0 mm (chance up to 20 %) · storms low · WBGT peak 14.0 °C · gusts 8 m/s
 
 **Pour concrete 07-12 h; rain limits the rest of the day.**
 
-Rain 9 mm (chance up to 55 %) · storms low · WBGT peak 12.7 °C · gusts 12 m/s at hook height
+Rain 9 mm (chance up to 60 %) · storms low · WBGT peak 12.7 °C · gusts 12 m/s at hook height
 
-- **Concrete pour — go 07-12 h, 14-16 h only.** Limited by rain. Keep covers ready outside this window.
+- **Concrete pour — go 07-12 h, 14-15 h only.** Limited by rain. Keep covers ready outside this window.
 - **Asphalt & surfacing — go 07-12 h only.** Limited by rain or wet surface. Never lay or spray on a wet surface.
 - **Work at height — go 07-12 h, 14-16 h only.** Limited by rain. Clear roofs and scaffolds before storms.
 - **Painting & coatings — go 07-12 h, 14-16 h only.** Limited by rain. Check the surface is 3 °C above dew point.
@@ -43,9 +43,9 @@ Rain 9 mm (chance up to 55 %) · storms low · WBGT peak 12.7 °C · gusts 12 m/
 
 ## Outlook
 
-- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (45 %); concrete 9 h go.
-- **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (0 %); concrete 9 h go.
-- **Thursday 07 January**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 3 mm (36 %); concrete 6 h go.
+- **Tuesday 05 January**: Some limits today: check your trade below. Rain 0 mm (43 %); concrete 9 h go.
+- **Wednesday 06 January**: Some limits today: check your trade below. Rain 0 mm (1 %); concrete 9 h go.
+- **Thursday 07 January**: Pour concrete 07-12 h; fast drying limits the rest of the day. Rain 3 mm (34 %); concrete 6 h go.
 - **Friday 08 January**: Pour concrete 14-17 h; rain limits the rest of the day. Rain 8 mm (80 %); concrete 3 h go.
 
 *Screening guidance from a weather forecast, not an instruction. The contract specification, the crane manufacturer's limits and the site health-and-safety plan take precedence; check conditions on site (WBGT meter, anemometer, the 30-30 rule for lightning) before each activity. Thresholds used: thresholds.json.*

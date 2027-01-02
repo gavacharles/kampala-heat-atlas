@@ -1,12 +1,12 @@
 # Site note · Dakar
 
-Issued Saturday 02 January 2027, 02:29 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
+Issued Saturday 02 January 2027, 03:43 (Africa/Dakar). Site 14.7167, -17.4677. Working hours 08:00-17:00, lunch break excluded (8 h).
 
 ## Saturday 02 January
 
 **Pour concrete 08-10 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 31 %) · storms low · WBGT peak 25.1 °C · gusts 13 m/s at hook height
+Rain 0 mm (chance up to 25 %) · storms low · WBGT peak 25.1 °C · gusts 13 m/s at hook height
 
 - **Concrete pour — go 08-10 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **No weather limits:** Outdoor labour, Asphalt & surfacing, Crane lifts, Work at height, Painting & coatings, Earthworks.
@@ -26,7 +26,7 @@ Rain 0 mm (chance up to 0 %) · storms low · WBGT peak 23.7 °C · gusts 13 m/s
 
 **Pour concrete 08-09 h; fast drying limits the rest of the day.**
 
-Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 22.4 °C · gusts 14 m/s at hook height
+Rain 0 mm (chance up to 4 %) · storms low · WBGT peak 22.4 °C · gusts 14 m/s at hook height
 
 - **Concrete pour — go 08-09 h only.** Limited by fast drying. Curing cover and windbreaks ready.
 - **Work at height — go 08-13 h only.** Limited by wind. Clear roofs and scaffolds before storms.
@@ -35,8 +35,8 @@ Rain 0 mm (chance up to 6 %) · storms low · WBGT peak 22.4 °C · gusts 14 m/s
 
 ## Outlook
 
-- **Tuesday 05 January**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (14 %); concrete 4 h go.
-- **Wednesday 06 January**: Pour concrete 14-17 h; rain limits the rest of the day. Rain 5 mm (18 %); concrete 5 h go.
+- **Tuesday 05 January**: Pour concrete 08-11 h; fast drying limits the rest of the day. Rain 0 mm (12 %); concrete 4 h go.
+- **Wednesday 06 January**: Pour concrete 14-17 h; rain limits the rest of the day. Rain 5 mm (20 %); concrete 5 h go.
 - **Thursday 07 January**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (2 %); concrete 4 h go.
 - **Friday 08 January**: Pour concrete 08-12 h; fast drying limits the rest of the day. Rain 0 mm (0 %); concrete 6 h go.
 
