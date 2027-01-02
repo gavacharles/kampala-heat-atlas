@@ -1,6 +1,6 @@
 # Site note · Dubai
 
-Issued Saturday 02 January 2027, 06:15 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
+Issued Saturday 02 January 2027, 06:19 (Asia/Dubai). Site 25.2048, 55.2708. Working hours 07:00-17:00, lunch break excluded (9 h).
 
 ## Saturday 02 January
 
